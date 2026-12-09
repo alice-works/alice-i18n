@@ -1,0 +1,506 @@
+{
+  "plugin.apps.name": {
+    "ko": "미니앱",
+    "en": "Mini apps",
+    "ja": "ミニアプリ",
+    "zh": "小应用",
+    "ru": "Мини-приложения",
+    "fr": "Mini-applications",
+    "de": "Mini-Apps"
+  },
+  "apps.permission.manage": {
+    "ko": "미니앱 관리",
+    "en": "Manage mini apps",
+    "ja": "ミニアプリの管理",
+    "zh": "管理小应用",
+    "ru": "Управление мини-приложениями",
+    "fr": "Gérer les mini-applications",
+    "de": "Mini-Apps verwalten"
+  },
+  "apps.permission.secrets": {
+    "ko": "미니앱 비밀키 관리",
+    "en": "Manage mini app secrets",
+    "ja": "ミニアプリ秘密鍵の管理",
+    "zh": "管理小应用密钥",
+    "ru": "Управление секретами мини-приложений",
+    "fr": "Gérer les secrets des mini-applications",
+    "de": "Geheimnisse der Mini-Apps verwalten"
+  },
+  "apps.admin.menu": {
+    "ko": "미니앱",
+    "en": "Mini apps",
+    "ja": "ミニアプリ",
+    "zh": "小应用",
+    "ru": "Мини-приложения",
+    "fr": "Mini-applications",
+    "de": "Mini-Apps"
+  },
+  "apps.admin.desc": {
+    "ko": "사내 미니앱 등록, 릴리스 검수, 비밀키를 관리합니다.",
+    "en": "Register in-house mini apps, review releases, and manage secrets.",
+    "ja": "社内ミニアプリの登録、リリース審査、秘密鍵を管理します。",
+    "zh": "登记内部小应用、审核版本并管理密钥。",
+    "ru": "Регистрация внутренних мини-приложений, проверка выпусков и управление секретами.",
+    "fr": "Enregistrez les mini-applications internes, révisez les versions et gérez les secrets.",
+    "de": "Interne Mini-Apps registrieren, Releases prüfen und Geheimnisse verwalten."
+  },
+  "apps.admin.tab.apps": {
+    "ko": "앱",
+    "en": "Apps",
+    "ja": "アプリ",
+    "zh": "应用",
+    "ru": "Приложения",
+    "fr": "Applications",
+    "de": "Apps"
+  },
+  "apps.admin.tab.releases": {
+    "ko": "릴리스",
+    "en": "Releases",
+    "ja": "リリース",
+    "zh": "版本",
+    "ru": "Выпуски",
+    "fr": "Versions",
+    "de": "Releases"
+  },
+  "apps.admin.tab.secrets": {
+    "ko": "비밀키",
+    "en": "Secrets",
+    "ja": "秘密鍵",
+    "zh": "密钥",
+    "ru": "Секреты",
+    "fr": "Secrets",
+    "de": "Geheimnisse"
+  },
+  "apps.admin.field.slug": {
+    "ko": "슬러그",
+    "en": "Slug",
+    "ja": "スラッグ",
+    "zh": "标识",
+    "ru": "Слаг",
+    "fr": "Identifiant",
+    "de": "Slug"
+  },
+  "apps.admin.field.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Имя",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "apps.admin.field.description": {
+    "ko": "설명",
+    "en": "Description",
+    "ja": "説明",
+    "zh": "说明",
+    "ru": "Описание",
+    "fr": "Description",
+    "de": "Beschreibung"
+  },
+  "apps.admin.field.icon": {
+    "ko": "아이콘",
+    "en": "Icon",
+    "ja": "アイコン",
+    "zh": "图标",
+    "ru": "Иконка",
+    "fr": "Icône",
+    "de": "Icon"
+  },
+  "apps.admin.field.category": {
+    "ko": "분류",
+    "en": "Category",
+    "ja": "分類",
+    "zh": "分类",
+    "ru": "Категория",
+    "fr": "Catégorie",
+    "de": "Kategorie"
+  },
+  "apps.admin.field.roles": {
+    "ko": "역할 (쉼표로 구분)",
+    "en": "Roles (comma-separated)",
+    "ja": "ロール（カンマ区切り）",
+    "zh": "角色（逗号分隔）",
+    "ru": "Роли (через запятую)",
+    "fr": "Rôles (séparés par des virgules)",
+    "de": "Rollen (kommagetrennt)"
+  },
+  "apps.admin.field.orgs": {
+    "ko": "조직 (쉼표로 구분)",
+    "en": "Organizations (comma-separated)",
+    "ja": "組織（カンマ区切り）",
+    "zh": "组织（逗号分隔）",
+    "ru": "Организации (через запятую)",
+    "fr": "Organisations (séparées par des virgules)",
+    "de": "Organisationen (kommagetrennt)"
+  },
+  "apps.admin.field.users": {
+    "ko": "사용자 (쉼표로 구분)",
+    "en": "Users (comma-separated)",
+    "ja": "ユーザー（カンマ区切り）",
+    "zh": "用户（逗号分隔）",
+    "ru": "Пользователи (через запятую)",
+    "fr": "Utilisateurs (séparés par des virgules)",
+    "de": "Benutzer (kommagetrennt)"
+  },
+  "apps.admin.field.version": {
+    "ko": "버전",
+    "en": "Version",
+    "ja": "バージョン",
+    "zh": "版本",
+    "ru": "Версия",
+    "fr": "Version",
+    "de": "Version"
+  },
+  "apps.admin.field.file": {
+    "ko": "ZIP 파일",
+    "en": "ZIP file",
+    "ja": "ZIPファイル",
+    "zh": "ZIP 文件",
+    "ru": "ZIP-файл",
+    "fr": "Fichier ZIP",
+    "de": "ZIP-Datei"
+  },
+  "apps.admin.field.app": {
+    "ko": "앱",
+    "en": "App",
+    "ja": "アプリ",
+    "zh": "应用",
+    "ru": "Приложение",
+    "fr": "Application",
+    "de": "App"
+  },
+  "apps.admin.field.reason": {
+    "ko": "회수 사유 (선택)",
+    "en": "Yank reason (optional)",
+    "ja": "取り下げ理由（任意）",
+    "zh": "撤回原因（可选）",
+    "ru": "Причина отзыва (необязательно)",
+    "fr": "Motif de retrait (facultatif)",
+    "de": "Rückzugsgrund (optional)"
+  },
+  "apps.admin.field.scope": {
+    "ko": "범위",
+    "en": "Scope",
+    "ja": "範囲",
+    "zh": "范围",
+    "ru": "Область",
+    "fr": "Portée",
+    "de": "Bereich"
+  },
+  "apps.admin.field.value": {
+    "ko": "값",
+    "en": "Value",
+    "ja": "値",
+    "zh": "值",
+    "ru": "Значение",
+    "fr": "Valeur",
+    "de": "Wert"
+  },
+  "apps.admin.field.label": {
+    "ko": "표시 이름",
+    "en": "Label",
+    "ja": "表示名",
+    "zh": "显示名",
+    "ru": "Подпись",
+    "fr": "Libellé",
+    "de": "Bezeichnung"
+  },
+  "apps.admin.field.origins": {
+    "ko": "허용 출처 (쉼표로 구분)",
+    "en": "Allowed origins (comma-separated)",
+    "ja": "許可オリジン（カンマ区切り）",
+    "zh": "允许来源（逗号分隔）",
+    "ru": "Разрешённые origin (через запятую)",
+    "fr": "Origines autorisées (séparées par des virgules)",
+    "de": "Erlaubte Origins (kommagetrennt)"
+  },
+  "apps.admin.field.locations": {
+    "ko": "사용 위치",
+    "en": "Locations",
+    "ja": "使用位置",
+    "zh": "使用位置",
+    "ru": "Места",
+    "fr": "Emplacements",
+    "de": "Positionen"
+  },
+  "apps.admin.field.apps": {
+    "ko": "허용 앱 (쉼표로 구분)",
+    "en": "Allowed apps (comma-separated)",
+    "ja": "許可アプリ（カンマ区切り）",
+    "zh": "允许的应用（逗号分隔）",
+    "ru": "Разрешённые приложения (через запятую)",
+    "fr": "Applications autorisées (séparées par des virgules)",
+    "de": "Erlaubte Apps (kommagetrennt)"
+  },
+  "apps.admin.field.expires": {
+    "ko": "만료",
+    "en": "Expires",
+    "ja": "有効期限",
+    "zh": "到期",
+    "ru": "Истекает",
+    "fr": "Expiration",
+    "de": "Ablauf"
+  },
+  "apps.admin.field.active": {
+    "ko": "사용",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активен",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "apps.admin.action.create": {
+    "ko": "만들기",
+    "en": "Create",
+    "ja": "作成",
+    "zh": "新建",
+    "ru": "Создать",
+    "fr": "Créer",
+    "de": "Erstellen"
+  },
+  "apps.admin.action.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "apps.admin.action.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "apps.admin.action.edit": {
+    "ko": "수정",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Изменить",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "apps.admin.action.upload": {
+    "ko": "업로드",
+    "en": "Upload",
+    "ja": "アップロード",
+    "zh": "上传",
+    "ru": "Загрузить",
+    "fr": "Téléverser",
+    "de": "Hochladen"
+  },
+  "apps.admin.action.approve": {
+    "ko": "승인",
+    "en": "Approve",
+    "ja": "承認",
+    "zh": "批准",
+    "ru": "Одобрить",
+    "fr": "Approuver",
+    "de": "Freigeben"
+  },
+  "apps.admin.action.rollback": {
+    "ko": "롤백",
+    "en": "Rollback",
+    "ja": "ロールバック",
+    "zh": "回滚",
+    "ru": "Откатить",
+    "fr": "Revenir",
+    "de": "Zurücksetzen"
+  },
+  "apps.admin.action.yank": {
+    "ko": "회수",
+    "en": "Yank",
+    "ja": "取り下げ",
+    "zh": "撤回",
+    "ru": "Отозвать",
+    "fr": "Retirer",
+    "de": "Zurückziehen"
+  },
+  "apps.admin.action.rotate": {
+    "ko": "값 교체",
+    "en": "Rotate",
+    "ja": "値を交換",
+    "zh": "轮换",
+    "ru": "Сменить",
+    "fr": "Remplacer",
+    "de": "Rotieren"
+  },
+  "apps.admin.action.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "apps.admin.col.slug": {
+    "ko": "슬러그",
+    "en": "Slug",
+    "ja": "スラッグ",
+    "zh": "标识",
+    "ru": "Слаг",
+    "fr": "Identifiant",
+    "de": "Slug"
+  },
+  "apps.admin.col.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Имя",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "apps.admin.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "apps.admin.col.version": {
+    "ko": "버전",
+    "en": "Version",
+    "ja": "バージョン",
+    "zh": "版本",
+    "ru": "Версия",
+    "fr": "Version",
+    "de": "Version"
+  },
+  "apps.admin.col.size": {
+    "ko": "크기",
+    "en": "Size",
+    "ja": "サイズ",
+    "zh": "大小",
+    "ru": "Размер",
+    "fr": "Taille",
+    "de": "Größe"
+  },
+  "apps.admin.col.secret": {
+    "ko": "비밀키",
+    "en": "Secret",
+    "ja": "秘密鍵",
+    "zh": "密钥",
+    "ru": "Секрет",
+    "fr": "Secret",
+    "de": "Geheimnis"
+  },
+  "apps.admin.col.active": {
+    "ko": "사용",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активен",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "apps.admin.badge.active": {
+    "ko": "ACTIVE",
+    "en": "ACTIVE",
+    "ja": "ACTIVE",
+    "zh": "ACTIVE",
+    "ru": "ACTIVE",
+    "fr": "ACTIVE",
+    "de": "ACTIVE"
+  },
+  "apps.admin.badge.prev": {
+    "ko": "PREV",
+    "en": "PREV",
+    "ja": "PREV",
+    "zh": "PREV",
+    "ru": "PREV",
+    "fr": "PREV",
+    "de": "PREV"
+  },
+  "apps.admin.scope.global": {
+    "ko": "전체",
+    "en": "Global",
+    "ja": "全体",
+    "zh": "全局",
+    "ru": "Глобально",
+    "fr": "Global",
+    "de": "Global"
+  },
+  "apps.admin.scope.org": {
+    "ko": "조직",
+    "en": "Organization",
+    "ja": "組織",
+    "zh": "组织",
+    "ru": "Организация",
+    "fr": "Organisation",
+    "de": "Organisation"
+  },
+  "apps.admin.secret.hidden": {
+    "ko": "저장한 비밀 값은 다시 볼 수 없습니다.",
+    "en": "Secret values cannot be viewed after saving.",
+    "ja": "保存した秘密の値は後から見られません。",
+    "zh": "密钥保存后无法再查看。",
+    "ru": "Значение секрета нельзя посмотреть после сохранения.",
+    "fr": "La valeur d’un secret ne peut plus être consultée après l’enregistrement.",
+    "de": "Geheimniswerte sind nach dem Speichern nicht mehr sichtbar."
+  },
+  "apps.admin.empty": {
+    "ko": "없음",
+    "en": "None",
+    "ja": "なし",
+    "zh": "无",
+    "ru": "Нет",
+    "fr": "Aucun",
+    "de": "Keine"
+  },
+  "apps.admin.saved": {
+    "ko": "저장했습니다.",
+    "en": "Saved.",
+    "ja": "保存しました。",
+    "zh": "已保存。",
+    "ru": "Сохранено.",
+    "fr": "Enregistré.",
+    "de": "Gespeichert."
+  },
+  "apps.admin.failed": {
+    "ko": "실패했습니다.",
+    "en": "Failed.",
+    "ja": "失敗しました。",
+    "zh": "失败了。",
+    "ru": "Не удалось.",
+    "fr": "Échec.",
+    "de": "Fehlgeschlagen."
+  },
+  "apps.admin.status.ACTIVE": {
+    "ko": "사용",
+    "en": "Active",
+    "ja": "使用中",
+    "zh": "启用",
+    "ru": "Активно",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "apps.admin.status.SUSPENDED": {
+    "ko": "정지",
+    "en": "Suspended",
+    "ja": "停止",
+    "zh": "暂停",
+    "ru": "Приостановлено",
+    "fr": "Suspendu",
+    "de": "Gesperrt"
+  },
+  "apps.admin.status.REVOKED": {
+    "ko": "폐지",
+    "en": "Revoked",
+    "ja": "廃止",
+    "zh": "撤销",
+    "ru": "Отозвано",
+    "fr": "Révoqué",
+    "de": "Widerrufen"
+  }
+}

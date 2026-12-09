@@ -1,0 +1,2216 @@
+{
+  "layout.page.title": {
+    "ko": "레이아웃",
+    "en": "Layout",
+    "ja": "レイアウト",
+    "zh": "布局",
+    "ru": "Макет",
+    "fr": "Mise en page",
+    "de": "Layout"
+  },
+  "layout.page.desc": {
+    "ko": "사이트 구조(사이드바/헤더), 홈 위젯, 회사정보·푸터를 관리합니다.",
+    "en": "Manage site structure (sidebar/header), home widgets, company info, and footer.",
+    "ja": "サイト構造(サイドバー/ヘッダー)、ホームウィジェット、会社情報・フッターを管理します。",
+    "zh": "管理站点结构（侧栏/顶栏）、首页组件、公司信息与页脚。",
+    "ru": "Структура сайта (сайдбар/шапка), виджеты главной, компания и футер.",
+    "fr": "Structure du site (sidebar/en-tête), widgets d'accueil, société et pied de page.",
+    "de": "Site-Struktur (Sidebar/Header), Start-Widgets, Firmeninfo und Footer."
+  },
+  "layout.sidebar.title": {
+    "ko": "사이드바",
+    "en": "Sidebar",
+    "ja": "サイドバー",
+    "zh": "侧边栏",
+    "ru": "Боковая панель",
+    "fr": "Barre latérale",
+    "de": "Seitenleiste"
+  },
+  "layout.sidebar.companyWidget": {
+    "ko": "회사정보 위젯",
+    "en": "Company info widget",
+    "ja": "会社情報ウィジェット",
+    "zh": "公司信息小组件",
+    "ru": "Виджет информации о компании",
+    "fr": "Widget d'informations sur l'entreprise",
+    "de": "Firmeninfo-Widget"
+  },
+  "layout.sidebar.companyWidgetDesc": {
+    "ko": "사이드바 하단에 회사정보를 표시합니다.",
+    "en": "Show company info at the bottom of the sidebar.",
+    "ja": "サイドバーの下部に会社情報を表示します。",
+    "zh": "在侧边栏底部显示公司信息。",
+    "ru": "Показывать информацию о компании внизу боковой панели.",
+    "fr": "Afficher les informations de l'entreprise en bas de la barre latérale.",
+    "de": "Firmeninfos am unteren Rand der Seitenleiste anzeigen."
+  },
+  "layout.account.title": {
+    "ko": "계정 설정 페이지",
+    "en": "Account settings page",
+    "ja": "アカウント設定ページ",
+    "zh": "账户设置页面",
+    "ru": "Страница настроек аккаунта",
+    "fr": "Page des paramètres du compte",
+    "de": "Kontoeinstellungsseite"
+  },
+  "layout.account.access": {
+    "ko": "계정 페이지 접근",
+    "en": "Account page access",
+    "ja": "アカウントページへのアクセス",
+    "zh": "账户页面访问",
+    "ru": "Доступ к странице аккаунта",
+    "fr": "Accès à la page du compte",
+    "de": "Zugriff auf die Kontoseite"
+  },
+  "layout.account.accessDesc": {
+    "ko": "끄면 사이드바 '계정' 메뉴를 숨기고 /settings 직접 접근도 차단합니다. (관리자 포함 전체 적용)",
+    "en": "When off, the sidebar 'Account' menu is hidden and direct access to /settings is blocked. (Applies to everyone, including admins.)",
+    "ja": "オフにすると、サイドバーの「アカウント」メニューを非表示にし、/settings への直接アクセスもブロックします。（管理者を含む全員に適用）",
+    "zh": "关闭后将隐藏侧边栏中的“账户”菜单，并阻止直接访问 /settings。（对所有人生效，包括管理员）",
+    "ru": "Если выключено, меню «Аккаунт» в боковой панели скрывается, а прямой доступ к /settings блокируется. (Применяется ко всем, включая администраторов.)",
+    "fr": "Lorsqu'il est désactivé, le menu « Compte » de la barre latérale est masqué et l'accès direct à /settings est bloqué. (S'applique à tous, y compris les administrateurs.)",
+    "de": "Wenn deaktiviert, wird das Menü \"Konto\" in der Seitenleiste ausgeblendet und der direkte Zugriff auf /settings blockiert. (Gilt für alle, auch Administratoren.)"
+  },
+  "layout.footer.title": {
+    "ko": "푸터",
+    "en": "Footer",
+    "ja": "フッター",
+    "zh": "页脚",
+    "ru": "Футер",
+    "fr": "Pied de page",
+    "de": "Fußzeile"
+  },
+  "layout.footer.visible": {
+    "ko": "푸터 노출",
+    "en": "Show footer",
+    "ja": "フッターを表示",
+    "zh": "显示页脚",
+    "ru": "Показывать футер",
+    "fr": "Afficher le pied de page",
+    "de": "Fußzeile anzeigen"
+  },
+  "layout.footer.visibleDesc": {
+    "ko": "유저 페이지 하단에 푸터(칼럼·소셜·약관·사업자)를 표시합니다.",
+    "en": "Show the footer (columns, social, legal, business) at the bottom of user pages.",
+    "ja": "ユーザーページ下部にフッター(カラム・SNS・約款・事業者)を表示します。",
+    "zh": "在用户页面底部显示页脚（栏目、社交、条款、商家信息）。",
+    "ru": "Показывать футер (колонки, соцсети, legal, компания) внизу страниц.",
+    "fr": "Afficher le pied de page (colonnes, social, légal, société) en bas des pages.",
+    "de": "Footer (Spalten, Social, Legal, Firma) am unteren Rand der Seiten anzeigen."
+  },
+  "layout.footer.editorDesc": {
+    "ko": "사이트 맨 아래 푸터를 꾸밉니다. 저장하면 바로 반영됩니다.",
+    "en": "Customize the site footer. Changes apply after save.",
+    "ja": "サイト下部フッターを編集。保存ですぐ反映。",
+    "zh": "自定义站点页脚。保存后立即生效。",
+    "ru": "Настройка футера. После сохранения сразу на сайте.",
+    "fr": "Personnalisez le pied de page. Appliqué après enregistrement.",
+    "de": "Footer anpassen. Nach Speichern sofort sichtbar."
+  },
+  "layout.footer.ux.intro": {
+    "ko": "사이트 맨 아래에 보이는 영역입니다. 위에서부터 ① 메뉴 링크 → ② SNS 아이콘 → ③ 약관·사업자 순으로 구성됩니다.",
+    "en": "This is the bottom of every page: ① menu links → ② social icons → ③ legal & business.",
+    "ja": "ページ最下部です。上から ①メニュー → ②SNS → ③約款・事業者 の順です。",
+    "zh": "页面最底部：①菜单链接 → ②社交图标 → ③条款与商家。",
+    "ru": "Низ страницы: ① ссылки → ② соцсети → ③ legal и компания.",
+    "fr": "Bas de page : ① menus → ② réseaux → ③ légal et société.",
+    "de": "Seitenfuß: ① Menülinks → ② Social → ③ Legal & Firma."
+  },
+  "layout.footer.ux.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Laden…"
+  },
+  "layout.footer.ux.showFooter": {
+    "ko": "푸터 보이기",
+    "en": "Show footer",
+    "ja": "フッターを表示",
+    "zh": "显示页脚",
+    "ru": "Показывать футер",
+    "fr": "Afficher le pied de page",
+    "de": "Footer anzeigen"
+  },
+  "layout.footer.ux.showFooterHint": {
+    "ko": "끄면 모든 사용자 페이지에서 하단 푸터가 숨겨집니다.",
+    "en": "When off, the footer is hidden on all user pages.",
+    "ja": "オフにすると全ユーザーページで非表示になります。",
+    "zh": "关闭后所有用户页不显示页脚。",
+    "ru": "Если выкл., футер скрыт на всех страницах.",
+    "fr": "Si désactivé, le pied de page est masqué partout.",
+    "de": "Aus = Footer auf allen Seiten ausgeblendet."
+  },
+  "layout.footer.ux.preview": {
+    "ko": "미리보기",
+    "en": "Preview",
+    "ja": "プレビュー",
+    "zh": "预览",
+    "ru": "Превью",
+    "fr": "Aperçu",
+    "de": "Vorschau"
+  },
+  "layout.footer.ux.previewEmpty": {
+    "ko": "아직 메뉴·SNS가 없습니다. 아래에서 추가해 보세요.",
+    "en": "No menus or social yet. Add them below.",
+    "ja": "メニュー・SNSはまだありません。下で追加してください。",
+    "zh": "还没有菜单或社交。请在下方添加。",
+    "ru": "Пока нет меню и соцсетей. Добавьте ниже.",
+    "fr": "Pas encore de menus ni de réseaux. Ajoutez-en ci-dessous.",
+    "de": "Noch keine Menüs/Social. Unten hinzufügen."
+  },
+  "layout.footer.ux.previewBiz": {
+    "ko": "사업자 정보 ▾",
+    "en": "Business info ▾",
+    "ja": "事業者情報 ▾",
+    "zh": "商家信息 ▾",
+    "ru": "Компания ▾",
+    "fr": "Infos société ▾",
+    "de": "Firmeninfo ▾"
+  },
+  "layout.footer.ux.sec1Title": {
+    "ko": "메뉴 링크",
+    "en": "Menu links",
+    "ja": "メニューリンク",
+    "zh": "菜单链接",
+    "ru": "Ссылки меню",
+    "fr": "Liens de menu",
+    "de": "Menülinks"
+  },
+  "layout.footer.ux.sec1Hint": {
+    "ko": "푸터 위쪽에 가로로 나열되는 링크 묶음입니다. 「메뉴 그룹」은 제목+목록, 「바로가기」는 아이콘+이름입니다.",
+    "en": "Link groups across the top. “Menu group” = title + list. “Shortcuts” = icon + name.",
+    "ja": "上部の横並びリンク。「メニューグループ」=タイトル+一覧、「ショートカット」=アイコン+名前。",
+    "zh": "顶部横向链接。「菜单组」=标题+列表；「快捷」=图标+名称。",
+    "ru": "Группы ссылок сверху. «Группа» = заголовок+список. «Ярлыки» = иконка+имя.",
+    "fr": "Groupes de liens en haut. « Groupe » = titre + liste. « Raccourcis » = icône + nom.",
+    "de": "Linkgruppen oben. „Gruppe“ = Titel+Liste. „Shortcuts“ = Icon+Name."
+  },
+  "layout.footer.ux.sec1Empty": {
+    "ko": "메뉴가 비어 있습니다. 위의 버튼으로 그룹을 추가하세요.",
+    "en": "No menus yet. Use the buttons above to add a group.",
+    "ja": "メニューが空です。上のボタンで追加してください。",
+    "zh": "暂无菜单。请用上方按钮添加。",
+    "ru": "Меню пусто. Добавьте группу кнопками выше.",
+    "fr": "Aucun menu. Ajoutez un groupe avec les boutons ci-dessus.",
+    "de": "Keine Menüs. Oben Gruppe hinzufügen."
+  },
+  "layout.footer.ux.addMenuGroup": {
+    "ko": "메뉴 그룹 추가",
+    "en": "Add menu group",
+    "ja": "メニューグループ追加",
+    "zh": "添加菜单组",
+    "ru": "Добавить группу",
+    "fr": "Ajouter un groupe",
+    "de": "Menügruppe hinzufügen"
+  },
+  "layout.footer.ux.addQuick": {
+    "ko": "바로가기 추가 (아이콘)",
+    "en": "Add shortcuts (icons)",
+    "ja": "ショートカット追加(アイコン)",
+    "zh": "添加快捷（图标）",
+    "ru": "Ярлыки (иконки)",
+    "fr": "Raccourcis (icônes)",
+    "de": "Shortcuts (Icons)"
+  },
+  "layout.footer.ux.sampleGroupTitle": {
+    "ko": "회사",
+    "en": "Company",
+    "ja": "会社",
+    "zh": "公司",
+    "ru": "Компания",
+    "fr": "Entreprise",
+    "de": "Unternehmen"
+  },
+  "layout.footer.ux.sampleLink": {
+    "ko": "새 링크",
+    "en": "New link",
+    "ja": "新しいリンク",
+    "zh": "新链接",
+    "ru": "Новая ссылка",
+    "fr": "Nouveau lien",
+    "de": "Neuer Link"
+  },
+  "layout.footer.ux.sampleLegal": {
+    "ko": "이용약관",
+    "en": "Terms",
+    "ja": "利用規約",
+    "zh": "使用条款",
+    "ru": "Условия",
+    "fr": "Conditions",
+    "de": "AGB"
+  },
+  "layout.footer.ux.groupMenu": {
+    "ko": "메뉴 그룹 {n}",
+    "en": "Menu group {n}",
+    "ja": "メニューグループ {n}",
+    "zh": "菜单组 {n}",
+    "ru": "Группа {n}",
+    "fr": "Groupe {n}",
+    "de": "Gruppe {n}"
+  },
+  "layout.footer.ux.groupQuick": {
+    "ko": "바로가기 {n}",
+    "en": "Shortcuts {n}",
+    "ja": "ショートカット {n}",
+    "zh": "快捷 {n}",
+    "ru": "Ярлыки {n}",
+    "fr": "Raccourcis {n}",
+    "de": "Shortcuts {n}"
+  },
+  "layout.footer.ux.groupTitlePh": {
+    "ko": "그룹 제목 (예: 회사, 서비스)",
+    "en": "Group title (e.g. Company, Service)",
+    "ja": "グループ名 (例: 会社・サービス)",
+    "zh": "组标题（如：公司、服务）",
+    "ru": "Заголовок (напр. Компания)",
+    "fr": "Titre du groupe (ex. Entreprise)",
+    "de": "Gruppentitel (z. B. Unternehmen)"
+  },
+  "layout.footer.ux.quickNoTitle": {
+    "ko": "아이콘+이름만 표시됩니다 (제목 줄 없음).",
+    "en": "Shows icon + name only (no title row).",
+    "ja": "アイコン+名前のみ (タイトルなし)。",
+    "zh": "仅显示图标+名称（无标题）。",
+    "ru": "Только иконка+имя (без заголовка).",
+    "fr": "Icône + nom uniquement (pas de titre).",
+    "de": "Nur Icon + Name (ohne Titel)."
+  },
+  "layout.footer.ux.removeGroup": {
+    "ko": "삭제",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Entfernen"
+  },
+  "layout.footer.ux.addLink": {
+    "ko": "링크 추가",
+    "en": "Add link",
+    "ja": "リンク追加",
+    "zh": "添加链接",
+    "ru": "Добавить ссылку",
+    "fr": "Ajouter un lien",
+    "de": "Link hinzufügen"
+  },
+  "layout.footer.ux.itemsMax": {
+    "ko": "그룹당 링크는 최대 {n}개입니다.",
+    "en": "Up to {n} links per group.",
+    "ja": "グループあたりリンクは最大{n}件です。",
+    "zh": "每组最多 {n} 个链接。",
+    "ru": "Не более {n} ссылок в группе.",
+    "fr": "Jusqu’à {n} liens par groupe.",
+    "de": "Maximal {n} Links pro Gruppe."
+  },
+  "layout.footer.ux.namePh": {
+    "ko": "표시 이름",
+    "en": "Label",
+    "ja": "表示名",
+    "zh": "显示名称",
+    "ru": "Название",
+    "fr": "Libellé",
+    "de": "Anzeigename"
+  },
+  "layout.footer.ux.urlPh": {
+    "ko": "주소 (/about 또는 https://…)",
+    "en": "URL (/about or https://…)",
+    "ja": "URL (/about または https://…)",
+    "zh": "地址 (/about 或 https://…)",
+    "ru": "URL (/about или https://…)",
+    "fr": "URL (/about ou https://…)",
+    "de": "URL (/about oder https://…)"
+  },
+  "layout.footer.ux.linksEmpty": {
+    "ko": "링크가 없습니다. 「링크 추가」를 누르세요.",
+    "en": "No links. Click “Add link”.",
+    "ja": "リンクがありません。「リンク追加」を押してください。",
+    "zh": "暂无链接。请点击“添加链接”。",
+    "ru": "Нет ссылок. Нажмите «Добавить».",
+    "fr": "Aucun lien. Cliquez sur « Ajouter un lien ».",
+    "de": "Keine Links. „Link hinzufügen“ klicken."
+  },
+  "layout.footer.ux.showI18n": {
+    "ko": "다른 언어 이름…",
+    "en": "Other languages…",
+    "ja": "他言語名…",
+    "zh": "其他语言…",
+    "ru": "Другие языки…",
+    "fr": "Autres langues…",
+    "de": "Andere Sprachen…"
+  },
+  "layout.footer.ux.hideI18n": {
+    "ko": "다른 언어 접기",
+    "en": "Hide languages",
+    "ja": "他言語を閉じる",
+    "zh": "收起语言",
+    "ru": "Скрыть языки",
+    "fr": "Masquer les langues",
+    "de": "Sprachen ausblenden"
+  },
+  "layout.footer.ux.sec2Title": {
+    "ko": "SNS 아이콘",
+    "en": "Social icons",
+    "ja": "SNSアイコン",
+    "zh": "社交图标",
+    "ru": "Иконки соцсетей",
+    "fr": "Icônes sociales",
+    "de": "Social-Icons"
+  },
+  "layout.footer.ux.sec2Hint": {
+    "ko": "오른쪽 위 원형 아이콘입니다. 아이콘을 누른 뒤 주소만 붙여 넣으면 됩니다.",
+    "en": "Round icons on the top right. Click an icon, then paste the URL.",
+    "ja": "右上の丸いアイコン。アイコンを押してURLを貼るだけです。",
+    "zh": "右上圆形图标。点图标后粘贴地址即可。",
+    "ru": "Круглые иконки справа. Нажмите и вставьте URL.",
+    "fr": "Icônes rondes en haut à droite. Cliquez puis collez l’URL.",
+    "de": "Runde Icons oben rechts. Icon klicken, URL einfügen."
+  },
+  "layout.footer.ux.sec2Empty": {
+    "ko": "SNS가 없습니다. 아래 아이콘을 눌러 추가하세요.",
+    "en": "No social links. Click an icon below to add one.",
+    "ja": "SNSがありません。下のアイコンで追加。",
+    "zh": "暂无社交。点击下方图标添加。",
+    "ru": "Нет соцсетей. Нажмите иконку ниже.",
+    "fr": "Aucun réseau. Cliquez une icône ci-dessous.",
+    "de": "Keine Social-Links. Unten Icon klicken."
+  },
+  "layout.footer.ux.addOtherSns": {
+    "ko": "기타 추가",
+    "en": "Add other",
+    "ja": "その他追加",
+    "zh": "添加其他",
+    "ru": "Другое",
+    "fr": "Autre",
+    "de": "Sonstiges"
+  },
+  "layout.footer.ux.snsUrlPh": {
+    "ko": "https://instagram.com/…",
+    "en": "https://instagram.com/…",
+    "ja": "https://instagram.com/…",
+    "zh": "https://instagram.com/…",
+    "ru": "https://instagram.com/…",
+    "fr": "https://instagram.com/…",
+    "de": "https://instagram.com/…"
+  },
+  "layout.footer.ux.sec3Title": {
+    "ko": "하단 (약관 · 사업자 · 맨 위로)",
+    "en": "Bottom (legal · business · top)",
+    "ja": "下部 (約款・事業者・トップへ)",
+    "zh": "底部（条款·商家·回顶）",
+    "ru": "Низ (legal · компания · наверх)",
+    "fr": "Bas (légal · société · haut)",
+    "de": "Unten (Legal · Firma · nach oben)"
+  },
+  "layout.footer.ux.sec3Hint": {
+    "ko": "푸터 가장 아래 줄입니다. 켜고 끌 항목만 선택하면 됩니다.",
+    "en": "The very bottom of the footer. Just toggle what you need.",
+    "ja": "フッター最下段。必要な項目だけオンにしてください。",
+    "zh": "页脚最底部。按需开关即可。",
+    "ru": "Самый низ футера. Включите нужное.",
+    "fr": "Tout en bas. Activez seulement ce qu’il faut.",
+    "de": "Ganz unten. Nur gewünschtes einschalten."
+  },
+  "layout.footer.ux.optBiz": {
+    "ko": "사업자 정보 접기",
+    "en": "Business info (collapsible)",
+    "ja": "事業者情報(折りたたみ)",
+    "zh": "商家信息（可折叠）",
+    "ru": "Данные компании (сворач.)",
+    "fr": "Infos société (repliable)",
+    "de": "Firmeninfo (einklappbar)"
+  },
+  "layout.footer.ux.optBizHint": {
+    "ko": "사이트 설정에 적어 둔 회사 정보를 표시합니다. (내용 수정은 사이트 설정에서)",
+    "en": "Shows company info from Site settings. Edit content there.",
+    "ja": "サイト設定の会社情報を表示。内容はサイト設定で編集。",
+    "zh": "显示站点设置中的公司信息。内容请在站点设置中改。",
+    "ru": "Данные из настроек сайта. Править там.",
+    "fr": "Infos des paramètres du site. Modifier là-bas.",
+    "de": "Firmeninfo aus Site-Einstellungen. Dort bearbeiten."
+  },
+  "layout.footer.ux.optCopy": {
+    "ko": "저작권 문구 (©)",
+    "en": "Copyright line (©)",
+    "ja": "著作権表示 (©)",
+    "zh": "版权行 (©)",
+    "ru": "Строка ©",
+    "fr": "Ligne ©",
+    "de": "Copyright-Zeile (©)"
+  },
+  "layout.footer.ux.optCopyHint": {
+    "ko": "비우면 사이트 이름으로 자동 표시됩니다.",
+    "en": "If empty, the site name is used automatically.",
+    "ja": "空ならサイト名が自動表示されます。",
+    "zh": "留空则自动使用站点名。",
+    "ru": "Пусто = имя сайта.",
+    "fr": "Vide = nom du site.",
+    "de": "Leer = Site-Name."
+  },
+  "layout.footer.ux.optTop": {
+    "ko": "「맨 위로」 버튼",
+    "en": "“Back to top” button",
+    "ja": "「トップへ」ボタン",
+    "zh": "“回到顶部”按钮",
+    "ru": "Кнопка «наверх»",
+    "fr": "Bouton « haut de page »",
+    "de": "„Nach oben“-Button"
+  },
+  "layout.footer.ux.optTopHint": {
+    "ko": "화면 오른쪽 아래에 동그란 화살표 버튼이 생깁니다.",
+    "en": "A round arrow button appears at the bottom-right.",
+    "ja": "右下に丸い矢印ボタンが出ます。",
+    "zh": "右下角出现圆形箭头按钮。",
+    "ru": "Круглая кнопка справа внизу.",
+    "fr": "Bouton rond en bas à droite.",
+    "de": "Runder Pfeil unten rechts."
+  },
+  "layout.footer.ux.copyCustom": {
+    "ko": "저작권 문구 (선택)",
+    "en": "Custom copyright (optional)",
+    "ja": "著作権テキスト (任意)",
+    "zh": "自定义版权（可选）",
+    "ru": "Свой © (необяз.)",
+    "fr": "Copyright perso (optionnel)",
+    "de": "Eigenes © (optional)"
+  },
+  "layout.footer.ux.legalTitle": {
+    "ko": "약관·정책 링크",
+    "en": "Legal links",
+    "ja": "約款・ポリシー",
+    "zh": "条款链接",
+    "ru": "Legal-ссылки",
+    "fr": "Liens légaux",
+    "de": "Legal-Links"
+  },
+  "layout.footer.ux.legalHint": {
+    "ko": "이용약관, 개인정보 등 한 줄로 이어지는 링크입니다.",
+    "en": "Terms, privacy, etc. shown in one line.",
+    "ja": "利用規約・プライバシーなど1行のリンク。",
+    "zh": "条款、隐私等单行链接。",
+    "ru": "Условия, privacy — в одну строку.",
+    "fr": "CGU, confidentialité… sur une ligne.",
+    "de": "AGB, Datenschutz usw. in einer Zeile."
+  },
+  "layout.footer.ux.addLegal": {
+    "ko": "약관 링크 추가",
+    "en": "Add legal link",
+    "ja": "約款リンク追加",
+    "zh": "添加条款链接",
+    "ru": "Добавить legal",
+    "fr": "Ajouter un lien légal",
+    "de": "Legal-Link hinzufügen"
+  },
+  "layout.footer.ux.legalEmpty": {
+    "ko": "약관 링크가 없습니다. 필요하면 추가하세요.",
+    "en": "No legal links. Add if needed.",
+    "ja": "約款リンクがありません。必要なら追加。",
+    "zh": "暂无条款链接。需要时可添加。",
+    "ru": "Нет legal-ссылок. Добавьте при необходимости.",
+    "fr": "Aucun lien légal. Ajoutez si besoin.",
+    "de": "Keine Legal-Links. Bei Bedarf hinzufügen."
+  },
+  "layout.footer.ux.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "layout.footer.ux.reset": {
+    "ko": "처음 상태로",
+    "en": "Reset to default",
+    "ja": "初期状態に戻す",
+    "zh": "恢复默认",
+    "ru": "Сбросить",
+    "fr": "Réinitialiser",
+    "de": "Zurücksetzen"
+  },
+  "layout.footer.ux.invalidHint": {
+    "ko": "입력을 확인해 주세요. 표시 이름은 비울 수 없고, 주소는 /경로 또는 https://사이트 형태여야 합니다. SNS 주소도 채워 주세요.",
+    "en": "Check inputs: labels can’t be empty; URLs must be /path or https://host. Fill social URLs too.",
+    "ja": "入力を確認: 名前は必須、URLは /path か https://。SNS URLも入力。",
+    "zh": "请检查：名称不能空；地址须为 /path 或 https://。社交地址也请填写。",
+    "ru": "Проверьте: имя обязательно; URL = /path или https://. Заполните URL соцсетей.",
+    "fr": "Vérifiez : libellé requis ; URL = /chemin ou https://. Remplissez aussi les URL sociales.",
+    "de": "Prüfen: Name Pflicht; URL = /Pfad oder https://. Social-URLs ausfüllen."
+  },
+  "layout.footer.options": {
+    "ko": "하단 옵션",
+    "en": "Bottom options",
+    "ja": "下部オプション",
+    "zh": "底部选项",
+    "ru": "Нижние опции",
+    "fr": "Options bas de page",
+    "de": "Untere Optionen"
+  },
+  "layout.footer.opt.business": {
+    "ko": "사업자 정보 (사이트 설정 연동)",
+    "en": "Business info (from site settings)",
+    "ja": "事業者情報（サイト設定）",
+    "zh": "商家信息（站点设置）",
+    "ru": "Данные компании (из настроек сайта)",
+    "fr": "Infos société (paramètres du site)",
+    "de": "Firmeninfo (aus Site-Einstellungen)"
+  },
+  "layout.footer.opt.copyright": {
+    "ko": "저작권 문구",
+    "en": "Copyright line",
+    "ja": "著作権表示",
+    "zh": "版权行",
+    "ru": "Строка ©",
+    "fr": "Ligne de copyright",
+    "de": "Copyright-Zeile"
+  },
+  "layout.footer.opt.top": {
+    "ko": "맨 위로 버튼",
+    "en": "Back to top button",
+    "ja": "トップへボタン",
+    "zh": "回到顶部按钮",
+    "ru": "Кнопка «наверх»",
+    "fr": "Bouton haut de page",
+    "de": "Nach-oben-Button"
+  },
+  "layout.footer.copyrightText": {
+    "ko": "저작권 문구 (비우면 사이트명 기본)",
+    "en": "Copyright text (empty = site name default)",
+    "ja": "著作権テキスト（空ならサイト名）",
+    "zh": "版权文案（空则用站点名）",
+    "ru": "Текст © (пусто = имя сайта)",
+    "fr": "Texte © (vide = nom du site)",
+    "de": "Copyright-Text (leer = Site-Name)"
+  },
+  "layout.footer.copyrightPlaceholder": {
+    "ko": "© 2026 My Site",
+    "en": "© 2026 My Site",
+    "ja": "© 2026 My Site",
+    "zh": "© 2026 My Site",
+    "ru": "© 2026 My Site",
+    "fr": "© 2026 My Site",
+    "de": "© 2026 My Site"
+  },
+  "layout.footer.columns": {
+    "ko": "칼럼",
+    "en": "Columns",
+    "ja": "カラム",
+    "zh": "栏目",
+    "ru": "Колонки",
+    "fr": "Colonnes",
+    "de": "Spalten"
+  },
+  "layout.footer.addColumn": {
+    "ko": "칼럼 추가",
+    "en": "Add column",
+    "ja": "カラム追加",
+    "zh": "添加栏目",
+    "ru": "Добавить колонку",
+    "fr": "Ajouter une colonne",
+    "de": "Spalte hinzufügen"
+  },
+  "layout.footer.columnsEmpty": {
+    "ko": "칼럼이 없습니다. 추가하면 상단에 그룹 링크가 표시됩니다.",
+    "en": "No columns. Add some to show grouped links at the top.",
+    "ja": "カラムがありません。追加すると上部にグループリンクが表示されます。",
+    "zh": "暂无栏目。添加后会在顶部显示分组链接。",
+    "ru": "Нет колонок. Добавьте, чтобы показать группы ссылок сверху.",
+    "fr": "Aucune colonne. Ajoutez-en pour afficher des groupes de liens.",
+    "de": "Keine Spalten. Fügen Sie welche hinzu für gruppierte Links oben."
+  },
+  "layout.footer.column.defaultTitle": {
+    "ko": "새 칼럼",
+    "en": "New column",
+    "ja": "新しいカラム",
+    "zh": "新栏目",
+    "ru": "Новая колонка",
+    "fr": "Nouvelle colonne",
+    "de": "Neue Spalte"
+  },
+  "layout.footer.columnTitle": {
+    "ko": "칼럼 제목",
+    "en": "Column title",
+    "ja": "カラムタイトル",
+    "zh": "栏目标题",
+    "ru": "Заголовок колонки",
+    "fr": "Titre de colonne",
+    "de": "Spaltentitel"
+  },
+  "layout.footer.kind.links": {
+    "ko": "텍스트 링크",
+    "en": "Text links",
+    "ja": "テキストリンク",
+    "zh": "文字链接",
+    "ru": "Текст. ссылки",
+    "fr": "Liens texte",
+    "de": "Textlinks"
+  },
+  "layout.footer.kind.iconLinks": {
+    "ko": "아이콘 + 링크",
+    "en": "Icon + link",
+    "ja": "アイコン+リンク",
+    "zh": "图标+链接",
+    "ru": "Иконка + ссылка",
+    "fr": "Icône + lien",
+    "de": "Icon + Link"
+  },
+  "layout.footer.kind.linksHint": {
+    "ko": "제목 + 텍스트 링크 목록. 공개 푸터에서 가로 칼럼으로 나열됩니다.",
+    "en": "Title + text links. Shown as a horizontal column on the public footer.",
+    "ja": "タイトル+テキストリンク。公開フッターで横並びカラムになります。",
+    "zh": "标题+文字链接。公开页脚横向排列为栏目。",
+    "ru": "Заголовок + текстовые ссылки. Колонка в публичном футере.",
+    "fr": "Titre + liens texte. Colonne horizontale sur le pied de page public.",
+    "de": "Titel + Textlinks. Als Spalte im öffentlichen Footer."
+  },
+  "layout.footer.kind.iconLinksHint": {
+    "ko": "고객센터형: 제목 없이 아이콘+라벨 행만 표시됩니다 (RIDI 참고).",
+    "en": "Support-style: icon + label rows only, no section title (RIDI-like).",
+    "ja": "サポート型: タイトルなしでアイコン+ラベル行のみ(RIDI式)。",
+    "zh": "客服型：无标题，仅图标+标签行（参考 RIDI）。",
+    "ru": "Как support: только иконка+подпись, без заголовка (как RIDI).",
+    "fr": "Style support : lignes icône+libellé sans titre (type RIDI).",
+    "de": "Support-Stil: nur Icon+Label, ohne Titel (RIDI-ähnlich)."
+  },
+  "layout.footer.columnTitleIconHint": {
+    "ko": "(아이콘 칼럼 — 제목 비표시)",
+    "en": "(icon column — title hidden)",
+    "ja": "(アイコンカラム — タイトル非表示)",
+    "zh": "（图标栏 — 不显示标题）",
+    "ru": "(иконки — заголовок скрыт)",
+    "fr": "(colonne icônes — titre masqué)",
+    "de": "(Icon-Spalte — Titel ausgeblendet)"
+  },
+  "layout.footer.network.facebook": {
+    "ko": "페이스북",
+    "en": "Facebook",
+    "ja": "Facebook",
+    "zh": "Facebook",
+    "ru": "Facebook",
+    "fr": "Facebook",
+    "de": "Facebook"
+  },
+  "layout.footer.network.instagram": {
+    "ko": "인스타그램",
+    "en": "Instagram",
+    "ja": "Instagram",
+    "zh": "Instagram",
+    "ru": "Instagram",
+    "fr": "Instagram",
+    "de": "Instagram"
+  },
+  "layout.footer.network.x": {
+    "ko": "X (트위터)",
+    "en": "X (Twitter)",
+    "ja": "X (Twitter)",
+    "zh": "X (Twitter)",
+    "ru": "X (Twitter)",
+    "fr": "X (Twitter)",
+    "de": "X (Twitter)"
+  },
+  "layout.footer.network.youtube": {
+    "ko": "유튜브",
+    "en": "YouTube",
+    "ja": "YouTube",
+    "zh": "YouTube",
+    "ru": "YouTube",
+    "fr": "YouTube",
+    "de": "YouTube"
+  },
+  "layout.footer.network.tiktok": {
+    "ko": "틱톡",
+    "en": "TikTok",
+    "ja": "TikTok",
+    "zh": "TikTok",
+    "ru": "TikTok",
+    "fr": "TikTok",
+    "de": "TikTok"
+  },
+  "layout.footer.network.blog": {
+    "ko": "블로그",
+    "en": "Blog",
+    "ja": "ブログ",
+    "zh": "博客",
+    "ru": "Блог",
+    "fr": "Blog",
+    "de": "Blog"
+  },
+  "layout.footer.network.github": {
+    "ko": "GitHub",
+    "en": "GitHub",
+    "ja": "GitHub",
+    "zh": "GitHub",
+    "ru": "GitHub",
+    "fr": "GitHub",
+    "de": "GitHub"
+  },
+  "layout.footer.network.linkedin": {
+    "ko": "LinkedIn",
+    "en": "LinkedIn",
+    "ja": "LinkedIn",
+    "zh": "LinkedIn",
+    "ru": "LinkedIn",
+    "fr": "LinkedIn",
+    "de": "LinkedIn"
+  },
+  "layout.footer.network.other": {
+    "ko": "기타",
+    "en": "Other",
+    "ja": "その他",
+    "zh": "其他",
+    "ru": "Другое",
+    "fr": "Autre",
+    "de": "Sonstiges"
+  },
+  "layout.footer.itemIcon.label": {
+    "ko": "아이콘",
+    "en": "Icon",
+    "ja": "アイコン",
+    "zh": "图标",
+    "ru": "Иконка",
+    "fr": "Icône",
+    "de": "Icon"
+  },
+  "layout.footer.itemIcon.headphones": {
+    "ko": "고객센터",
+    "en": "Support",
+    "ja": "サポート",
+    "zh": "客服",
+    "ru": "Поддержка",
+    "fr": "Support",
+    "de": "Support"
+  },
+  "layout.footer.itemIcon.megaphone": {
+    "ko": "공지",
+    "en": "Notice",
+    "ja": "お知らせ",
+    "zh": "公告",
+    "ru": "Объявление",
+    "fr": "Annonce",
+    "de": "Hinweis"
+  },
+  "layout.footer.itemIcon.book": {
+    "ko": "문서",
+    "en": "Docs",
+    "ja": "ドキュメント",
+    "zh": "文档",
+    "ru": "Документы",
+    "fr": "Docs",
+    "de": "Docs"
+  },
+  "layout.footer.itemIcon.mail": {
+    "ko": "메일",
+    "en": "Mail",
+    "ja": "メール",
+    "zh": "邮件",
+    "ru": "Почта",
+    "fr": "Mail",
+    "de": "Mail"
+  },
+  "layout.footer.itemIcon.chat": {
+    "ko": "채팅",
+    "en": "Chat",
+    "ja": "チャット",
+    "zh": "聊天",
+    "ru": "Чат",
+    "fr": "Chat",
+    "de": "Chat"
+  },
+  "layout.footer.addLink": {
+    "ko": "링크 추가",
+    "en": "Add link",
+    "ja": "リンク追加",
+    "zh": "添加链接",
+    "ru": "Добавить ссылку",
+    "fr": "Ajouter un lien",
+    "de": "Link hinzufügen"
+  },
+  "layout.footer.linksEmpty": {
+    "ko": "링크가 없습니다.",
+    "en": "No links.",
+    "ja": "リンクがありません。",
+    "zh": "暂无链接。",
+    "ru": "Нет ссылок.",
+    "fr": "Aucun lien.",
+    "de": "Keine Links."
+  },
+  "layout.footer.link.defaultLabel": {
+    "ko": "링크",
+    "en": "Link",
+    "ja": "リンク",
+    "zh": "链接",
+    "ru": "Ссылка",
+    "fr": "Lien",
+    "de": "Link"
+  },
+  "layout.footer.social": {
+    "ko": "소셜",
+    "en": "Social",
+    "ja": "SNS",
+    "zh": "社交",
+    "ru": "Соцсети",
+    "fr": "Réseaux",
+    "de": "Social"
+  },
+  "layout.footer.addSocial": {
+    "ko": "소셜 추가",
+    "en": "Add social",
+    "ja": "SNS追加",
+    "zh": "添加社交",
+    "ru": "Добавить соцсеть",
+    "fr": "Ajouter un réseau",
+    "de": "Social hinzufügen"
+  },
+  "layout.footer.socialEmpty": {
+    "ko": "소셜 링크가 없습니다.",
+    "en": "No social links.",
+    "ja": "SNSリンクがありません。",
+    "zh": "暂无社交链接。",
+    "ru": "Нет соцсетей.",
+    "fr": "Aucun réseau.",
+    "de": "Keine Social-Links."
+  },
+  "layout.footer.legal": {
+    "ko": "하단 약관·정책 링크",
+    "en": "Bottom legal links",
+    "ja": "下部の約款・ポリシー",
+    "zh": "底部条款链接",
+    "ru": "Нижние legal-ссылки",
+    "fr": "Liens légaux en bas",
+    "de": "Untere Legal-Links"
+  },
+  "layout.footer.addLegal": {
+    "ko": "약관 링크 추가",
+    "en": "Add legal link",
+    "ja": "約款リンク追加",
+    "zh": "添加条款链接",
+    "ru": "Добавить legal-ссылку",
+    "fr": "Ajouter un lien légal",
+    "de": "Legal-Link hinzufügen"
+  },
+  "layout.footer.legalEmpty": {
+    "ko": "약관 링크가 없습니다. 시드 기본값을 쓰려면 초기화하세요.",
+    "en": "No legal links. Reset to restore defaults.",
+    "ja": "約款リンクがありません。初期化でデフォルトに戻せます。",
+    "zh": "暂无条款链接。可重置为默认。",
+    "ru": "Нет legal-ссылок. Сброс вернёт значения по умолчанию.",
+    "fr": "Aucun lien légal. Réinitialiser pour les défauts.",
+    "de": "Keine Legal-Links. Zurücksetzen stellt Defaults wieder her."
+  },
+  "layout.footer.reset": {
+    "ko": "초기화",
+    "en": "Reset",
+    "ja": "初期化",
+    "zh": "重置",
+    "ru": "Сброс",
+    "fr": "Réinitialiser",
+    "de": "Zurücksetzen"
+  },
+  "layout.footer.resetConfirm": {
+    "ko": "푸터 레이아웃을 기본값으로 되돌릴까요? 커스텀 칼럼·소셜이 삭제됩니다.",
+    "en": "Reset footer layout to defaults? Custom columns and social will be removed.",
+    "ja": "フッターをデフォルトに戻しますか？カスタムカラム・SNSは削除されます。",
+    "zh": "将页脚重置为默认？自定义栏目与社交将被删除。",
+    "ru": "Сбросить футер? Кастомные колонки и соцсети удалятся.",
+    "fr": "Réinitialiser le pied de page ? Colonnes et réseaux personnalisés supprimés.",
+    "de": "Footer zurücksetzen? Eigene Spalten und Social werden entfernt."
+  },
+  "layout.footer.resetDone": {
+    "ko": "푸터를 기본값으로 복원했습니다.",
+    "en": "Footer restored to defaults.",
+    "ja": "フッターをデフォルトに戻しました。",
+    "zh": "页脚已恢复默认。",
+    "ru": "Футер сброшен к значениям по умолчанию.",
+    "fr": "Pied de page restauré par défaut.",
+    "de": "Footer auf Standard zurückgesetzt."
+  },
+  "layout.footer.top": {
+    "ko": "맨 위로",
+    "en": "Back to top",
+    "ja": "トップへ",
+    "zh": "回到顶部",
+    "ru": "Наверх",
+    "fr": "Haut de page",
+    "de": "Nach oben"
+  },
+  "layout.footer.scrollUp": {
+    "ko": "한 화면 위로",
+    "en": "Scroll up",
+    "ja": "1画面上へ",
+    "zh": "向上滚动",
+    "ru": "Прокрутить вверх",
+    "fr": "Défiler vers le haut",
+    "de": "Nach oben scrollen"
+  },
+  "layout.footer.scrollDown": {
+    "ko": "한 화면 아래로",
+    "en": "Scroll down",
+    "ja": "1画面下へ",
+    "zh": "向下滚动",
+    "ru": "Прокрутить вниз",
+    "fr": "Défiler vers le bas",
+    "de": "Nach unten scrollen"
+  },
+  "layout.footer.biz.title": {
+    "ko": "사업자 정보",
+    "en": "Business information",
+    "ja": "事業者情報",
+    "zh": "商家信息",
+    "ru": "Данные компании",
+    "fr": "Informations société",
+    "de": "Firmeninformationen"
+  },
+  "layout.footer.biz.trigger": {
+    "ko": "{name} 사업자 정보",
+    "en": "{name} business info",
+    "ja": "{name} 事業者情報",
+    "zh": "{name} 商家信息",
+    "ru": "{name} — данные компании",
+    "fr": "Infos société {name}",
+    "de": "{name} Firmeninfo"
+  },
+  "layout.footer.seed.cs": {
+    "ko": "고객지원",
+    "en": "Support",
+    "ja": "サポート",
+    "zh": "支持",
+    "ru": "Поддержка",
+    "fr": "Assistance",
+    "de": "Support"
+  },
+  "layout.footer.seed.notice": {
+    "ko": "공지사항",
+    "en": "Notices",
+    "ja": "お知らせ",
+    "zh": "公告",
+    "ru": "Объявления",
+    "fr": "Annonces",
+    "de": "Mitteilungen"
+  },
+  "layout.footer.seed.company": {
+    "ko": "회사",
+    "en": "Company",
+    "ja": "会社",
+    "zh": "公司",
+    "ru": "Компания",
+    "fr": "Entreprise",
+    "de": "Unternehmen"
+  },
+  "layout.footer.seed.about": {
+    "ko": "회사 소개",
+    "en": "About",
+    "ja": "会社概要",
+    "zh": "公司介绍",
+    "ru": "О компании",
+    "fr": "À propos",
+    "de": "Über uns"
+  },
+  "layout.footer.biz.ceo": {
+    "ko": "대표",
+    "en": "CEO",
+    "ja": "代表",
+    "zh": "代表",
+    "ru": "CEO",
+    "fr": "Dirigeant",
+    "de": "Geschäftsführer"
+  },
+  "layout.footer.biz.businessNumber": {
+    "ko": "사업자등록번호",
+    "en": "Business number",
+    "ja": "事業者登録番号",
+    "zh": "营业执照号",
+    "ru": "Рег. номер",
+    "fr": "N° d'entreprise",
+    "de": "Handelsregisternr."
+  },
+  "layout.footer.biz.telecom": {
+    "ko": "통신판매업",
+    "en": "Mail-order license",
+    "ja": "通信販売",
+    "zh": "电信业务许可",
+    "ru": "Лицензия торговли",
+    "fr": "Licence vente à distance",
+    "de": "Fernabsatzlizenz"
+  },
+  "layout.footer.biz.address": {
+    "ko": "주소",
+    "en": "Address",
+    "ja": "住所",
+    "zh": "地址",
+    "ru": "Адрес",
+    "fr": "Adresse",
+    "de": "Adresse"
+  },
+  "layout.footer.biz.phone": {
+    "ko": "전화",
+    "en": "Phone",
+    "ja": "電話",
+    "zh": "电话",
+    "ru": "Телефон",
+    "fr": "Téléphone",
+    "de": "Telefon"
+  },
+  "layout.footer.biz.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Email",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "layout.footer.biz.hosting": {
+    "ko": "호스팅",
+    "en": "Hosting",
+    "ja": "ホスティング",
+    "zh": "托管",
+    "ru": "Хостинг",
+    "fr": "Hébergement",
+    "de": "Hosting"
+  },
+  "layout.link.addTitle": {
+    "ko": "링크 추가",
+    "en": "Add link",
+    "ja": "リンクを追加",
+    "zh": "添加链接",
+    "ru": "Добавить ссылку",
+    "fr": "Ajouter un lien",
+    "de": "Link hinzufügen"
+  },
+  "layout.link.add": {
+    "ko": "링크 추가",
+    "en": "Add link",
+    "ja": "リンクを追加",
+    "zh": "添加链接",
+    "ru": "Добавить ссылку",
+    "fr": "Ajouter un lien",
+    "de": "Link hinzufügen"
+  },
+  "layout.link.namePlaceholder": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "layout.link.urlPlaceholder": {
+    "ko": "/about 또는 https://...",
+    "en": "/about or https://...",
+    "ja": "/about または https://...",
+    "zh": "/about 或 https://...",
+    "ru": "/about или https://...",
+    "fr": "/about ou https://...",
+    "de": "/about oder https://..."
+  },
+  "layout.link.urlOnlyPlaceholder": {
+    "ko": "URL",
+    "en": "URL",
+    "ja": "URL",
+    "zh": "URL",
+    "ru": "URL",
+    "fr": "URL",
+    "de": "URL"
+  },
+  "layout.link.empty": {
+    "ko": "링크가 없습니다. 위에서 추가하세요.",
+    "en": "No links. Add one above.",
+    "ja": "リンクがありません。上から追加してください。",
+    "zh": "暂无链接。请在上方添加。",
+    "ru": "Ссылок нет. Добавьте их выше.",
+    "fr": "Aucun lien. Ajoutez-en un ci-dessus.",
+    "de": "Keine Links. Fügen Sie oben einen hinzu."
+  },
+  "layout.link.visibleOn": {
+    "ko": "노출 중 (클릭 시 숨김)",
+    "en": "Visible (click to hide)",
+    "ja": "表示中（クリックで非表示）",
+    "zh": "显示中（点击隐藏）",
+    "ru": "Показывается (нажмите, чтобы скрыть)",
+    "fr": "Visible (cliquer pour masquer)",
+    "de": "Sichtbar (zum Ausblenden klicken)"
+  },
+  "layout.link.visibleOff": {
+    "ko": "숨김 (클릭 시 노출)",
+    "en": "Hidden (click to show)",
+    "ja": "非表示（クリックで表示）",
+    "zh": "已隐藏（点击显示）",
+    "ru": "Скрыто (нажмите, чтобы показать)",
+    "fr": "Masqué (cliquer pour afficher)",
+    "de": "Ausgeblendet (zum Anzeigen klicken)"
+  },
+  "layout.link.visibilityToggle": {
+    "ko": "노출 토글",
+    "en": "Toggle visibility",
+    "ja": "表示の切り替え",
+    "zh": "切换可见性",
+    "ru": "Переключить видимость",
+    "fr": "Basculer la visibilité",
+    "de": "Sichtbarkeit umschalten"
+  },
+  "layout.action.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "layout.action.moveUp": {
+    "ko": "위로",
+    "en": "Move up",
+    "ja": "上へ",
+    "zh": "上移",
+    "ru": "Вверх",
+    "fr": "Monter",
+    "de": "Nach oben"
+  },
+  "layout.action.moveDown": {
+    "ko": "아래로",
+    "en": "Move down",
+    "ja": "下へ",
+    "zh": "下移",
+    "ru": "Вниз",
+    "fr": "Descendre",
+    "de": "Nach unten"
+  },
+  "layout.action.remove": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "layout.confirm.removeLink": {
+    "ko": "\"{label}\" 링크를 삭제할까요?",
+    "en": "Delete the \"{label}\" link?",
+    "ja": "「{label}」リンクを削除しますか？",
+    "zh": "要删除链接“{label}”吗？",
+    "ru": "Удалить ссылку «{label}»?",
+    "fr": "Supprimer le lien « {label} » ?",
+    "de": "Link \"{label}\" löschen?"
+  },
+  "layout.toast.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "layout.toast.invalid": {
+    "ko": "입력값이 올바르지 않습니다. 제목·라벨·URL(경로 또는 https://호스트)을 확인하세요.",
+    "en": "Invalid input. Check titles, labels, and URLs (/path or https://host).",
+    "ja": "入力が正しくありません。タイトル・ラベル・URL(/path または https://host)を確認してください。",
+    "zh": "输入无效。请检查标题、标签和 URL（/path 或 https://host）。",
+    "ru": "Некорректный ввод. Проверьте заголовки, метки и URL (/path или https://host).",
+    "fr": "Saisie invalide. Vérifiez titres, libellés et URL (/path ou https://host).",
+    "de": "Ungültige Eingabe. Titel, Labels und URLs (/path oder https://host) prüfen."
+  },
+  "layout.home.title": {
+    "ko": "홈 위젯",
+    "en": "Home widgets",
+    "ja": "Home widgets",
+    "zh": "Home widgets",
+    "ru": "Home widgets",
+    "fr": "Home widgets",
+    "de": "Home widgets"
+  },
+  "layout.home.desc": {
+    "ko": "메인 페이지 블록을 배치·크기 조절합니다. 현재 레이아웃 패키지에 저장됩니다.",
+    "en": "Place and resize main-page blocks. Saved for the current layout package.",
+    "ja": "Place and resize main-page blocks. Saved for the current layout package.",
+    "zh": "Place and resize main-page blocks. Saved for the current layout package.",
+    "ru": "Place and resize main-page blocks. Saved for the current layout package.",
+    "fr": "Place and resize main-page blocks. Saved for the current layout package.",
+    "de": "Place and resize main-page blocks. Saved for the current layout package."
+  },
+  "layout.home.chrome": {
+    "ko": "레이아웃 패키지",
+    "en": "Layout package",
+    "ja": "Layout package",
+    "zh": "Layout package",
+    "ru": "Layout package",
+    "fr": "Layout package",
+    "de": "Layout package"
+  },
+  "layout.home.source": {
+    "ko": "소스",
+    "en": "Source",
+    "ja": "Source",
+    "zh": "Source",
+    "ru": "Source",
+    "fr": "Source",
+    "de": "Source"
+  },
+  "layout.home.source.custom": {
+    "ko": "커스텀",
+    "en": "Custom",
+    "ja": "Custom",
+    "zh": "Custom",
+    "ru": "Custom",
+    "fr": "Custom",
+    "de": "Custom"
+  },
+  "layout.home.source.theme": {
+    "ko": "패키지 기본",
+    "en": "Package default",
+    "ja": "Package default",
+    "zh": "Package default",
+    "ru": "Package default",
+    "fr": "Package default",
+    "de": "Package default"
+  },
+  "layout.home.source.none": {
+    "ko": "없음",
+    "en": "None",
+    "ja": "None",
+    "zh": "None",
+    "ru": "None",
+    "fr": "None",
+    "de": "None"
+  },
+  "layout.home.template": {
+    "ko": "밀도",
+    "en": "Density",
+    "ja": "Density",
+    "zh": "Density",
+    "ru": "Density",
+    "fr": "Density",
+    "de": "Density"
+  },
+  "layout.home.template.portal": {
+    "ko": "포털",
+    "en": "Portal",
+    "ja": "Portal",
+    "zh": "Portal",
+    "ru": "Portal",
+    "fr": "Portal",
+    "de": "Portal"
+  },
+  "layout.home.template.hub": {
+    "ko": "허브",
+    "en": "Hub",
+    "ja": "Hub",
+    "zh": "Hub",
+    "ru": "Hub",
+    "fr": "Hub",
+    "de": "Hub"
+  },
+  "layout.home.template.simple": {
+    "ko": "심플",
+    "en": "Simple",
+    "ja": "Simple",
+    "zh": "Simple",
+    "ru": "Simple",
+    "fr": "Simple",
+    "de": "Simple"
+  },
+  "layout.home.preview": {
+    "ko": "미리보기",
+    "en": "Preview",
+    "ja": "Preview",
+    "zh": "Preview",
+    "ru": "Preview",
+    "fr": "Preview",
+    "de": "Preview"
+  },
+  "layout.home.widgetCount": {
+    "ko": "{n}개 위젯",
+    "en": "{n} widgets",
+    "ja": "{n} widgets",
+    "zh": "{n} widgets",
+    "ru": "{n} widgets",
+    "fr": "{n} widgets",
+    "de": "{n} widgets"
+  },
+  "layout.home.palette": {
+    "ko": "위젯",
+    "en": "Widgets",
+    "ja": "Widgets",
+    "zh": "Widgets",
+    "ru": "Widgets",
+    "fr": "Widgets",
+    "de": "Widgets"
+  },
+  "layout.home.paletteHint": {
+    "ko": "탭하거나 드래그해 추가",
+    "en": "Tap or drag to add",
+    "ja": "Tap or drag to add",
+    "zh": "Tap or drag to add",
+    "ru": "Tap or drag to add",
+    "fr": "Tap or drag to add",
+    "de": "Tap or drag to add"
+  },
+  "layout.home.dropHint": {
+    "ko": "위젯을 놓거나 왼쪽에서 추가하세요",
+    "en": "Drop a widget or add from the list",
+    "ja": "Drop a widget or add from the list",
+    "zh": "Drop a widget or add from the list",
+    "ru": "Drop a widget or add from the list",
+    "fr": "Drop a widget or add from the list",
+    "de": "Drop a widget or add from the list"
+  },
+  "layout.home.addHere": {
+    "ko": "여기에 추가",
+    "en": "Add here",
+    "ja": "Add here",
+    "zh": "Add here",
+    "ru": "Add here",
+    "fr": "Add here",
+    "de": "Add here"
+  },
+  "layout.home.inspector": {
+    "ko": "속성",
+    "en": "Properties",
+    "ja": "Properties",
+    "zh": "Properties",
+    "ru": "Properties",
+    "fr": "Properties",
+    "de": "Properties"
+  },
+  "layout.home.inspectorEmpty": {
+    "ko": "위젯을 선택하면 속성을 편집합니다.",
+    "en": "Select a widget to edit properties.",
+    "ja": "Select a widget to edit properties.",
+    "zh": "Select a widget to edit properties.",
+    "ru": "Select a widget to edit properties.",
+    "fr": "Select a widget to edit properties.",
+    "de": "Select a widget to edit properties."
+  },
+  "layout.home.fieldType": {
+    "ko": "종류",
+    "en": "Type",
+    "ja": "Type",
+    "zh": "Type",
+    "ru": "Type",
+    "fr": "Type",
+    "de": "Type"
+  },
+  "layout.home.sizePresets": {
+    "ko": "빠른 크기",
+    "en": "Quick size",
+    "ja": "Quick size",
+    "zh": "Quick size",
+    "ru": "Quick size",
+    "fr": "Quick size",
+    "de": "Quick size"
+  },
+  "layout.home.size.full": {
+    "ko": "전체",
+    "en": "Full",
+    "ja": "Full",
+    "zh": "Full",
+    "ru": "Full",
+    "fr": "Full",
+    "de": "Full"
+  },
+  "layout.home.size.half": {
+    "ko": "절반",
+    "en": "Half",
+    "ja": "Half",
+    "zh": "Half",
+    "ru": "Half",
+    "fr": "Half",
+    "de": "Half"
+  },
+  "layout.home.size.third": {
+    "ko": "1/3",
+    "en": "1/3",
+    "ja": "1/3",
+    "zh": "1/3",
+    "ru": "1/3",
+    "fr": "1/3",
+    "de": "1/3"
+  },
+  "layout.home.size.side": {
+    "ko": "사이드",
+    "en": "Side",
+    "ja": "Side",
+    "zh": "Side",
+    "ru": "Side",
+    "fr": "Side",
+    "de": "Side"
+  },
+  "layout.home.size.tall": {
+    "ko": "높게",
+    "en": "Taller",
+    "ja": "Taller",
+    "zh": "Taller",
+    "ru": "Taller",
+    "fr": "Taller",
+    "de": "Taller"
+  },
+  "layout.home.visibility": {
+    "ko": "노출",
+    "en": "Visibility",
+    "ja": "Visibility",
+    "zh": "Visibility",
+    "ru": "Visibility",
+    "fr": "Visibility",
+    "de": "Visibility"
+  },
+  "layout.home.device.desktop": {
+    "ko": "PC",
+    "en": "Desktop",
+    "ja": "Desktop",
+    "zh": "Desktop",
+    "ru": "Desktop",
+    "fr": "Desktop",
+    "de": "Desktop"
+  },
+  "layout.home.device.tablet": {
+    "ko": "태블릿",
+    "en": "Tablet",
+    "ja": "Tablet",
+    "zh": "Tablet",
+    "ru": "Tablet",
+    "fr": "Tablet",
+    "de": "Tablet"
+  },
+  "layout.home.device.mobile": {
+    "ko": "모바일",
+    "en": "Mobile",
+    "ja": "Mobile",
+    "zh": "Mobile",
+    "ru": "Mobile",
+    "fr": "Mobile",
+    "de": "Mobile"
+  },
+  "layout.home.fakeNav": {
+    "ko": "메뉴",
+    "en": "Menu",
+    "ja": "Menu",
+    "zh": "Menu",
+    "ru": "Menu",
+    "fr": "Menu",
+    "de": "Menu"
+  },
+  "layout.home.fakeCta": {
+    "ko": "가입",
+    "en": "Join",
+    "ja": "Join",
+    "zh": "Join",
+    "ru": "Join",
+    "fr": "Join",
+    "de": "Join"
+  },
+  "layout.home.overlapError": {
+    "ko": "위젯이 겹치거나 범위를 벗어났습니다. 배치를 조정하세요.",
+    "en": "Widgets overlap or are out of bounds. Adjust placement.",
+    "ja": "Widgets overlap or are out of bounds. Adjust placement.",
+    "zh": "Widgets overlap or are out of bounds. Adjust placement.",
+    "ru": "Widgets overlap or are out of bounds. Adjust placement.",
+    "fr": "Widgets overlap or are out of bounds. Adjust placement.",
+    "de": "Widgets overlap or are out of bounds. Adjust placement."
+  },
+  "layout.home.resetDone": {
+    "ko": "패키지 기본으로 복원했습니다.",
+    "en": "Restored package default.",
+    "ja": "Restored package default.",
+    "zh": "Restored package default.",
+    "ru": "Restored package default.",
+    "fr": "Restored package default.",
+    "de": "Restored package default."
+  },
+  "layout.home.reset": {
+    "ko": "초기화",
+    "en": "Reset",
+    "ja": "Reset",
+    "zh": "Reset",
+    "ru": "Reset",
+    "fr": "Reset",
+    "de": "Reset"
+  },
+  "layout.home.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "Save",
+    "zh": "Save",
+    "ru": "Save",
+    "fr": "Save",
+    "de": "Save"
+  },
+  "layout.home.remove": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "Delete",
+    "zh": "Delete",
+    "ru": "Delete",
+    "fr": "Delete",
+    "de": "Delete"
+  },
+  "layout.home.tab.widgets": {
+    "ko": "위젯",
+    "en": "Widgets",
+    "ja": "Widgets",
+    "zh": "Widgets",
+    "ru": "Widgets",
+    "fr": "Widgets",
+    "de": "Widgets"
+  },
+  "layout.home.tab.props": {
+    "ko": "속성",
+    "en": "Props",
+    "ja": "Props",
+    "zh": "Props",
+    "ru": "Props",
+    "fr": "Props",
+    "de": "Props"
+  },
+  "layout.home.tab.canvas": {
+    "ko": "캔버스",
+    "en": "Canvas",
+    "ja": "Canvas",
+    "zh": "Canvas",
+    "ru": "Canvas",
+    "fr": "Canvas",
+    "de": "Canvas"
+  },
+  "layout.home.hint.drag": {
+    "ko": "헤더를 잡아 이동 · 모서리로 크기",
+    "en": "Drag header to move · corner to resize",
+    "ja": "Drag header to move · corner to resize",
+    "zh": "Drag header to move · corner to resize",
+    "ru": "Drag header to move · corner to resize",
+    "fr": "Drag header to move · corner to resize",
+    "de": "Drag header to move · corner to resize"
+  },
+  "layout.home.widget.hint.hero": {
+    "ko": "배너",
+    "en": "Banner",
+    "ja": "Banner",
+    "zh": "Banner",
+    "ru": "Banner",
+    "fr": "Banner",
+    "de": "Banner"
+  },
+  "layout.home.widget.hint.slider": {
+    "ko": "이미지 슬라이드",
+    "en": "Image slides",
+    "ja": "画像スライド",
+    "zh": "图片轮播",
+    "ru": "Слайды",
+    "fr": "Diapositives",
+    "de": "Bild-Slides"
+  },
+  "layout.home.slider.images": {
+    "ko": "이미지",
+    "en": "Images",
+    "ja": "画像",
+    "zh": "图片",
+    "ru": "Изображения",
+    "fr": "Images",
+    "de": "Bilder"
+  },
+  "layout.home.slider.imagesPh": {
+    "ko": "https://… 또는 /경로",
+    "en": "https://… or /path",
+    "ja": "https://… または /パス",
+    "zh": "https://… 或 /路径",
+    "ru": "https://… или /путь",
+    "fr": "https://… ou /chemin",
+    "de": "https://… oder /Pfad"
+  },
+  "layout.home.slider.add": {
+    "ko": "이미지 추가",
+    "en": "Add image",
+    "ja": "画像を追加",
+    "zh": "添加图片",
+    "ru": "Добавить изображение",
+    "fr": "Ajouter une image",
+    "de": "Bild hinzufügen"
+  },
+  "layout.home.slider.remove": {
+    "ko": "이미지 삭제",
+    "en": "Remove image",
+    "ja": "画像を削除",
+    "zh": "删除图片",
+    "ru": "Удалить изображение",
+    "fr": "Supprimer l'image",
+    "de": "Bild entfernen"
+  },
+  "layout.home.slider.interval": {
+    "ko": "자동재생 간격(초)",
+    "en": "Autoplay interval (sec)",
+    "ja": "自動再生間隔(秒)",
+    "zh": "自动播放间隔(秒)",
+    "ru": "Интервал автопрокрутки (сек)",
+    "fr": "Intervalle de défilement (s)",
+    "de": "Autoplay-Intervall (Sek.)"
+  },
+  "layout.home.slider.autoplay": {
+    "ko": "자동재생",
+    "en": "Autoplay",
+    "ja": "自動再生",
+    "zh": "自动播放",
+    "ru": "Автопрокрутка",
+    "fr": "Lecture auto",
+    "de": "Autoplay"
+  },
+  "layout.home.slider.autoplayOn": {
+    "ko": "켬",
+    "en": "On",
+    "ja": "オン",
+    "zh": "开",
+    "ru": "Вкл",
+    "fr": "Activé",
+    "de": "An"
+  },
+  "layout.home.slider.autoplayOff": {
+    "ko": "끔",
+    "en": "Off",
+    "ja": "オフ",
+    "zh": "关",
+    "ru": "Выкл",
+    "fr": "Désactivé",
+    "de": "Aus"
+  },
+  "layout.home.slider.fit": {
+    "ko": "이미지 맞춤",
+    "en": "Image fit",
+    "ja": "画像フィット",
+    "zh": "图片适配",
+    "ru": "Подгонка",
+    "fr": "Ajustement",
+    "de": "Bildanpassung"
+  },
+  "layout.home.slider.fitCover": {
+    "ko": "채우기 (cover)",
+    "en": "Fill (cover)",
+    "ja": "埋める (cover)",
+    "zh": "填充 (cover)",
+    "ru": "Заполнить (cover)",
+    "fr": "Remplir (cover)",
+    "de": "Füllen (cover)"
+  },
+  "layout.home.slider.fitContain": {
+    "ko": "전체 보임 (contain)",
+    "en": "Fit all (contain)",
+    "ja": "全体表示 (contain)",
+    "zh": "完整显示 (contain)",
+    "ru": "Целиком (contain)",
+    "fr": "Tout voir (contain)",
+    "de": "Ganz zeigen (contain)"
+  },
+  "layout.home.widget.hint.board": {
+    "ko": "글 목록",
+    "en": "Posts",
+    "ja": "Posts",
+    "zh": "Posts",
+    "ru": "Posts",
+    "fr": "Posts",
+    "de": "Posts"
+  },
+  "layout.home.widget.hint.shortcuts": {
+    "ko": "바로가기",
+    "en": "Shortcuts",
+    "ja": "Shortcuts",
+    "zh": "Shortcuts",
+    "ru": "Shortcuts",
+    "fr": "Shortcuts",
+    "de": "Shortcuts"
+  },
+  "layout.home.widget.hint.welcome": {
+    "ko": "환영",
+    "en": "Welcome",
+    "ja": "Welcome",
+    "zh": "Welcome",
+    "ru": "Welcome",
+    "fr": "Welcome",
+    "de": "Welcome"
+  },
+  "layout.home.widget.hint.login": {
+    "ko": "로그인",
+    "en": "Login",
+    "ja": "Login",
+    "zh": "Login",
+    "ru": "Login",
+    "fr": "Login",
+    "de": "Login"
+  },
+  "layout.home.closeProps": {
+    "ko": "속성 닫기",
+    "en": "Close properties",
+    "ja": "Close properties",
+    "zh": "Close properties",
+    "ru": "Close properties",
+    "fr": "Close properties",
+    "de": "Close properties"
+  },
+  "layout.home.style": {
+    "ko": "스타일",
+    "en": "Style",
+    "ja": "Style",
+    "zh": "Style",
+    "ru": "Style",
+    "fr": "Style",
+    "de": "Style"
+  },
+  "layout.home.style.padding": {
+    "ko": "여백(패딩)",
+    "en": "Padding",
+    "ja": "Padding",
+    "zh": "Padding",
+    "ru": "Padding",
+    "fr": "Padding",
+    "de": "Padding"
+  },
+  "layout.home.style.align": {
+    "ko": "정렬",
+    "en": "Align",
+    "ja": "Align",
+    "zh": "Align",
+    "ru": "Align",
+    "fr": "Align",
+    "de": "Align"
+  },
+  "layout.home.style.titleSize": {
+    "ko": "제목 크기",
+    "en": "Title size",
+    "ja": "Title size",
+    "zh": "Title size",
+    "ru": "Title size",
+    "fr": "Title size",
+    "de": "Title size"
+  },
+  "layout.home.style.bodySize": {
+    "ko": "본문 크기",
+    "en": "Body size",
+    "ja": "Body size",
+    "zh": "Body size",
+    "ru": "Body size",
+    "fr": "Body size",
+    "de": "Body size"
+  },
+  "layout.home.style.bg": {
+    "ko": "배경",
+    "en": "Background",
+    "ja": "Background",
+    "zh": "Background",
+    "ru": "Background",
+    "fr": "Background",
+    "de": "Background"
+  },
+  "layout.home.style.bgImage": {
+    "ko": "배경 이미지 URL",
+    "en": "Background image URL",
+    "ja": "Background image URL",
+    "zh": "Background image URL",
+    "ru": "Background image URL",
+    "fr": "Background image URL",
+    "de": "Background image URL"
+  },
+  "layout.home.style.bgImagePh": {
+    "ko": "https://… 또는 /uploads/…",
+    "en": "https://… or /uploads/…",
+    "ja": "https://… or /uploads/…",
+    "zh": "https://… or /uploads/…",
+    "ru": "https://… or /uploads/…",
+    "fr": "https://… or /uploads/…",
+    "de": "https://… or /uploads/…"
+  },
+  "layout.home.style.border": {
+    "ko": "테두리",
+    "en": "Border",
+    "ja": "Border",
+    "zh": "Border",
+    "ru": "Border",
+    "fr": "Border",
+    "de": "Border"
+  },
+  "layout.home.style.rounded": {
+    "ko": "모서리",
+    "en": "Corners",
+    "ja": "Corners",
+    "zh": "Corners",
+    "ru": "Corners",
+    "fr": "Corners",
+    "de": "Corners"
+  },
+  "layout.home.style.padding.none": {
+    "ko": "없음",
+    "en": "None",
+    "ja": "None",
+    "zh": "None",
+    "ru": "None",
+    "fr": "None",
+    "de": "None"
+  },
+  "layout.home.style.padding.sm": {
+    "ko": "좁게",
+    "en": "Small",
+    "ja": "Small",
+    "zh": "Small",
+    "ru": "Small",
+    "fr": "Small",
+    "de": "Small"
+  },
+  "layout.home.style.padding.md": {
+    "ko": "보통",
+    "en": "Medium",
+    "ja": "Medium",
+    "zh": "Medium",
+    "ru": "Medium",
+    "fr": "Medium",
+    "de": "Medium"
+  },
+  "layout.home.style.padding.lg": {
+    "ko": "넓게",
+    "en": "Large",
+    "ja": "Large",
+    "zh": "Large",
+    "ru": "Large",
+    "fr": "Large",
+    "de": "Large"
+  },
+  "layout.home.style.align.left": {
+    "ko": "왼쪽",
+    "en": "Left",
+    "ja": "Left",
+    "zh": "Left",
+    "ru": "Left",
+    "fr": "Left",
+    "de": "Left"
+  },
+  "layout.home.style.align.center": {
+    "ko": "가운데",
+    "en": "Center",
+    "ja": "Center",
+    "zh": "Center",
+    "ru": "Center",
+    "fr": "Center",
+    "de": "Center"
+  },
+  "layout.home.style.align.right": {
+    "ko": "오른쪽",
+    "en": "Right",
+    "ja": "Right",
+    "zh": "Right",
+    "ru": "Right",
+    "fr": "Right",
+    "de": "Right"
+  },
+  "layout.home.style.titleSize.sm": {
+    "ko": "작게",
+    "en": "S",
+    "ja": "S",
+    "zh": "S",
+    "ru": "S",
+    "fr": "S",
+    "de": "S"
+  },
+  "layout.home.style.titleSize.md": {
+    "ko": "보통",
+    "en": "M",
+    "ja": "M",
+    "zh": "M",
+    "ru": "M",
+    "fr": "M",
+    "de": "M"
+  },
+  "layout.home.style.titleSize.lg": {
+    "ko": "크게",
+    "en": "L",
+    "ja": "L",
+    "zh": "L",
+    "ru": "L",
+    "fr": "L",
+    "de": "L"
+  },
+  "layout.home.style.titleSize.xl": {
+    "ko": "아주 크게",
+    "en": "XL",
+    "ja": "XL",
+    "zh": "XL",
+    "ru": "XL",
+    "fr": "XL",
+    "de": "XL"
+  },
+  "layout.home.style.bodySize.xs": {
+    "ko": "아주 작게",
+    "en": "XS",
+    "ja": "XS",
+    "zh": "XS",
+    "ru": "XS",
+    "fr": "XS",
+    "de": "XS"
+  },
+  "layout.home.style.bodySize.sm": {
+    "ko": "작게",
+    "en": "S",
+    "ja": "S",
+    "zh": "S",
+    "ru": "S",
+    "fr": "S",
+    "de": "S"
+  },
+  "layout.home.style.bodySize.md": {
+    "ko": "보통",
+    "en": "M",
+    "ja": "M",
+    "zh": "M",
+    "ru": "M",
+    "fr": "M",
+    "de": "M"
+  },
+  "layout.home.style.bg.card": {
+    "ko": "카드",
+    "en": "Card",
+    "ja": "Card",
+    "zh": "Card",
+    "ru": "Card",
+    "fr": "Card",
+    "de": "Card"
+  },
+  "layout.home.style.bg.muted": {
+    "ko": "은은한 회색",
+    "en": "Muted",
+    "ja": "Muted",
+    "zh": "Muted",
+    "ru": "Muted",
+    "fr": "Muted",
+    "de": "Muted"
+  },
+  "layout.home.style.bg.primarySoft": {
+    "ko": "포인트 연한색",
+    "en": "Primary soft",
+    "ja": "Primary soft",
+    "zh": "Primary soft",
+    "ru": "Primary soft",
+    "fr": "Primary soft",
+    "de": "Primary soft"
+  },
+  "layout.home.style.bg.transparent": {
+    "ko": "투명",
+    "en": "Transparent",
+    "ja": "Transparent",
+    "zh": "Transparent",
+    "ru": "Transparent",
+    "fr": "Transparent",
+    "de": "Transparent"
+  },
+  "layout.home.style.rounded.none": {
+    "ko": "각짐",
+    "en": "Square",
+    "ja": "Square",
+    "zh": "Square",
+    "ru": "Square",
+    "fr": "Square",
+    "de": "Square"
+  },
+  "layout.home.style.rounded.sm": {
+    "ko": "살짝",
+    "en": "SM",
+    "ja": "SM",
+    "zh": "SM",
+    "ru": "SM",
+    "fr": "SM",
+    "de": "SM"
+  },
+  "layout.home.style.rounded.md": {
+    "ko": "보통",
+    "en": "MD",
+    "ja": "MD",
+    "zh": "MD",
+    "ru": "MD",
+    "fr": "MD",
+    "de": "MD"
+  },
+  "layout.home.style.rounded.lg": {
+    "ko": "둥글게",
+    "en": "LG",
+    "ja": "LG",
+    "zh": "LG",
+    "ru": "LG",
+    "fr": "LG",
+    "de": "LG"
+  },
+  "layout.home.style.rounded.xl": {
+    "ko": "더 둥글게",
+    "en": "XL",
+    "ja": "XL",
+    "zh": "XL",
+    "ru": "XL",
+    "fr": "XL",
+    "de": "XL"
+  },
+  "layout.home.style.border.on": {
+    "ko": "표시",
+    "en": "On",
+    "ja": "On",
+    "zh": "On",
+    "ru": "On",
+    "fr": "On",
+    "de": "On"
+  },
+  "layout.home.style.border.off": {
+    "ko": "숨김",
+    "en": "Off",
+    "ja": "Off",
+    "zh": "Off",
+    "ru": "Off",
+    "fr": "Off",
+    "de": "Off"
+  },
+  "layout.home.style.hint": {
+    "ko": "히어로·로그인 카드 등 지원 위젯에 적용됩니다.",
+    "en": "Applies to supported widgets (hero, login card, …).",
+    "ja": "Applies to supported widgets (hero, login card, …).",
+    "zh": "Applies to supported widgets (hero, login card, …).",
+    "ru": "Applies to supported widgets (hero, login card, …).",
+    "fr": "Applies to supported widgets (hero, login card, …).",
+    "de": "Applies to supported widgets (hero, login card, …)."
+  },
+  "layout.home.grid.rowHeight": {
+    "ko": "행 높이 (px)",
+    "en": "Row height (px)",
+    "ja": "Row height (px)",
+    "zh": "Row height (px)",
+    "ru": "Row height (px)",
+    "fr": "Row height (px)",
+    "de": "Row height (px)"
+  },
+  "layout.home.grid.rowHeightShort": {
+    "ko": "행",
+    "en": "Row",
+    "ja": "Row",
+    "zh": "Row",
+    "ru": "Row",
+    "fr": "Row",
+    "de": "Row"
+  },
+  "layout.home.grid.gap": {
+    "ko": "위젯 간격 (px)",
+    "en": "Widget gap (px)",
+    "ja": "Widget gap (px)",
+    "zh": "Widget gap (px)",
+    "ru": "Widget gap (px)",
+    "fr": "Widget gap (px)",
+    "de": "Widget gap (px)"
+  },
+  "layout.home.grid.gapShort": {
+    "ko": "간격",
+    "en": "Gap",
+    "ja": "Gap",
+    "zh": "Gap",
+    "ru": "Gap",
+    "fr": "Gap",
+    "de": "Gap"
+  },
+  "layout.home.grid.columnGap": {
+    "ko": "가로 간격 (px)",
+    "en": "Column gap (px)",
+    "ja": "Column gap (px)",
+    "zh": "Column gap (px)",
+    "ru": "Column gap (px)",
+    "fr": "Column gap (px)",
+    "de": "Column gap (px)"
+  },
+  "layout.home.grid.columnGapShort": {
+    "ko": "가로",
+    "en": "Col",
+    "ja": "Col",
+    "zh": "Col",
+    "ru": "Col",
+    "fr": "Col",
+    "de": "Col"
+  },
+  "layout.home.grid.rowGap": {
+    "ko": "세로 간격 (px)",
+    "en": "Row gap (px)",
+    "ja": "Row gap (px)",
+    "zh": "Row gap (px)",
+    "ru": "Row gap (px)",
+    "fr": "Row gap (px)",
+    "de": "Row gap (px)"
+  },
+  "layout.home.grid.rowGapShort": {
+    "ko": "세로",
+    "en": "RowG",
+    "ja": "RowG",
+    "zh": "RowG",
+    "ru": "RowG",
+    "fr": "RowG",
+    "de": "RowG"
+  },
+  "layout.home.spacing": {
+    "ko": "바깥 여백",
+    "en": "Outer spacing",
+    "ja": "Outer spacing",
+    "zh": "Outer spacing",
+    "ru": "Outer spacing",
+    "fr": "Outer spacing",
+    "de": "Outer spacing"
+  },
+  "layout.home.style.marginX": {
+    "ko": "좌우 (px)",
+    "en": "Margin X (px)",
+    "ja": "Margin X (px)",
+    "zh": "Margin X (px)",
+    "ru": "Margin X (px)",
+    "fr": "Margin X (px)",
+    "de": "Margin X (px)"
+  },
+  "layout.home.style.marginY": {
+    "ko": "상하 (px)",
+    "en": "Margin Y (px)",
+    "ja": "Margin Y (px)",
+    "zh": "Margin Y (px)",
+    "ru": "Margin Y (px)",
+    "fr": "Margin Y (px)",
+    "de": "Margin Y (px)"
+  },
+  "layout.home.style.paddingPx": {
+    "ko": "안쪽 px",
+    "en": "Padding px",
+    "ja": "Padding px",
+    "zh": "Padding px",
+    "ru": "Padding px",
+    "fr": "Padding px",
+    "de": "Padding px"
+  },
+  "layout.home.style.innerGap": {
+    "ko": "내부 간격",
+    "en": "Inner gap",
+    "ja": "Inner gap",
+    "zh": "Inner gap",
+    "ru": "Inner gap",
+    "fr": "Inner gap",
+    "de": "Inner gap"
+  },
+  "layout.home.preview.mobileStack": {
+    "ko": "세로 스택",
+    "en": "Stacked",
+    "ja": "Stacked",
+    "zh": "Stacked",
+    "ru": "Stacked",
+    "fr": "Stacked",
+    "de": "Stacked"
+  },
+  "layout.home.hint.mobileStack": {
+    "ko": "실제 모바일과 동일: y→x 순 한 열 배치. 드래그 배치는 PC/태블릿에서 하세요.",
+    "en": "Same as real mobile: one column by y→x. Edit grid on desktop/tablet.",
+    "ja": "Same as real mobile: one column by y→x. Edit grid on desktop/tablet.",
+    "zh": "Same as real mobile: one column by y→x. Edit grid on desktop/tablet.",
+    "ru": "Same as real mobile: one column by y→x. Edit grid on desktop/tablet.",
+    "fr": "Same as real mobile: one column by y→x. Edit grid on desktop/tablet.",
+    "de": "Same as real mobile: one column by y→x. Edit grid on desktop/tablet."
+  },
+  "layout.permission.manage": {
+    "ko": "레이아웃 관리",
+    "en": "Manage layout",
+    "ja": "レイアウトの管理",
+    "zh": "管理布局",
+    "ru": "Управление макетом",
+    "fr": "Gérer la mise en page",
+    "de": "Layout verwalten"
+  }
+}

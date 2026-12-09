@@ -1,0 +1,3638 @@
+{
+  "admin.jobs.metaTitle": {
+    "ko": "잡 - 어드민",
+    "en": "Jobs - Admin",
+    "ja": "ジョブ - 管理",
+    "zh": "任务 - 管理",
+    "ru": "Задания — Админ",
+    "fr": "Tâches - Admin",
+    "de": "Jobs - Admin"
+  },
+  "admin.jobs.heading": {
+    "ko": "Job 모니터링",
+    "en": "Job Monitoring",
+    "ja": "ジョブ監視",
+    "zh": "任务监控",
+    "ru": "Мониторинг заданий",
+    "fr": "Surveillance des tâches",
+    "de": "Job-Überwachung"
+  },
+  "admin.jobs.subtitle": {
+    "ko": "BullMQ 큐 상태 + JobLog 영구 기록",
+    "en": "BullMQ queue status + persistent JobLog",
+    "ja": "BullMQ キュー状態 + JobLog 永続記録",
+    "zh": "BullMQ 队列状态 + JobLog 持久记录",
+    "ru": "Статус очереди BullMQ + постоянный JobLog",
+    "fr": "État de la file BullMQ + journal JobLog persistant",
+    "de": "BullMQ-Warteschlangenstatus + dauerhaftes JobLog"
+  },
+  "admin.jobs.refresh": {
+    "ko": "새로고침",
+    "en": "Refresh",
+    "ja": "更新",
+    "zh": "刷新",
+    "ru": "Обновить",
+    "fr": "Actualiser",
+    "de": "Aktualisieren"
+  },
+  "admin.jobs.typeFilterPlaceholder": {
+    "ko": "정확한 타입명 (예: JOB_LOG_CLEANUP)",
+    "en": "Exact type (e.g. JOB_LOG_CLEANUP)",
+    "ja": "正確なタイプ名（例: JOB_LOG_CLEANUP）",
+    "zh": "完整类型名（例如 JOB_LOG_CLEANUP）",
+    "ru": "Точное имя типа (напр. JOB_LOG_CLEANUP)",
+    "fr": "Type exact (ex. JOB_LOG_CLEANUP)",
+    "de": "Exakter Typ (z. B. JOB_LOG_CLEANUP)"
+  },
+  "admin.jobs.statusAll": {
+    "ko": "전체",
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tous",
+    "de": "Alle"
+  },
+  "admin.jobs.totalCount": {
+    "ko": "총 {count}건",
+    "en": "{count} total",
+    "ja": "合計 {count}件",
+    "zh": "共 {count} 条",
+    "ru": "Всего: {count}",
+    "fr": "{count} au total",
+    "de": "{count} insgesamt"
+  },
+  "admin.jobs.prev": {
+    "ko": "이전",
+    "en": "Previous",
+    "ja": "前へ",
+    "zh": "上一页",
+    "ru": "Назад",
+    "fr": "Précédent",
+    "de": "Zurück"
+  },
+  "admin.jobs.next": {
+    "ko": "다음",
+    "en": "Next",
+    "ja": "次へ",
+    "zh": "下一页",
+    "ru": "Далее",
+    "fr": "Suivant",
+    "de": "Weiter"
+  },
+  "admin.jobs.toast.noBullJobId": {
+    "ko": "legacy job — bullJobId 없음",
+    "en": "Legacy job — no bullJobId",
+    "ja": "レガシージョブ — bullJobId なし",
+    "zh": "旧任务 — 无 bullJobId",
+    "ru": "Устаревшее задание — нет bullJobId",
+    "fr": "Tâche héritée — pas de bullJobId",
+    "de": "Legacy-Job — kein bullJobId"
+  },
+  "admin.jobs.toast.retryRequested": {
+    "ko": "재시도 요청됨",
+    "en": "Retry requested",
+    "ja": "再試行を要求しました",
+    "zh": "已请求重试",
+    "ru": "Запрошен повтор",
+    "fr": "Nouvelle tentative demandée",
+    "de": "Wiederholung angefordert"
+  },
+  "admin.jobs.toast.actionFailed": {
+    "ko": "작업 실패",
+    "en": "Action failed",
+    "ja": "操作に失敗しました",
+    "zh": "操作失败",
+    "ru": "Не удалось выполнить действие",
+    "fr": "Échec de l'action",
+    "de": "Aktion fehlgeschlagen"
+  },
+  "admin.jobs.select.all": {
+    "ko": "전체 선택",
+    "en": "Select all",
+    "ja": "すべて選択",
+    "zh": "全选",
+    "ru": "Выбрать все",
+    "fr": "Tout sélectionner",
+    "de": "Alle auswählen"
+  },
+  "admin.jobs.select.row": {
+    "ko": "{type} 로그 선택",
+    "en": "Select {type} log",
+    "ja": "{type} ログを選択",
+    "zh": "选择 {type} 日志",
+    "ru": "Выбрать лог {type}",
+    "fr": "Sélectionner le journal {type}",
+    "de": "{type}-Protokoll auswählen"
+  },
+  "admin.jobs.delete.button": {
+    "ko": "선택 삭제",
+    "en": "Delete selected",
+    "ja": "選択を削除",
+    "zh": "删除所选",
+    "ru": "Удалить выбранное",
+    "fr": "Supprimer la sélection",
+    "de": "Auswahl löschen"
+  },
+  "admin.jobs.delete.buttonCount": {
+    "ko": "선택 삭제 ({count})",
+    "en": "Delete selected ({count})",
+    "ja": "選択を削除 ({count})",
+    "zh": "删除所选 ({count})",
+    "ru": "Удалить выбранное ({count})",
+    "fr": "Supprimer la sélection ({count})",
+    "de": "Auswahl löschen ({count})"
+  },
+  "admin.jobs.delete.confirmTitle": {
+    "ko": "선택한 로그 삭제",
+    "en": "Delete selected logs",
+    "ja": "選択したログを削除",
+    "zh": "删除所选日志",
+    "ru": "Удалить выбранные логи",
+    "fr": "Supprimer les journaux sélectionnés",
+    "de": "Ausgewählte Protokolle löschen"
+  },
+  "admin.jobs.delete.confirmDescription": {
+    "ko": "선택한 {count}개의 잡 로그를 영구 삭제합니다. 되돌릴 수 없습니다.",
+    "en": "Permanently delete {count} selected job log(s). This cannot be undone.",
+    "ja": "選択した {count} 件のジョブログを完全に削除します。元に戻せません。",
+    "zh": "将永久删除所选的 {count} 条任务日志。此操作无法撤销。",
+    "ru": "Безвозвратно удалить {count} выбранных логов заданий. Отменить нельзя.",
+    "fr": "Supprimer définitivement {count} journal(aux) de tâche sélectionné(s). Irréversible.",
+    "de": "{count} ausgewählte Job-Protokolle dauerhaft löschen. Nicht rückgängig machbar."
+  },
+  "admin.jobs.delete.success": {
+    "ko": "{count}개 로그를 삭제했습니다.",
+    "en": "Deleted {count} log(s).",
+    "ja": "{count} 件のログを削除しました。",
+    "zh": "已删除 {count} 条日志。",
+    "ru": "Удалено логов: {count}.",
+    "fr": "{count} journal(aux) supprimé(s).",
+    "de": "{count} Protokoll(e) gelöscht."
+  },
+  "admin.jobs.delete.error": {
+    "ko": "삭제에 실패했습니다.",
+    "en": "Failed to delete.",
+    "ja": "削除に失敗しました。",
+    "zh": "删除失败。",
+    "ru": "Не удалось удалить.",
+    "fr": "Échec de la suppression.",
+    "de": "Löschen fehlgeschlagen."
+  },
+  "admin.jobs.cleanup.button": {
+    "ko": "자동정리",
+    "en": "Auto-clean",
+    "ja": "自動整理",
+    "zh": "自动清理",
+    "ru": "Автоочистка",
+    "fr": "Nettoyage auto",
+    "de": "Auto-Bereinigung"
+  },
+  "admin.jobs.cleanup.daysSelect": {
+    "ko": "보존 기간",
+    "en": "Retention period",
+    "ja": "保持期間",
+    "zh": "保留期限",
+    "ru": "Срок хранения",
+    "fr": "Période de conservation",
+    "de": "Aufbewahrungsdauer"
+  },
+  "admin.jobs.cleanup.daysOption": {
+    "ko": "{days}일+",
+    "en": "{days}d+",
+    "ja": "{days}日+",
+    "zh": "{days}天+",
+    "ru": "{days}д+",
+    "fr": "{days}j+",
+    "de": "{days}T+"
+  },
+  "admin.jobs.cleanup.confirmTitle": {
+    "ko": "오래된 로그 자동정리",
+    "en": "Auto-clean old logs",
+    "ja": "古いログの自動整理",
+    "zh": "自动清理旧日志",
+    "ru": "Автоочистка старых логов",
+    "fr": "Nettoyer les anciens journaux",
+    "de": "Alte Protokolle bereinigen"
+  },
+  "admin.jobs.cleanup.confirmDescription": {
+    "ko": "{days}일이 지난 완료·실패·건너뜀 로그를 일괄 삭제합니다(진행 중은 보존). 되돌릴 수 없습니다.",
+    "en": "Bulk-delete finished logs older than {days} days (in-progress kept). This cannot be undone.",
+    "ja": "{days}日を過ぎた完了・失敗・スキップのログを一括削除します(進行中は保持)。元に戻せません。",
+    "zh": "批量删除超过 {days} 天的已完成日志（保留进行中）。此操作无法撤销。",
+    "ru": "Массово удалить завершённые логи старше {days} дней (выполняемые сохраняются). Отменить нельзя.",
+    "fr": "Supprimer en masse les journaux terminés de plus de {days} jours (en cours conservés). Irréversible.",
+    "de": "Abgeschlossene Protokolle älter als {days} Tage sammellöschen (laufende bleiben). Nicht rückgängig machbar."
+  },
+  "admin.jobs.cleanup.confirmText": {
+    "ko": "정리",
+    "en": "Clean up",
+    "ja": "整理",
+    "zh": "清理",
+    "ru": "Очистить",
+    "fr": "Nettoyer",
+    "de": "Bereinigen"
+  },
+  "admin.jobs.cleanup.success": {
+    "ko": "{count}개 로그를 정리했습니다.",
+    "en": "Cleaned up {count} log(s).",
+    "ja": "{count} 件のログを整理しました。",
+    "zh": "已清理 {count} 条日志。",
+    "ru": "Очищено логов: {count}.",
+    "fr": "{count} journal(aux) nettoyé(s).",
+    "de": "{count} Protokoll(e) bereinigt."
+  },
+  "admin.jobs.cleanup.empty": {
+    "ko": "정리할 오래된 로그가 없습니다.",
+    "en": "No old logs to clean up.",
+    "ja": "整理する古いログはありません。",
+    "zh": "没有可清理的旧日志。",
+    "ru": "Нет старых логов для очистки.",
+    "fr": "Aucun ancien journal à nettoyer.",
+    "de": "Keine alten Protokolle zum Bereinigen."
+  },
+  "admin.jobs.cleanup.error": {
+    "ko": "정리에 실패했습니다.",
+    "en": "Failed to clean up.",
+    "ja": "整理に失敗しました。",
+    "zh": "清理失败。",
+    "ru": "Не удалось выполнить очистку.",
+    "fr": "Échec du nettoyage.",
+    "de": "Bereinigung fehlgeschlagen."
+  },
+  "admin.jobs.detail.title": {
+    "ko": "잡 상세",
+    "en": "Job Details",
+    "ja": "ジョブ詳細",
+    "zh": "任务详情",
+    "ru": "Сведения о задании",
+    "fr": "Détails de la tâche",
+    "de": "Job-Details"
+  },
+  "admin.jobs.detail.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Wird geladen…"
+  },
+  "admin.jobs.detail.type": {
+    "ko": "타입",
+    "en": "Type",
+    "ja": "タイプ",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "admin.jobs.detail.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "admin.jobs.detail.queue": {
+    "ko": "큐",
+    "en": "Queue",
+    "ja": "キュー",
+    "zh": "队列",
+    "ru": "Очередь",
+    "fr": "File",
+    "de": "Warteschlange"
+  },
+  "admin.jobs.detail.attempts": {
+    "ko": "시도",
+    "en": "Attempts",
+    "ja": "試行回数",
+    "zh": "尝试次数",
+    "ru": "Попытки",
+    "fr": "Tentatives",
+    "de": "Versuche"
+  },
+  "admin.jobs.detail.startedAt": {
+    "ko": "시작",
+    "en": "Started",
+    "ja": "開始",
+    "zh": "开始",
+    "ru": "Начало",
+    "fr": "Début",
+    "de": "Gestartet"
+  },
+  "admin.jobs.detail.finishedAt": {
+    "ko": "종료",
+    "en": "Finished",
+    "ja": "終了",
+    "zh": "结束",
+    "ru": "Завершение",
+    "fr": "Fin",
+    "de": "Beendet"
+  },
+  "admin.jobs.detail.duration": {
+    "ko": "소요",
+    "en": "Duration",
+    "ja": "所要時間",
+    "zh": "耗时",
+    "ru": "Длительность",
+    "fr": "Durée",
+    "de": "Dauer"
+  },
+  "admin.jobs.detail.error": {
+    "ko": "오류",
+    "en": "Error",
+    "ja": "エラー",
+    "zh": "错误",
+    "ru": "Ошибка",
+    "fr": "Erreur",
+    "de": "Fehler"
+  },
+  "admin.jobs.table.empty": {
+    "ko": "조건에 맞는 job이 없습니다.",
+    "en": "No jobs match the criteria.",
+    "ja": "条件に一致するジョブがありません。",
+    "zh": "没有符合条件的任务。",
+    "ru": "Нет заданий, соответствующих условиям.",
+    "fr": "Aucune tâche ne correspond aux critères.",
+    "de": "Keine Jobs entsprechen den Kriterien."
+  },
+  "admin.jobs.table.type": {
+    "ko": "타입",
+    "en": "Type",
+    "ja": "タイプ",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "admin.jobs.table.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "admin.jobs.table.attempts": {
+    "ko": "시도",
+    "en": "Attempts",
+    "ja": "試行回数",
+    "zh": "尝试次数",
+    "ru": "Попытки",
+    "fr": "Tentatives",
+    "de": "Versuche"
+  },
+  "admin.jobs.table.startedAt": {
+    "ko": "시작",
+    "en": "Started",
+    "ja": "開始",
+    "zh": "开始",
+    "ru": "Начало",
+    "fr": "Début",
+    "de": "Gestartet"
+  },
+  "admin.jobs.table.duration": {
+    "ko": "소요",
+    "en": "Duration",
+    "ja": "所要時間",
+    "zh": "耗时",
+    "ru": "Длительность",
+    "fr": "Durée",
+    "de": "Dauer"
+  },
+  "admin.jobs.table.error": {
+    "ko": "에러",
+    "en": "Error",
+    "ja": "エラー",
+    "zh": "错误",
+    "ru": "Ошибка",
+    "fr": "Erreur",
+    "de": "Fehler"
+  },
+  "admin.jobs.table.actions": {
+    "ko": "액션",
+    "en": "Actions",
+    "ja": "アクション",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "admin.jobs.table.retry": {
+    "ko": "재시도",
+    "en": "Retry",
+    "ja": "再試行",
+    "zh": "重试",
+    "ru": "Повторить",
+    "fr": "Réessayer",
+    "de": "Wiederholen"
+  },
+  "admin.jobs.queue.resumed": {
+    "ko": "큐 재개",
+    "en": "Queue resumed",
+    "ja": "キューを再開しました",
+    "zh": "队列已恢复",
+    "ru": "Очередь возобновлена",
+    "fr": "File reprise",
+    "de": "Warteschlange fortgesetzt"
+  },
+  "admin.jobs.queue.paused": {
+    "ko": "큐 일시 정지",
+    "en": "Queue paused",
+    "ja": "キューを一時停止しました",
+    "zh": "队列已暂停",
+    "ru": "Очередь приостановлена",
+    "fr": "File en pause",
+    "de": "Warteschlange pausiert"
+  },
+  "admin.jobs.queue.controlFailed": {
+    "ko": "큐 제어 실패",
+    "en": "Queue control failed",
+    "ja": "キュー制御に失敗しました",
+    "zh": "队列控制失败",
+    "ru": "Не удалось управлять очередью",
+    "fr": "Échec du contrôle de la file",
+    "de": "Warteschlangensteuerung fehlgeschlagen"
+  },
+  "admin.jobs.queue.cardTitle": {
+    "ko": "{name} 큐",
+    "en": "{name} Queue",
+    "ja": "{name} キュー",
+    "zh": "{name} 队列",
+    "ru": "Очередь {name}",
+    "fr": "File {name}",
+    "de": "{name}-Warteschlange"
+  },
+  "admin.jobs.queue.resume": {
+    "ko": "재개",
+    "en": "Resume",
+    "ja": "再開",
+    "zh": "恢复",
+    "ru": "Возобновить",
+    "fr": "Reprendre",
+    "de": "Fortsetzen"
+  },
+  "admin.jobs.queue.pause": {
+    "ko": "정지",
+    "en": "Pause",
+    "ja": "停止",
+    "zh": "暂停",
+    "ru": "Пауза",
+    "fr": "Pause",
+    "de": "Pausieren"
+  },
+  "admin.jobs.queue.waiting": {
+    "ko": "대기",
+    "en": "Waiting",
+    "ja": "待機",
+    "zh": "等待",
+    "ru": "Ожидание",
+    "fr": "En attente",
+    "de": "Wartend"
+  },
+  "admin.jobs.queue.active": {
+    "ko": "처리중",
+    "en": "Active",
+    "ja": "処理中",
+    "zh": "处理中",
+    "ru": "Активные",
+    "fr": "En cours",
+    "de": "Aktiv"
+  },
+  "admin.jobs.queue.completed": {
+    "ko": "완료",
+    "en": "Completed",
+    "ja": "完了",
+    "zh": "已完成",
+    "ru": "Завершено",
+    "fr": "Terminé",
+    "de": "Abgeschlossen"
+  },
+  "admin.jobs.queue.failed": {
+    "ko": "실패",
+    "en": "Failed",
+    "ja": "失敗",
+    "zh": "失败",
+    "ru": "Ошибки",
+    "fr": "Échoué",
+    "de": "Fehlgeschlagen"
+  },
+  "admin.jobs.queue.delayed": {
+    "ko": "지연",
+    "en": "Delayed",
+    "ja": "遅延",
+    "zh": "延迟",
+    "ru": "Отложено",
+    "fr": "Différé",
+    "de": "Verzögert"
+  },
+  "admin.jobs.queue.pausedNote": {
+    "ko": "일시 정지됨 — job 처리 안 됨",
+    "en": "Paused — jobs not being processed",
+    "ja": "一時停止中 — ジョブは処理されません",
+    "zh": "已暂停 — 任务不再处理",
+    "ru": "Приостановлено — задания не обрабатываются",
+    "fr": "En pause — les tâches ne sont pas traitées",
+    "de": "Pausiert — Jobs werden nicht verarbeitet"
+  },
+  "admin.schedules.metaTitle": {
+    "ko": "스케줄러 - 어드민",
+    "en": "Scheduler - Admin",
+    "ja": "スケジューラー - 管理",
+    "zh": "调度器 - 管理",
+    "ru": "Планировщик — Админ",
+    "fr": "Planificateur - Admin",
+    "de": "Scheduler - Admin"
+  },
+  "admin.schedules.heading": {
+    "ko": "스케줄러",
+    "en": "Scheduler",
+    "ja": "スケジューラー",
+    "zh": "调度器",
+    "ru": "Планировщик",
+    "fr": "Planificateur",
+    "de": "Scheduler"
+  },
+  "admin.schedules.subtitle": {
+    "ko": "cron 기반 자동 enqueue 등록 (잡 핸들러가 등록된 type만 실제 실행)",
+    "en": "Register cron-based automatic enqueue (only types with a registered job handler actually run)",
+    "ja": "cron ベースの自動エンキュー登録（ジョブハンドラーが登録された type のみ実際に実行）",
+    "zh": "注册基于 cron 的自动入队（仅已注册任务处理器的 type 才会实际执行）",
+    "ru": "Регистрация автоматической постановки в очередь по cron (реально выполняются только типы с зарегистрированным обработчиком)",
+    "fr": "Enregistrer une mise en file automatique via cron (seuls les types avec un gestionnaire enregistré s'exécutent réellement)",
+    "de": "Cron-basiertes automatisches Einreihen registrieren (nur Typen mit registriertem Job-Handler werden tatsächlich ausgeführt)"
+  },
+  "admin.schedules.panelTitle": {
+    "ko": "스케줄 목록",
+    "en": "Schedule List",
+    "ja": "スケジュール一覧",
+    "zh": "调度列表",
+    "ru": "Список расписаний",
+    "fr": "Liste des planifications",
+    "de": "Zeitplanliste"
+  },
+  "admin.schedules.searchPlaceholder": {
+    "ko": "타입 검색",
+    "en": "Search by type",
+    "ja": "タイプ検索",
+    "zh": "按类型搜索",
+    "ru": "Поиск по типу",
+    "fr": "Rechercher par type",
+    "de": "Nach Typ suchen"
+  },
+  "admin.schedules.create": {
+    "ko": "신규",
+    "en": "New",
+    "ja": "新規",
+    "zh": "新建",
+    "ru": "Создать",
+    "fr": "Nouveau",
+    "de": "Neu"
+  },
+  "admin.schedules.empty": {
+    "ko": "등록된 스케줄이 없습니다.",
+    "en": "No schedules registered.",
+    "ja": "登録されたスケジュールがありません。",
+    "zh": "尚未注册任何调度。",
+    "ru": "Нет зарегистрированных расписаний.",
+    "fr": "Aucune planification enregistrée.",
+    "de": "Keine Zeitpläne registriert."
+  },
+  "admin.schedules.column.type": {
+    "ko": "타입",
+    "en": "Type",
+    "ja": "タイプ",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "admin.schedules.column.run": {
+    "ko": "실행",
+    "en": "Run",
+    "ja": "実行",
+    "zh": "运行",
+    "ru": "Запуск",
+    "fr": "Exécution",
+    "de": "Ausführung"
+  },
+  "admin.schedules.column.active": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активно",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "admin.schedules.column.note": {
+    "ko": "메모",
+    "en": "Note",
+    "ja": "メモ",
+    "zh": "备注",
+    "ru": "Заметка",
+    "fr": "Note",
+    "de": "Notiz"
+  },
+  "admin.schedules.action.trigger": {
+    "ko": "수동 실행",
+    "en": "Run manually",
+    "ja": "手動実行",
+    "zh": "手动执行",
+    "ru": "Запустить вручную",
+    "fr": "Exécuter manuellement",
+    "de": "Manuell ausführen"
+  },
+  "admin.schedules.action.edit": {
+    "ko": "편집",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Редактировать",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "admin.schedules.action.remove": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "admin.schedules.cronDaily": {
+    "ko": "매일 {time}",
+    "en": "Daily at {time}",
+    "ja": "毎日 {time}",
+    "zh": "每天 {time}",
+    "ru": "Ежедневно в {time}",
+    "fr": "Chaque jour à {time}",
+    "de": "Täglich um {time}"
+  },
+  "admin.schedules.toast.triggered": {
+    "ko": "수동 실행: {type}",
+    "en": "Manual run: {type}",
+    "ja": "手動実行: {type}",
+    "zh": "手动执行：{type}",
+    "ru": "Ручной запуск: {type}",
+    "fr": "Exécution manuelle : {type}",
+    "de": "Manuelle Ausführung: {type}"
+  },
+  "admin.schedules.toast.triggerFailed": {
+    "ko": "실행 실패 (잡 핸들러 미등록일 수 있음)",
+    "en": "Run failed (job handler may not be registered)",
+    "ja": "実行に失敗しました（ジョブハンドラー未登録の可能性）",
+    "zh": "执行失败（任务处理器可能未注册）",
+    "ru": "Не удалось запустить (возможно, обработчик задания не зарегистрирован)",
+    "fr": "Échec de l'exécution (le gestionnaire de tâche n'est peut-être pas enregistré)",
+    "de": "Ausführung fehlgeschlagen (Job-Handler möglicherweise nicht registriert)"
+  },
+  "admin.schedules.toast.removed": {
+    "ko": "삭제됨",
+    "en": "Deleted",
+    "ja": "削除しました",
+    "zh": "已删除",
+    "ru": "Удалено",
+    "fr": "Supprimé",
+    "de": "Gelöscht"
+  },
+  "admin.schedules.toast.removeFailed": {
+    "ko": "삭제 실패",
+    "en": "Delete failed",
+    "ja": "削除に失敗しました",
+    "zh": "删除失败",
+    "ru": "Не удалось удалить",
+    "fr": "Échec de la suppression",
+    "de": "Löschen fehlgeschlagen"
+  },
+  "admin.schedules.remove.title": {
+    "ko": "스케줄 삭제",
+    "en": "Delete Schedule",
+    "ja": "スケジュールの削除",
+    "zh": "删除调度",
+    "ru": "Удаление расписания",
+    "fr": "Supprimer la planification",
+    "de": "Zeitplan löschen"
+  },
+  "admin.schedules.remove.description": {
+    "ko": "{type} 스케줄을 삭제하시겠습니까?",
+    "en": "Delete the {type} schedule?",
+    "ja": "{type} スケジュールを削除しますか？",
+    "zh": "要删除 {type} 调度吗？",
+    "ru": "Удалить расписание {type}?",
+    "fr": "Supprimer la planification {type} ?",
+    "de": "Zeitplan {type} löschen?"
+  },
+  "admin.schedules.remove.confirm": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "admin.schedules.trigger.title": {
+    "ko": "스케줄 수동 실행",
+    "en": "Run Schedule Manually",
+    "ja": "スケジュールの手動実行",
+    "zh": "手动执行调度",
+    "ru": "Ручной запуск расписания",
+    "fr": "Exécuter la planification manuellement",
+    "de": "Zeitplan manuell ausführen"
+  },
+  "admin.schedules.trigger.description": {
+    "ko": "{type} 잡을 지금 실행할까요?",
+    "en": "Run the {type} job now?",
+    "ja": "{type} ジョブを今すぐ実行しますか？",
+    "zh": "现在执行 {type} 任务吗？",
+    "ru": "Запустить задание {type} сейчас?",
+    "fr": "Exécuter la tâche {type} maintenant ?",
+    "de": "Job {type} jetzt ausführen?"
+  },
+  "admin.schedules.trigger.confirm": {
+    "ko": "실행",
+    "en": "Run",
+    "ja": "実行",
+    "zh": "执行",
+    "ru": "Запустить",
+    "fr": "Exécuter",
+    "de": "Ausführen"
+  },
+  "admin.schedules.form.typeRequired": {
+    "ko": "타입을 입력하세요",
+    "en": "Enter a type",
+    "ja": "タイプを入力してください",
+    "zh": "请输入类型",
+    "ru": "Введите тип",
+    "fr": "Saisissez un type",
+    "de": "Typ eingeben"
+  },
+  "admin.schedules.form.payloadInvalid": {
+    "ko": "payload JSON 형식이 잘못되었습니다",
+    "en": "Invalid payload JSON format",
+    "ja": "payload の JSON 形式が正しくありません",
+    "zh": "payload JSON 格式无效",
+    "ru": "Неверный формат JSON в payload",
+    "fr": "Format JSON du payload invalide",
+    "de": "Ungültiges payload-JSON-Format"
+  },
+  "admin.schedules.form.updated": {
+    "ko": "스케줄 수정됨",
+    "en": "Schedule updated",
+    "ja": "スケジュールを更新しました",
+    "zh": "调度已更新",
+    "ru": "Расписание обновлено",
+    "fr": "Planification mise à jour",
+    "de": "Zeitplan aktualisiert"
+  },
+  "admin.schedules.form.created": {
+    "ko": "스케줄 생성됨",
+    "en": "Schedule created",
+    "ja": "スケジュールを作成しました",
+    "zh": "调度已创建",
+    "ru": "Расписание создано",
+    "fr": "Planification créée",
+    "de": "Zeitplan erstellt"
+  },
+  "admin.schedules.form.saveFailed": {
+    "ko": "저장 실패 (cron 형식 확인)",
+    "en": "Save failed (check cron format)",
+    "ja": "保存に失敗しました（cron 形式を確認）",
+    "zh": "保存失败（请检查 cron 格式）",
+    "ru": "Не удалось сохранить (проверьте формат cron)",
+    "fr": "Échec de l'enregistrement (vérifiez le format cron)",
+    "de": "Speichern fehlgeschlagen (Cron-Format prüfen)"
+  },
+  "admin.schedules.form.editTitle": {
+    "ko": "스케줄 수정",
+    "en": "Edit Schedule",
+    "ja": "スケジュールの編集",
+    "zh": "编辑调度",
+    "ru": "Изменить расписание",
+    "fr": "Modifier la planification",
+    "de": "Zeitplan bearbeiten"
+  },
+  "admin.schedules.form.newTitle": {
+    "ko": "신규 스케줄",
+    "en": "New Schedule",
+    "ja": "新規スケジュール",
+    "zh": "新建调度",
+    "ru": "Новое расписание",
+    "fr": "Nouvelle planification",
+    "de": "Neuer Zeitplan"
+  },
+  "admin.schedules.form.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "admin.schedules.form.saving": {
+    "ko": "저장 중…",
+    "en": "Saving…",
+    "ja": "保存中…",
+    "zh": "保存中…",
+    "ru": "Сохранение…",
+    "fr": "Enregistrement…",
+    "de": "Wird gespeichert…"
+  },
+  "admin.schedules.form.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "admin.schedules.form.typeLabel": {
+    "ko": "타입 (JobName)",
+    "en": "Type (JobName)",
+    "ja": "タイプ (JobName)",
+    "zh": "类型 (JobName)",
+    "ru": "Тип (JobName)",
+    "fr": "Type (JobName)",
+    "de": "Typ (JobName)"
+  },
+  "admin.schedules.form.typePlaceholder": {
+    "ko": "예: cleanup",
+    "en": "e.g. cleanup",
+    "ja": "例: cleanup",
+    "zh": "例如 cleanup",
+    "ru": "напр. cleanup",
+    "fr": "ex. cleanup",
+    "de": "z. B. cleanup"
+  },
+  "admin.schedules.form.runTime": {
+    "ko": "실행 시각",
+    "en": "Run time",
+    "ja": "実行時刻",
+    "zh": "执行时间",
+    "ru": "Время запуска",
+    "fr": "Heure d'exécution",
+    "de": "Ausführungszeit"
+  },
+  "admin.schedules.form.useCustomCron": {
+    "ko": "커스텀 cron 입력",
+    "en": "Enter custom cron",
+    "ja": "カスタム cron を入力",
+    "zh": "输入自定义 cron",
+    "ru": "Ввести свой cron",
+    "fr": "Saisir un cron personnalisé",
+    "de": "Eigenen Cron eingeben"
+  },
+  "admin.schedules.form.useDaily": {
+    "ko": "일일 스케줄로 전환",
+    "en": "Switch to daily schedule",
+    "ja": "日次スケジュールに切り替え",
+    "zh": "切换为每日调度",
+    "ru": "Переключить на ежедневное расписание",
+    "fr": "Passer à une planification quotidienne",
+    "de": "Zu täglichem Zeitplan wechseln"
+  },
+  "admin.schedules.form.cronHintHourly": {
+    "ko": "매시간",
+    "en": "Hourly",
+    "ja": "毎時",
+    "zh": "每小时",
+    "ru": "Ежечасно",
+    "fr": "Toutes les heures",
+    "de": "Stündlich"
+  },
+  "admin.schedules.form.cronHintEvery30": {
+    "ko": "30분마다",
+    "en": "Every 30 min",
+    "ja": "30分ごと",
+    "zh": "每30分钟",
+    "ru": "Каждые 30 мин",
+    "fr": "Toutes les 30 min",
+    "de": "Alle 30 Min"
+  },
+  "admin.schedules.form.cronHintDaily9": {
+    "ko": "매일 9시",
+    "en": "Daily at 9",
+    "ja": "毎日9時",
+    "zh": "每天9点",
+    "ru": "Ежедневно в 9",
+    "fr": "Chaque jour à 9 h",
+    "de": "Täglich um 9 Uhr"
+  },
+  "admin.schedules.form.hourOption": {
+    "ko": "{hour}시",
+    "en": "{hour}:00",
+    "ja": "{hour}時",
+    "zh": "{hour}时",
+    "ru": "{hour} ч",
+    "fr": "{hour} h",
+    "de": "{hour} Uhr"
+  },
+  "admin.schedules.form.minuteOption": {
+    "ko": "{minute}분",
+    "en": "{minute} min",
+    "ja": "{minute}分",
+    "zh": "{minute}分",
+    "ru": "{minute} мин",
+    "fr": "{minute} min",
+    "de": "{minute} Min"
+  },
+  "admin.schedules.form.payloadLabel": {
+    "ko": "payload (JSON)",
+    "en": "payload (JSON)",
+    "ja": "payload (JSON)",
+    "zh": "payload (JSON)",
+    "ru": "payload (JSON)",
+    "fr": "payload (JSON)",
+    "de": "payload (JSON)"
+  },
+  "admin.schedules.form.activate": {
+    "ko": "활성화",
+    "en": "Activate",
+    "ja": "有効化",
+    "zh": "启用",
+    "ru": "Активировать",
+    "fr": "Activer",
+    "de": "Aktivieren"
+  },
+  "admin.schedules.form.noteLabel": {
+    "ko": "메모 (선택)",
+    "en": "Note (optional)",
+    "ja": "メモ（任意）",
+    "zh": "备注（可选）",
+    "ru": "Заметка (необязательно)",
+    "fr": "Note (facultatif)",
+    "de": "Notiz (optional)"
+  },
+  "admin.redis.page.metadataTitle": {
+    "ko": "Redis 관리 - 어드민",
+    "en": "Redis Admin",
+    "ja": "Redis 管理 - 管理者",
+    "zh": "Redis 管理 - 后台",
+    "ru": "Управление Redis — Админка",
+    "fr": "Administration Redis",
+    "de": "Redis-Verwaltung – Admin"
+  },
+  "admin.redis.hero.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "État",
+    "de": "Status"
+  },
+  "admin.redis.hero.keys": {
+    "ko": "키 수",
+    "en": "Keys",
+    "ja": "キー数",
+    "zh": "键数量",
+    "ru": "Ключи",
+    "fr": "Clés",
+    "de": "Schlüssel"
+  },
+  "admin.redis.hero.memory": {
+    "ko": "메모리",
+    "en": "Memory",
+    "ja": "メモリ",
+    "zh": "内存",
+    "ru": "Память",
+    "fr": "Mémoire",
+    "de": "Speicher"
+  },
+  "admin.redis.hero.clients": {
+    "ko": "클라이언트",
+    "en": "Clients",
+    "ja": "クライアント",
+    "zh": "客户端",
+    "ru": "Клиенты",
+    "fr": "Clients",
+    "de": "Clients"
+  },
+  "admin.redis.hero.noLimit": {
+    "ko": "limit 없음",
+    "en": "no limit",
+    "ja": "上限なし",
+    "zh": "无限制",
+    "ru": "без лимита",
+    "fr": "aucune limite",
+    "de": "kein Limit"
+  },
+  "admin.redis.keys.treeTitle": {
+    "ko": "키 트리",
+    "en": "Key tree",
+    "ja": "キーツリー",
+    "zh": "键树",
+    "ru": "Дерево ключей",
+    "fr": "Arborescence des clés",
+    "de": "Schlüsselbaum"
+  },
+  "admin.redis.keys.loading": {
+    "ko": "로드 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Wird geladen…"
+  },
+  "admin.redis.keys.capReached": {
+    "ko": "상한 {count}개 도달 — 패턴을 좁히세요",
+    "en": "Reached cap of {count} — narrow your pattern",
+    "ja": "上限 {count} 件に到達 — パターンを絞ってください",
+    "zh": "已达上限 {count} 个 — 请缩小匹配模式",
+    "ru": "Достигнут предел в {count} — уточните шаблон",
+    "fr": "Limite de {count} atteinte — affinez le motif",
+    "de": "Obergrenze von {count} erreicht – Muster eingrenzen"
+  },
+  "admin.redis.keys.patternPlaceholder": {
+    "ko": "패턴 (예: bull:*, cached:user:*)",
+    "en": "Pattern (e.g. bull:*, cached:user:*)",
+    "ja": "パターン (例: bull:*, cached:user:*)",
+    "zh": "匹配模式（如 bull:*, cached:user:*）",
+    "ru": "Шаблон (напр. bull:*, cached:user:*)",
+    "fr": "Motif (ex. bull:*, cached:user:*)",
+    "de": "Muster (z. B. bull:*, cached:user:*)"
+  },
+  "admin.redis.keys.clearPattern": {
+    "ko": "패턴 지우기",
+    "en": "Clear pattern",
+    "ja": "パターンをクリア",
+    "zh": "清除模式",
+    "ru": "Очистить шаблон",
+    "fr": "Effacer le motif",
+    "de": "Muster löschen"
+  },
+  "admin.redis.keys.allTypes": {
+    "ko": "모든 타입",
+    "en": "All types",
+    "ja": "すべての型",
+    "zh": "所有类型",
+    "ru": "Все типы",
+    "fr": "Tous les types",
+    "de": "Alle Typen"
+  },
+  "admin.redis.keys.collapseAll": {
+    "ko": "모두 접기",
+    "en": "Collapse all",
+    "ja": "すべて折りたたむ",
+    "zh": "全部折叠",
+    "ru": "Свернуть всё",
+    "fr": "Tout replier",
+    "de": "Alle einklappen"
+  },
+  "admin.redis.keys.expandAll": {
+    "ko": "모두 펼치기",
+    "en": "Expand all",
+    "ja": "すべて展開",
+    "zh": "全部展开",
+    "ru": "Развернуть всё",
+    "fr": "Tout déplier",
+    "de": "Alle ausklappen"
+  },
+  "admin.redis.keys.refresh": {
+    "ko": "새로고침",
+    "en": "Refresh",
+    "ja": "更新",
+    "zh": "刷新",
+    "ru": "Обновить",
+    "fr": "Actualiser",
+    "de": "Aktualisieren"
+  },
+  "admin.redis.keys.addKey": {
+    "ko": "키 추가",
+    "en": "Add key",
+    "ja": "キーを追加",
+    "zh": "添加键",
+    "ru": "Добавить ключ",
+    "fr": "Ajouter une clé",
+    "de": "Schlüssel hinzufügen"
+  },
+  "admin.redis.keys.deleteMatched": {
+    "ko": "매칭 전체 삭제",
+    "en": "Delete all matched",
+    "ja": "一致するすべてを削除",
+    "zh": "删除所有匹配项",
+    "ru": "Удалить все совпадения",
+    "fr": "Supprimer toutes les correspondances",
+    "de": "Alle Treffer löschen"
+  },
+  "admin.redis.keys.scanning": {
+    "ko": "키 스캔 중…",
+    "en": "Scanning keys…",
+    "ja": "キーをスキャン中…",
+    "zh": "正在扫描键…",
+    "ru": "Сканирование ключей…",
+    "fr": "Analyse des clés…",
+    "de": "Schlüssel werden gescannt…"
+  },
+  "admin.redis.keys.loadComplete": {
+    "ko": "전체 로드 완료",
+    "en": "All loaded",
+    "ja": "すべて読み込み完了",
+    "zh": "全部加载完成",
+    "ru": "Всё загружено",
+    "fr": "Tout chargé",
+    "de": "Alles geladen"
+  },
+  "admin.redis.keys.loadingAccumulated": {
+    "ko": "로드 중 · 누적 {count}",
+    "en": "Loading · {count} accumulated",
+    "ja": "読み込み中 · 累計 {count}",
+    "zh": "加载中 · 已累计 {count}",
+    "ru": "Загрузка · накоплено {count}",
+    "fr": "Chargement · {count} cumulés",
+    "de": "Wird geladen · {count} gesammelt"
+  },
+  "admin.redis.keys.idle": {
+    "ko": "대기",
+    "en": "Idle",
+    "ja": "待機中",
+    "zh": "空闲",
+    "ru": "Ожидание",
+    "fr": "Inactif",
+    "de": "Bereit"
+  },
+  "admin.redis.keys.bulkDeleteDone": {
+    "ko": "{count}개 키 삭제 완료",
+    "en": "Deleted {count} keys",
+    "ja": "{count} 件のキーを削除しました",
+    "zh": "已删除 {count} 个键",
+    "ru": "Удалено ключей: {count}",
+    "fr": "{count} clés supprimées",
+    "de": "{count} Schlüssel gelöscht"
+  },
+  "admin.redis.keys.deleteFailed": {
+    "ko": "삭제 실패",
+    "en": "Delete failed",
+    "ja": "削除に失敗しました",
+    "zh": "删除失败",
+    "ru": "Не удалось удалить",
+    "fr": "Échec de la suppression",
+    "de": "Löschen fehlgeschlagen"
+  },
+  "admin.redis.keys.confirmBulkTitle": {
+    "ko": "매칭된 모든 키를 삭제할까요?",
+    "en": "Delete all matched keys?",
+    "ja": "一致するすべてのキーを削除しますか？",
+    "zh": "删除所有匹配的键？",
+    "ru": "Удалить все совпадающие ключи?",
+    "fr": "Supprimer toutes les clés correspondantes ?",
+    "de": "Alle passenden Schlüssel löschen?"
+  },
+  "admin.redis.keys.confirmBulkDesc": {
+    "ko": "{count}개 키가 영구 삭제됩니다.",
+    "en": "{count} keys will be permanently deleted.",
+    "ja": "{count} 件のキーが完全に削除されます。",
+    "zh": "{count} 个键将被永久删除。",
+    "ru": "{count} ключей будут удалены безвозвратно.",
+    "fr": "{count} clés seront définitivement supprimées.",
+    "de": "{count} Schlüssel werden dauerhaft gelöscht."
+  },
+  "admin.redis.keys.confirmBulkBtn": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "admin.redis.tree.empty": {
+    "ko": "키가 없습니다.",
+    "en": "No keys.",
+    "ja": "キーがありません。",
+    "zh": "没有键。",
+    "ru": "Нет ключей.",
+    "fr": "Aucune clé.",
+    "de": "Keine Schlüssel."
+  },
+  "admin.redis.add.title": {
+    "ko": "키 추가 (STRING)",
+    "en": "Add key (STRING)",
+    "ja": "キーを追加 (STRING)",
+    "zh": "添加键 (STRING)",
+    "ru": "Добавить ключ (STRING)",
+    "fr": "Ajouter une clé (STRING)",
+    "de": "Schlüssel hinzufügen (STRING)"
+  },
+  "admin.redis.add.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "admin.redis.add.create": {
+    "ko": "생성",
+    "en": "Create",
+    "ja": "作成",
+    "zh": "创建",
+    "ru": "Создать",
+    "fr": "Créer",
+    "de": "Erstellen"
+  },
+  "admin.redis.add.keyLabel": {
+    "ko": "키",
+    "en": "Key",
+    "ja": "キー",
+    "zh": "键",
+    "ru": "Ключ",
+    "fr": "Clé",
+    "de": "Schlüssel"
+  },
+  "admin.redis.add.keyPlaceholder": {
+    "ko": "예: cached:user:1",
+    "en": "e.g. cached:user:1",
+    "ja": "例: cached:user:1",
+    "zh": "如：cached:user:1",
+    "ru": "напр. cached:user:1",
+    "fr": "ex. cached:user:1",
+    "de": "z. B. cached:user:1"
+  },
+  "admin.redis.add.valueLabel": {
+    "ko": "값",
+    "en": "Value",
+    "ja": "値",
+    "zh": "值",
+    "ru": "Значение",
+    "fr": "Valeur",
+    "de": "Wert"
+  },
+  "admin.redis.add.ttlLabel": {
+    "ko": "TTL(초, 선택)",
+    "en": "TTL (seconds, optional)",
+    "ja": "TTL(秒、任意)",
+    "zh": "TTL（秒，可选）",
+    "ru": "TTL (сек., опц.)",
+    "fr": "TTL (secondes, facultatif)",
+    "de": "TTL (Sekunden, optional)"
+  },
+  "admin.redis.add.ttlPlaceholder": {
+    "ko": "비우면 영구",
+    "en": "Empty = never expires",
+    "ja": "空欄で永続",
+    "zh": "留空则永久",
+    "ru": "Пусто = бессрочно",
+    "fr": "Vide = permanent",
+    "de": "Leer = dauerhaft"
+  },
+  "admin.redis.add.keyRequired": {
+    "ko": "키 이름을 입력하세요",
+    "en": "Enter a key name",
+    "ja": "キー名を入力してください",
+    "zh": "请输入键名",
+    "ru": "Введите имя ключа",
+    "fr": "Saisissez un nom de clé",
+    "de": "Schlüsselnamen eingeben"
+  },
+  "admin.redis.add.ttlRange": {
+    "ko": "TTL은 1초 이상 1년 이하 또는 비워둠",
+    "en": "TTL must be between 1 second and 1 year, or left empty",
+    "ja": "TTL は 1 秒以上 1 年以下、または空欄",
+    "zh": "TTL 须为 1 秒至 1 年之间，或留空",
+    "ru": "TTL должен быть от 1 секунды до 1 года или пустым",
+    "fr": "Le TTL doit être compris entre 1 seconde et 1 an, ou laissé vide",
+    "de": "TTL muss zwischen 1 Sekunde und 1 Jahr liegen oder leer sein"
+  },
+  "admin.redis.add.created": {
+    "ko": "키 생성 완료",
+    "en": "Key created",
+    "ja": "キーを作成しました",
+    "zh": "键创建完成",
+    "ru": "Ключ создан",
+    "fr": "Clé créée",
+    "de": "Schlüssel erstellt"
+  },
+  "admin.redis.add.createFailed": {
+    "ko": "생성 실패",
+    "en": "Creation failed",
+    "ja": "作成に失敗しました",
+    "zh": "创建失败",
+    "ru": "Не удалось создать",
+    "fr": "Échec de la création",
+    "de": "Erstellung fehlgeschlagen"
+  },
+  "admin.redis.detail.deleteKey": {
+    "ko": "키 삭제",
+    "en": "Delete key",
+    "ja": "キーを削除",
+    "zh": "删除键",
+    "ru": "Удалить ключ",
+    "fr": "Supprimer la clé",
+    "de": "Schlüssel löschen"
+  },
+  "admin.redis.detail.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Wird geladen…"
+  },
+  "admin.redis.detail.ttlLabel": {
+    "ko": "TTL(초)",
+    "en": "TTL (seconds)",
+    "ja": "TTL(秒)",
+    "zh": "TTL（秒）",
+    "ru": "TTL (сек.)",
+    "fr": "TTL (secondes)",
+    "de": "TTL (Sekunden)"
+  },
+  "admin.redis.detail.ttlPlaceholder": {
+    "ko": "비우면 변경 안 함",
+    "en": "Empty = leave unchanged",
+    "ja": "空欄で変更なし",
+    "zh": "留空则不修改",
+    "ru": "Пусто = без изменений",
+    "fr": "Vide = inchangé",
+    "de": "Leer = unverändert"
+  },
+  "admin.redis.detail.ttlSetBtn": {
+    "ko": "TTL 설정",
+    "en": "Set TTL",
+    "ja": "TTL を設定",
+    "zh": "设置 TTL",
+    "ru": "Задать TTL",
+    "fr": "Définir le TTL",
+    "de": "TTL setzen"
+  },
+  "admin.redis.detail.ttlPersistBtn": {
+    "ko": "영구로",
+    "en": "Make permanent",
+    "ja": "永続にする",
+    "zh": "设为永久",
+    "ru": "Сделать бессрочным",
+    "fr": "Rendre permanent",
+    "de": "Dauerhaft machen"
+  },
+  "admin.redis.detail.valueStringLabel": {
+    "ko": "값 (STRING)",
+    "en": "Value (STRING)",
+    "ja": "値 (STRING)",
+    "zh": "值 (STRING)",
+    "ru": "Значение (STRING)",
+    "fr": "Valeur (STRING)",
+    "de": "Wert (STRING)"
+  },
+  "admin.redis.detail.valueTypedLabel": {
+    "ko": "값 ({type})",
+    "en": "Value ({type})",
+    "ja": "値 ({type})",
+    "zh": "值 ({type})",
+    "ru": "Значение ({type})",
+    "fr": "Valeur ({type})",
+    "de": "Wert ({type})"
+  },
+  "admin.redis.detail.editDisabledTooLarge": {
+    "ko": "⚠️ 16KB 초과 — 편집 비활성화(데이터 유실 방지)",
+    "en": "⚠️ Over 16KB — editing disabled (prevents data loss)",
+    "ja": "⚠️ 16KB 超過 — 編集無効（データ損失防止）",
+    "zh": "⚠️ 超过 16KB — 已禁用编辑（防止数据丢失）",
+    "ru": "⚠️ Больше 16 КБ — редактирование отключено (защита от потери данных)",
+    "fr": "⚠️ Plus de 16 Ko — édition désactivée (évite la perte de données)",
+    "de": "⚠️ Über 16 KB — Bearbeitung deaktiviert (verhindert Datenverlust)"
+  },
+  "admin.redis.detail.saveBtn": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "admin.redis.detail.saveBlockedTooLarge": {
+    "ko": "값이 너무 커서(16KB 초과) 편집할 수 없음 — 데이터 유실 방지를 위해 저장이 차단됩니다",
+    "en": "Value too large (over 16KB) to edit — saving is blocked to prevent data loss",
+    "ja": "値が大きすぎて(16KB 超過)編集できません — データ損失防止のため保存がブロックされます",
+    "zh": "值过大（超过 16KB）无法编辑 — 为防止数据丢失，已阻止保存",
+    "ru": "Значение слишком большое (более 16 КБ) для редактирования — сохранение заблокировано во избежание потери данных",
+    "fr": "Valeur trop volumineuse (plus de 16 Ko) pour être modifiée — l'enregistrement est bloqué pour éviter la perte de données",
+    "de": "Wert zu groß (über 16 KB) zum Bearbeiten — Speichern wird zur Vermeidung von Datenverlust blockiert"
+  },
+  "admin.redis.detail.valueSaved": {
+    "ko": "값 저장 완료",
+    "en": "Value saved",
+    "ja": "値を保存しました",
+    "zh": "值已保存",
+    "ru": "Значение сохранено",
+    "fr": "Valeur enregistrée",
+    "de": "Wert gespeichert"
+  },
+  "admin.redis.detail.saveFailed": {
+    "ko": "저장 실패",
+    "en": "Save failed",
+    "ja": "保存に失敗しました",
+    "zh": "保存失败",
+    "ru": "Не удалось сохранить",
+    "fr": "Échec de l'enregistrement",
+    "de": "Speichern fehlgeschlagen"
+  },
+  "admin.redis.detail.ttlRemoved": {
+    "ko": "TTL 제거(영구)",
+    "en": "TTL removed (permanent)",
+    "ja": "TTL を削除しました（永続）",
+    "zh": "已移除 TTL（永久）",
+    "ru": "TTL удалён (бессрочно)",
+    "fr": "TTL supprimé (permanent)",
+    "de": "TTL entfernt (dauerhaft)"
+  },
+  "admin.redis.detail.ttlSet": {
+    "ko": "TTL 설정 완료",
+    "en": "TTL set",
+    "ja": "TTL を設定しました",
+    "zh": "TTL 已设置",
+    "ru": "TTL задан",
+    "fr": "TTL défini",
+    "de": "TTL gesetzt"
+  },
+  "admin.redis.detail.ttlChangeFailed": {
+    "ko": "TTL 변경 실패",
+    "en": "Failed to change TTL",
+    "ja": "TTL の変更に失敗しました",
+    "zh": "TTL 修改失败",
+    "ru": "Не удалось изменить TTL",
+    "fr": "Échec de la modification du TTL",
+    "de": "TTL-Änderung fehlgeschlagen"
+  },
+  "admin.redis.detail.keyDeleted": {
+    "ko": "키 삭제 완료",
+    "en": "Key deleted",
+    "ja": "キーを削除しました",
+    "zh": "键已删除",
+    "ru": "Ключ удалён",
+    "fr": "Clé supprimée",
+    "de": "Schlüssel gelöscht"
+  },
+  "admin.redis.detail.deleteFailed": {
+    "ko": "삭제 실패",
+    "en": "Delete failed",
+    "ja": "削除に失敗しました",
+    "zh": "删除失败",
+    "ru": "Не удалось удалить",
+    "fr": "Échec de la suppression",
+    "de": "Löschen fehlgeschlagen"
+  },
+  "admin.redis.detail.confirmDeleteTitle": {
+    "ko": "키를 삭제할까요?",
+    "en": "Delete this key?",
+    "ja": "キーを削除しますか？",
+    "zh": "删除该键？",
+    "ru": "Удалить этот ключ?",
+    "fr": "Supprimer cette clé ?",
+    "de": "Diesen Schlüssel löschen?"
+  },
+  "admin.redis.detail.confirmDeleteBtn": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "admin.redis.ttl.permanent": {
+    "ko": "영구",
+    "en": "Permanent",
+    "ja": "永続",
+    "zh": "永久",
+    "ru": "Бессрочно",
+    "fr": "Permanent",
+    "de": "Dauerhaft"
+  },
+  "admin.redis.ttl.none": {
+    "ko": "없음",
+    "en": "None",
+    "ja": "なし",
+    "zh": "无",
+    "ru": "Нет",
+    "fr": "Aucun",
+    "de": "Keine"
+  },
+  "admin.redis.value.failed": {
+    "ko": "실패",
+    "en": "Failed",
+    "ja": "失敗しました",
+    "zh": "失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "admin.redis.value.notEditable": {
+    "ko": "이 타입은 편집할 수 없습니다",
+    "en": "This type cannot be edited",
+    "ja": "この型は編集できません",
+    "zh": "此类型无法编辑",
+    "ru": "Этот тип нельзя редактировать",
+    "fr": "Ce type ne peut pas être modifié",
+    "de": "Dieser Typ kann nicht bearbeitet werden"
+  },
+  "admin.redis.hash.fieldUpdated": {
+    "ko": "필드 갱신",
+    "en": "Field updated",
+    "ja": "フィールドを更新しました",
+    "zh": "字段已更新",
+    "ru": "Поле обновлено",
+    "fr": "Champ mis à jour",
+    "de": "Feld aktualisiert"
+  },
+  "admin.redis.hash.fieldDeleted": {
+    "ko": "필드 삭제",
+    "en": "Field deleted",
+    "ja": "フィールドを削除しました",
+    "zh": "字段已删除",
+    "ru": "Поле удалено",
+    "fr": "Champ supprimé",
+    "de": "Feld gelöscht"
+  },
+  "admin.redis.hash.fieldAdded": {
+    "ko": "필드 추가",
+    "en": "Field added",
+    "ja": "フィールドを追加しました",
+    "zh": "字段已添加",
+    "ru": "Поле добавлено",
+    "fr": "Champ ajouté",
+    "de": "Feld hinzugefügt"
+  },
+  "admin.redis.hash.fieldRequired": {
+    "ko": "필드명을 입력하세요",
+    "en": "Enter a field name",
+    "ja": "フィールド名を入力してください",
+    "zh": "请输入字段名",
+    "ru": "Введите имя поля",
+    "fr": "Saisissez un nom de champ",
+    "de": "Feldnamen eingeben"
+  },
+  "admin.redis.hash.newFieldPlaceholder": {
+    "ko": "새 필드",
+    "en": "New field",
+    "ja": "新しいフィールド",
+    "zh": "新字段",
+    "ru": "Новое поле",
+    "fr": "Nouveau champ",
+    "de": "Neues Feld"
+  },
+  "admin.redis.hash.valuePlaceholder": {
+    "ko": "값",
+    "en": "Value",
+    "ja": "値",
+    "zh": "值",
+    "ru": "Значение",
+    "fr": "Valeur",
+    "de": "Wert"
+  },
+  "admin.redis.list.itemUpdated": {
+    "ko": "항목 갱신",
+    "en": "Item updated",
+    "ja": "項目を更新しました",
+    "zh": "项已更新",
+    "ru": "Элемент обновлён",
+    "fr": "Élément mis à jour",
+    "de": "Element aktualisiert"
+  },
+  "admin.redis.list.itemDeleted": {
+    "ko": "항목 삭제",
+    "en": "Item deleted",
+    "ja": "項目を削除しました",
+    "zh": "项已删除",
+    "ru": "Элемент удалён",
+    "fr": "Élément supprimé",
+    "de": "Element gelöscht"
+  },
+  "admin.redis.list.pushedHead": {
+    "ko": "앞에 추가",
+    "en": "Added to head",
+    "ja": "先頭に追加しました",
+    "zh": "已添加到头部",
+    "ru": "Добавлено в начало",
+    "fr": "Ajouté en tête",
+    "de": "Am Anfang hinzugefügt"
+  },
+  "admin.redis.list.pushedTail": {
+    "ko": "뒤에 추가",
+    "en": "Added to tail",
+    "ja": "末尾に追加しました",
+    "zh": "已添加到尾部",
+    "ru": "Добавлено в конец",
+    "fr": "Ajouté en queue",
+    "de": "Am Ende hinzugefügt"
+  },
+  "admin.redis.list.deleteFirstMatch": {
+    "ko": "첫 매칭만 삭제 (LREM count=1)",
+    "en": "Delete first match only (LREM count=1)",
+    "ja": "最初の一致のみ削除 (LREM count=1)",
+    "zh": "仅删除首个匹配项 (LREM count=1)",
+    "ru": "Удалить только первое совпадение (LREM count=1)",
+    "fr": "Supprimer uniquement la première correspondance (LREM count=1)",
+    "de": "Nur ersten Treffer löschen (LREM count=1)"
+  },
+  "admin.redis.list.headOption": {
+    "ko": "앞 (LPUSH)",
+    "en": "Head (LPUSH)",
+    "ja": "先頭 (LPUSH)",
+    "zh": "头部 (LPUSH)",
+    "ru": "Начало (LPUSH)",
+    "fr": "Tête (LPUSH)",
+    "de": "Anfang (LPUSH)"
+  },
+  "admin.redis.list.tailOption": {
+    "ko": "뒤 (RPUSH)",
+    "en": "Tail (RPUSH)",
+    "ja": "末尾 (RPUSH)",
+    "zh": "尾部 (RPUSH)",
+    "ru": "Конец (RPUSH)",
+    "fr": "Queue (RPUSH)",
+    "de": "Ende (RPUSH)"
+  },
+  "admin.redis.list.newItemPlaceholder": {
+    "ko": "새 항목",
+    "en": "New item",
+    "ja": "新しい項目",
+    "zh": "新项",
+    "ru": "Новый элемент",
+    "fr": "Nouvel élément",
+    "de": "Neues Element"
+  },
+  "admin.redis.set.memberDeleted": {
+    "ko": "멤버 삭제",
+    "en": "Member deleted",
+    "ja": "メンバーを削除しました",
+    "zh": "成员已删除",
+    "ru": "Элемент удалён",
+    "fr": "Membre supprimé",
+    "de": "Mitglied gelöscht"
+  },
+  "admin.redis.set.memberAdded": {
+    "ko": "멤버 추가",
+    "en": "Member added",
+    "ja": "メンバーを追加しました",
+    "zh": "成员已添加",
+    "ru": "Элемент добавлен",
+    "fr": "Membre ajouté",
+    "de": "Mitglied hinzugefügt"
+  },
+  "admin.redis.set.memberRequired": {
+    "ko": "멤버를 입력하세요",
+    "en": "Enter a member",
+    "ja": "メンバーを入力してください",
+    "zh": "请输入成员",
+    "ru": "Введите элемент",
+    "fr": "Saisissez un membre",
+    "de": "Mitglied eingeben"
+  },
+  "admin.redis.set.newMemberPlaceholder": {
+    "ko": "새 멤버",
+    "en": "New member",
+    "ja": "新しいメンバー",
+    "zh": "新成员",
+    "ru": "Новый элемент",
+    "fr": "Nouveau membre",
+    "de": "Neues Mitglied"
+  },
+  "admin.redis.zset.scoreMustBeNumber": {
+    "ko": "score는 숫자여야 합니다",
+    "en": "score must be a number",
+    "ja": "score は数値である必要があります",
+    "zh": "score 必须为数字",
+    "ru": "score должен быть числом",
+    "fr": "le score doit être un nombre",
+    "de": "score muss eine Zahl sein"
+  },
+  "admin.redis.zset.scoreUpdated": {
+    "ko": "score 갱신",
+    "en": "Score updated",
+    "ja": "score を更新しました",
+    "zh": "score 已更新",
+    "ru": "score обновлён",
+    "fr": "Score mis à jour",
+    "de": "Score aktualisiert"
+  },
+  "admin.redis.zset.memberDeleted": {
+    "ko": "멤버 삭제",
+    "en": "Member deleted",
+    "ja": "メンバーを削除しました",
+    "zh": "成员已删除",
+    "ru": "Элемент удалён",
+    "fr": "Membre supprimé",
+    "de": "Mitglied gelöscht"
+  },
+  "admin.redis.zset.memberAdded": {
+    "ko": "멤버 추가",
+    "en": "Member added",
+    "ja": "メンバーを追加しました",
+    "zh": "成员已添加",
+    "ru": "Элемент добавлен",
+    "fr": "Membre ajouté",
+    "de": "Mitglied hinzugefügt"
+  },
+  "admin.redis.zset.memberRequired": {
+    "ko": "멤버를 입력하세요",
+    "en": "Enter a member",
+    "ja": "メンバーを入力してください",
+    "zh": "请输入成员",
+    "ru": "Введите элемент",
+    "fr": "Saisissez un membre",
+    "de": "Mitglied eingeben"
+  },
+  "admin.redis.zset.newMemberPlaceholder": {
+    "ko": "새 멤버",
+    "en": "New member",
+    "ja": "新しいメンバー",
+    "zh": "新成员",
+    "ru": "Новый элемент",
+    "fr": "Nouveau membre",
+    "de": "Neues Mitglied"
+  },
+  "admin.redis.stream.entryDeleted": {
+    "ko": "엔트리 삭제",
+    "en": "Entry deleted",
+    "ja": "エントリを削除しました",
+    "zh": "条目已删除",
+    "ru": "Запись удалена",
+    "fr": "Entrée supprimée",
+    "de": "Eintrag gelöscht"
+  },
+  "admin.redis.stream.appendOnlyNote": {
+    "ko": "스트림은 append-only — 새 엔트리는 XADD로 직접 추가하세요",
+    "en": "Streams are append-only — add new entries directly with XADD",
+    "ja": "ストリームは追記専用 — 新しいエントリは XADD で直接追加してください",
+    "zh": "流为仅追加 — 请使用 XADD 直接添加新条目",
+    "ru": "Потоки работают только на добавление — добавляйте новые записи напрямую через XADD",
+    "fr": "Les streams sont en ajout seul — ajoutez de nouvelles entrées directement avec XADD",
+    "de": "Streams sind append-only — neue Einträge direkt mit XADD hinzufügen"
+  },
+  "admin.redis.truncatedNote": {
+    "ko": "{shown} / {total} 만 표시 — 화면 밖 항목은 직접 패턴/필터로 접근하세요",
+    "en": "Showing only {shown} / {total} — access off-screen items via pattern/filter",
+    "ja": "{shown} / {total} のみ表示 — 画面外の項目はパターン/フィルターで直接アクセスしてください",
+    "zh": "仅显示 {shown} / {total} — 屏幕外的项请通过模式/筛选访问",
+    "ru": "Показано только {shown} / {total} — остальные элементы доступны через шаблон/фильтр",
+    "fr": "Affichage de {shown} / {total} seulement — accédez aux éléments hors écran via un motif/filtre",
+    "de": "Nur {shown} / {total} angezeigt — Elemente außerhalb über Muster/Filter aufrufen"
+  },
+  "admin.dashboard.title": {
+    "ko": "대시보드",
+    "en": "Dashboard",
+    "ja": "ダッシュボード",
+    "zh": "仪表板",
+    "ru": "Панель управления",
+    "fr": "Tableau de bord",
+    "de": "Dashboard"
+  },
+  "admin.dashboard.subtitle": {
+    "ko": "회원 통계와 가입 추이를 확인합니다.",
+    "en": "Review member statistics and signup trends.",
+    "ja": "会員統計と登録推移を確認します。",
+    "zh": "查看会员统计和注册趋势。",
+    "ru": "Просмотр статистики участников и динамики регистраций.",
+    "fr": "Consultez les statistiques des membres et les tendances d'inscription.",
+    "de": "Mitgliederstatistiken und Anmeldetrends einsehen."
+  },
+  "admin.dashboard.refresh": {
+    "ko": "새로고침",
+    "en": "Refresh",
+    "ja": "更新",
+    "zh": "刷新",
+    "ru": "Обновить",
+    "fr": "Actualiser",
+    "de": "Aktualisieren"
+  },
+  "admin.dashboard.stat.totalUsers": {
+    "ko": "총 회원",
+    "en": "Total members",
+    "ja": "総会員数",
+    "zh": "会员总数",
+    "ru": "Всего участников",
+    "fr": "Total des membres",
+    "de": "Mitglieder gesamt"
+  },
+  "admin.dashboard.stat.todaySignups": {
+    "ko": "오늘 가입",
+    "en": "Today's signups",
+    "ja": "本日の登録",
+    "zh": "今日注册",
+    "ru": "Регистрации сегодня",
+    "fr": "Inscriptions du jour",
+    "de": "Anmeldungen heute"
+  },
+  "admin.dashboard.trend.title": {
+    "ko": "회원 가입 추이",
+    "en": "Signup trend",
+    "ja": "会員登録の推移",
+    "zh": "会员注册趋势",
+    "ru": "Динамика регистраций",
+    "fr": "Tendance des inscriptions",
+    "de": "Anmeldetrend"
+  },
+  "admin.dashboard.trend.total": {
+    "ko": "합계 {count}",
+    "en": "Total {count}",
+    "ja": "合計 {count}",
+    "zh": "合计 {count}",
+    "ru": "Всего {count}",
+    "fr": "Total {count}",
+    "de": "Gesamt {count}"
+  },
+  "admin.dashboard.trend.periodSelect": {
+    "ko": "기간 선택",
+    "en": "Select period",
+    "ja": "期間の選択",
+    "zh": "选择时间段",
+    "ru": "Выбор периода",
+    "fr": "Sélectionner la période",
+    "de": "Zeitraum auswählen"
+  },
+  "admin.dashboard.trend.period.daily": {
+    "ko": "일별",
+    "en": "Daily",
+    "ja": "日別",
+    "zh": "按日",
+    "ru": "По дням",
+    "fr": "Par jour",
+    "de": "Täglich"
+  },
+  "admin.dashboard.trend.period.weekly": {
+    "ko": "주별",
+    "en": "Weekly",
+    "ja": "週別",
+    "zh": "按周",
+    "ru": "По неделям",
+    "fr": "Par semaine",
+    "de": "Wöchentlich"
+  },
+  "admin.dashboard.trend.period.monthly": {
+    "ko": "월별",
+    "en": "Monthly",
+    "ja": "月別",
+    "zh": "按月",
+    "ru": "По месяцам",
+    "fr": "Par mois",
+    "de": "Monatlich"
+  },
+  "admin.dashboard.trend.series.signups": {
+    "ko": "가입",
+    "en": "Signups",
+    "ja": "登録",
+    "zh": "注册",
+    "ru": "Регистрации",
+    "fr": "Inscriptions",
+    "de": "Anmeldungen"
+  },
+  "admin.dashboard.trend.empty": {
+    "ko": "가입 데이터가 없습니다.",
+    "en": "No signup data.",
+    "ja": "登録データがありません。",
+    "zh": "暂无注册数据。",
+    "ru": "Нет данных о регистрациях.",
+    "fr": "Aucune donnée d'inscription.",
+    "de": "Keine Anmeldedaten."
+  },
+  "admin.dashboard.recent.title": {
+    "ko": "최근 가입",
+    "en": "Recent signups",
+    "ja": "最近の登録",
+    "zh": "最近注册",
+    "ru": "Недавние регистрации",
+    "fr": "Inscriptions récentes",
+    "de": "Neueste Anmeldungen"
+  },
+  "admin.dashboard.recent.col.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Эл. почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "admin.dashboard.recent.col.provider": {
+    "ko": "가입 방식",
+    "en": "Signup method",
+    "ja": "登録方法",
+    "zh": "注册方式",
+    "ru": "Способ регистрации",
+    "fr": "Méthode d'inscription",
+    "de": "Anmeldeart"
+  },
+  "admin.dashboard.recent.col.createdAt": {
+    "ko": "가입일",
+    "en": "Signup date",
+    "ja": "登録日",
+    "zh": "注册日期",
+    "ru": "Дата регистрации",
+    "fr": "Date d'inscription",
+    "de": "Anmeldedatum"
+  },
+  "admin.dashboard.recent.col.lastLogin": {
+    "ko": "최근 로그인",
+    "en": "Last login",
+    "ja": "最終ログイン",
+    "zh": "最近登录",
+    "ru": "Последний вход",
+    "fr": "Dernière connexion",
+    "de": "Letzte Anmeldung"
+  },
+  "admin.dashboard.recent.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Wird geladen…"
+  },
+  "admin.dashboard.recent.empty": {
+    "ko": "최근 가입자가 없습니다.",
+    "en": "No recent signups.",
+    "ja": "最近の登録者がいません。",
+    "zh": "暂无最近注册者。",
+    "ru": "Нет недавних регистраций.",
+    "fr": "Aucune inscription récente.",
+    "de": "Keine neuen Anmeldungen."
+  },
+  "admin.dashboard.recent.providerEmail": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Эл. почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "admin.monitor.dateFilter.date": {
+    "ko": "날짜",
+    "en": "Date",
+    "ja": "日付",
+    "zh": "日期",
+    "ru": "Дата",
+    "fr": "Date",
+    "de": "Datum"
+  },
+  "admin.monitor.dateFilter.time": {
+    "ko": "시간",
+    "en": "Time",
+    "ja": "時間",
+    "zh": "时间",
+    "ru": "Время",
+    "fr": "Heure",
+    "de": "Uhrzeit"
+  },
+  "admin.monitor.dateFilter.clear": {
+    "ko": "초기화",
+    "en": "Clear",
+    "ja": "クリア",
+    "zh": "清除",
+    "ru": "Сбросить",
+    "fr": "Réinitialiser",
+    "de": "Zurücksetzen"
+  },
+  "admin.monitor.dateFilter.now": {
+    "ko": "지금",
+    "en": "Now",
+    "ja": "現在",
+    "zh": "现在",
+    "ru": "Сейчас",
+    "fr": "Maintenant",
+    "de": "Jetzt"
+  },
+  "admin.monitor.dateFilter.fromPlaceholder": {
+    "ko": "시작 일시",
+    "en": "Start date & time",
+    "ja": "開始日時",
+    "zh": "开始日期时间",
+    "ru": "Дата и время начала",
+    "fr": "Date et heure de début",
+    "de": "Startdatum und -zeit"
+  },
+  "admin.monitor.dateFilter.toPlaceholder": {
+    "ko": "종료 일시",
+    "en": "End date & time",
+    "ja": "終了日時",
+    "zh": "结束日期时间",
+    "ru": "Дата и время окончания",
+    "fr": "Date et heure de fin",
+    "de": "Enddatum und -zeit"
+  },
+  "admin.monitor.list.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "admin.monitor.list.empty": {
+    "ko": "데이터가 없습니다.",
+    "en": "No data.",
+    "ja": "データがありません。",
+    "zh": "暂无数据。",
+    "ru": "Нет данных.",
+    "fr": "Aucune donnée.",
+    "de": "Keine Daten."
+  },
+  "admin.monitor.session.revoke.success": {
+    "ko": "세션을 종료했습니다.",
+    "en": "Session revoked.",
+    "ja": "セッションを終了しました。",
+    "zh": "已终止会话。",
+    "ru": "Сеанс завершён.",
+    "fr": "Session révoquée.",
+    "de": "Sitzung beendet."
+  },
+  "admin.monitor.session.revoke.error": {
+    "ko": "종료 실패",
+    "en": "Failed to revoke",
+    "ja": "終了に失敗しました",
+    "zh": "终止失败",
+    "ru": "Не удалось завершить",
+    "fr": "Échec de la révocation",
+    "de": "Beenden fehlgeschlagen"
+  },
+  "admin.monitor.session.revoke.button": {
+    "ko": "종료",
+    "en": "Revoke",
+    "ja": "終了",
+    "zh": "终止",
+    "ru": "Завершить",
+    "fr": "Révoquer",
+    "de": "Beenden"
+  },
+  "admin.monitor.session.revoke.confirmTitle": {
+    "ko": "세션 강제 종료",
+    "en": "Force revoke session",
+    "ja": "セッションを強制終了",
+    "zh": "强制终止会话",
+    "ru": "Принудительно завершить сеанс",
+    "fr": "Forcer la révocation de la session",
+    "de": "Sitzung zwangsweise beenden"
+  },
+  "admin.monitor.session.revoke.confirmDescription": {
+    "ko": "{target} 세션을 강제 종료할까요?",
+    "en": "Force revoke the session for {target}?",
+    "ja": "{target} のセッションを強制終了しますか？",
+    "zh": "是否强制终止 {target} 的会话？",
+    "ru": "Принудительно завершить сеанс для {target}?",
+    "fr": "Forcer la révocation de la session de {target} ?",
+    "de": "Sitzung von {target} zwangsweise beenden?"
+  },
+  "admin.monitor.session.bulk.success": {
+    "ko": "{count}건 종료 완료",
+    "en": "{count} revoked",
+    "ja": "{count}件を終了しました",
+    "zh": "已终止 {count} 项",
+    "ru": "Завершено: {count}",
+    "fr": "{count} révoquée(s)",
+    "de": "{count} beendet"
+  },
+  "admin.monitor.session.bulk.fail": {
+    "ko": "{count}건 실패",
+    "en": "{count} failed",
+    "ja": "{count}件が失敗しました",
+    "zh": "{count} 项失败",
+    "ru": "Не удалось: {count}",
+    "fr": "{count} échec(s)",
+    "de": "{count} fehlgeschlagen"
+  },
+  "admin.monitor.session.bulk.button": {
+    "ko": "선택 종료",
+    "en": "Revoke selected",
+    "ja": "選択を終了",
+    "zh": "终止所选",
+    "ru": "Завершить выбранные",
+    "fr": "Révoquer la sélection",
+    "de": "Auswahl beenden"
+  },
+  "admin.monitor.session.bulk.buttonCount": {
+    "ko": "선택 종료 ({count})",
+    "en": "Revoke selected ({count})",
+    "ja": "選択を終了 ({count})",
+    "zh": "终止所选 ({count})",
+    "ru": "Завершить выбранные ({count})",
+    "fr": "Révoquer la sélection ({count})",
+    "de": "Auswahl beenden ({count})"
+  },
+  "admin.monitor.session.bulk.ariaLabel": {
+    "ko": "선택 세션 강제 종료",
+    "en": "Force revoke selected sessions",
+    "ja": "選択したセッションを強制終了",
+    "zh": "强制终止所选会话",
+    "ru": "Принудительно завершить выбранные сеансы",
+    "fr": "Forcer la révocation des sessions sélectionnées",
+    "de": "Ausgewählte Sitzungen zwangsweise beenden"
+  },
+  "admin.monitor.session.bulk.confirmTitle": {
+    "ko": "세션 일괄 종료",
+    "en": "Bulk revoke sessions",
+    "ja": "セッションを一括終了",
+    "zh": "批量终止会话",
+    "ru": "Массовое завершение сеансов",
+    "fr": "Révocation groupée des sessions",
+    "de": "Sitzungen sammelweise beenden"
+  },
+  "admin.monitor.session.bulk.confirmDescription": {
+    "ko": "선택한 활성 세션 {count}건을 강제 종료할까요?",
+    "en": "Force revoke the {count} selected active sessions?",
+    "ja": "選択したアクティブなセッション{count}件を強制終了しますか？",
+    "zh": "是否强制终止所选的 {count} 个活跃会话？",
+    "ru": "Принудительно завершить {count} выбранных активных сеансов?",
+    "fr": "Forcer la révocation des {count} sessions actives sélectionnées ?",
+    "de": "{count} ausgewählte aktive Sitzungen zwangsweise beenden?"
+  },
+  "admin.monitor.session.cleanup.success": {
+    "ko": "{count}건 삭제했습니다.",
+    "en": "Deleted {count}.",
+    "ja": "{count}件を削除しました。",
+    "zh": "已删除 {count} 项。",
+    "ru": "Удалено: {count}.",
+    "fr": "{count} supprimée(s).",
+    "de": "{count} gelöscht."
+  },
+  "admin.monitor.session.cleanup.empty": {
+    "ko": "삭제할 세션이 없습니다.",
+    "en": "No sessions to delete.",
+    "ja": "削除するセッションがありません。",
+    "zh": "没有可删除的会话。",
+    "ru": "Нет сеансов для удаления.",
+    "fr": "Aucune session à supprimer.",
+    "de": "Keine Sitzungen zum Löschen."
+  },
+  "admin.monitor.session.cleanup.error": {
+    "ko": "정리 실패",
+    "en": "Cleanup failed",
+    "ja": "整理に失敗しました",
+    "zh": "清理失败",
+    "ru": "Не удалось очистить",
+    "fr": "Échec du nettoyage",
+    "de": "Bereinigung fehlgeschlagen"
+  },
+  "admin.monitor.session.cleanup.button": {
+    "ko": "만료/종료 세션 정리",
+    "en": "Clean up expired/revoked sessions",
+    "ja": "期限切れ・終了済みセッションを整理",
+    "zh": "清理已过期/已终止的会话",
+    "ru": "Очистить истёкшие/завершённые сеансы",
+    "fr": "Nettoyer les sessions expirées/révoquées",
+    "de": "Abgelaufene/beendete Sitzungen bereinigen"
+  },
+  "admin.monitor.session.cleanup.confirmTitle": {
+    "ko": "세션 정리",
+    "en": "Clean up sessions",
+    "ja": "セッションの整理",
+    "zh": "清理会话",
+    "ru": "Очистка сеансов",
+    "fr": "Nettoyage des sessions",
+    "de": "Sitzungen bereinigen"
+  },
+  "admin.monitor.session.cleanup.confirmDescription": {
+    "ko": "만료/종료된 세션을 영구 삭제할까요?",
+    "en": "Permanently delete expired/revoked sessions?",
+    "ja": "期限切れ・終了済みのセッションを完全に削除しますか？",
+    "zh": "是否永久删除已过期/已终止的会话？",
+    "ru": "Безвозвратно удалить истёкшие/завершённые сеансы?",
+    "fr": "Supprimer définitivement les sessions expirées/révoquées ?",
+    "de": "Abgelaufene/beendete Sitzungen dauerhaft löschen?"
+  },
+  "admin.monitor.session.cleanup.confirmText": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "admin.monitor.sessions.title": {
+    "ko": "활성 세션",
+    "en": "Active sessions",
+    "ja": "アクティブセッション",
+    "zh": "活跃会话",
+    "ru": "Активные сеансы",
+    "fr": "Sessions actives",
+    "de": "Aktive Sitzungen"
+  },
+  "admin.monitor.sessions.subtitle": {
+    "ko": "세션을 조회하고 강제 종료합니다",
+    "en": "View and force-revoke sessions",
+    "ja": "セッションを照会し、強制終了します",
+    "zh": "查询并强制终止会话",
+    "ru": "Просмотр и принудительное завершение сеансов",
+    "fr": "Consulter et révoquer les sessions",
+    "de": "Sitzungen anzeigen und zwangsweise beenden"
+  },
+  "admin.monitor.sessions.searchPlaceholder": {
+    "ko": "회원 UID 검색",
+    "en": "Search by member UID",
+    "ja": "会員UIDを検索",
+    "zh": "搜索会员 UID",
+    "ru": "Поиск по UID участника",
+    "fr": "Rechercher par UID de membre",
+    "de": "Nach Mitglieds-UID suchen"
+  },
+  "admin.monitor.sessions.filter.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "admin.monitor.sessions.col.createdAt": {
+    "ko": "생성",
+    "en": "Created",
+    "ja": "作成",
+    "zh": "创建",
+    "ru": "Создан",
+    "fr": "Créé",
+    "de": "Erstellt"
+  },
+  "admin.monitor.sessions.col.uid": {
+    "ko": "회원",
+    "en": "Member",
+    "ja": "会員",
+    "zh": "会员",
+    "ru": "Участник",
+    "fr": "Membre",
+    "de": "Mitglied"
+  },
+  "admin.monitor.sessions.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "admin.monitor.sessions.col.loginType": {
+    "ko": "로그인",
+    "en": "Login",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Вход",
+    "fr": "Connexion",
+    "de": "Anmeldung"
+  },
+  "admin.monitor.sessions.col.lastActivity": {
+    "ko": "마지막 활동",
+    "en": "Last activity",
+    "ja": "最終アクティビティ",
+    "zh": "最近活动",
+    "ru": "Последняя активность",
+    "fr": "Dernière activité",
+    "de": "Letzte Aktivität"
+  },
+  "admin.monitor.sessions.col.ip": {
+    "ko": "IP",
+    "en": "IP",
+    "ja": "IP",
+    "zh": "IP",
+    "ru": "IP",
+    "fr": "IP",
+    "de": "IP"
+  },
+  "admin.monitor.login.title": {
+    "ko": "로그인 이력",
+    "en": "Login history",
+    "ja": "ログイン履歴",
+    "zh": "登录记录",
+    "ru": "История входов",
+    "fr": "Historique des connexions",
+    "de": "Anmeldeverlauf"
+  },
+  "admin.monitor.login.subtitle": {
+    "ko": "로그인 성공/실패 이력을 조회합니다",
+    "en": "View login success/failure history",
+    "ja": "ログインの成功・失敗履歴を照会します",
+    "zh": "查询登录成功/失败记录",
+    "ru": "Просмотр истории успешных и неудачных входов",
+    "fr": "Consulter l'historique des connexions réussies/échouées",
+    "de": "Verlauf erfolgreicher/fehlgeschlagener Anmeldungen anzeigen"
+  },
+  "admin.monitor.login.searchPlaceholder": {
+    "ko": "회원 UID 검색",
+    "en": "Search by member UID",
+    "ja": "会員UIDを検索",
+    "zh": "搜索会员 UID",
+    "ru": "Поиск по UID участника",
+    "fr": "Rechercher par UID de membre",
+    "de": "Nach Mitglieds-UID suchen"
+  },
+  "admin.monitor.login.filter.type": {
+    "ko": "유형",
+    "en": "Type",
+    "ja": "種類",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "admin.monitor.login.result.success": {
+    "ko": "성공",
+    "en": "Success",
+    "ja": "成功",
+    "zh": "成功",
+    "ru": "Успех",
+    "fr": "Réussite",
+    "de": "Erfolg"
+  },
+  "admin.monitor.login.result.fail": {
+    "ko": "실패",
+    "en": "Failure",
+    "ja": "失敗",
+    "zh": "失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehler"
+  },
+  "admin.monitor.login.col.createdAt": {
+    "ko": "시각",
+    "en": "Time",
+    "ja": "時刻",
+    "zh": "时间",
+    "ru": "Время",
+    "fr": "Heure",
+    "de": "Zeit"
+  },
+  "admin.monitor.login.col.uid": {
+    "ko": "회원",
+    "en": "Member",
+    "ja": "会員",
+    "zh": "会员",
+    "ru": "Участник",
+    "fr": "Membre",
+    "de": "Mitglied"
+  },
+  "admin.monitor.login.col.type": {
+    "ko": "유형",
+    "en": "Type",
+    "ja": "種類",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "admin.monitor.login.col.result": {
+    "ko": "결과",
+    "en": "Result",
+    "ja": "結果",
+    "zh": "结果",
+    "ru": "Результат",
+    "fr": "Résultat",
+    "de": "Ergebnis"
+  },
+  "admin.monitor.login.col.ip": {
+    "ko": "IP",
+    "en": "IP",
+    "ja": "IP",
+    "zh": "IP",
+    "ru": "IP",
+    "fr": "IP",
+    "de": "IP"
+  },
+  "admin.monitor.login.col.device": {
+    "ko": "기기",
+    "en": "Device",
+    "ja": "デバイス",
+    "zh": "设备",
+    "ru": "Устройство",
+    "fr": "Appareil",
+    "de": "Gerät"
+  },
+  "admin.monitor.adminLog.title": {
+    "ko": "관리자 이력",
+    "en": "Admin history",
+    "ja": "管理者履歴",
+    "zh": "管理员记录",
+    "ru": "История администратора",
+    "fr": "Historique administrateur",
+    "de": "Administratorverlauf"
+  },
+  "admin.monitor.adminLog.subtitle": {
+    "ko": "관리자 변경 행위를 조회합니다",
+    "en": "View admin change actions",
+    "ja": "管理者による変更操作を照会します",
+    "zh": "查询管理员的变更操作",
+    "ru": "Просмотр действий администратора по изменению",
+    "fr": "Consulter les actions de modification des administrateurs",
+    "de": "Änderungsaktionen von Administratoren anzeigen"
+  },
+  "admin.monitor.adminLog.searchPlaceholder": {
+    "ko": "관리자 UID 검색",
+    "en": "Search by admin UID",
+    "ja": "管理者UIDを検索",
+    "zh": "搜索管理员 UID",
+    "ru": "Поиск по UID администратора",
+    "fr": "Rechercher par UID d'administrateur",
+    "de": "Nach Administrator-UID suchen"
+  },
+  "admin.monitor.adminLog.filter.action": {
+    "ko": "액션",
+    "en": "Action",
+    "ja": "アクション",
+    "zh": "操作",
+    "ru": "Действие",
+    "fr": "Action",
+    "de": "Aktion"
+  },
+  "admin.monitor.adminLog.col.createdAt": {
+    "ko": "시각",
+    "en": "Time",
+    "ja": "時刻",
+    "zh": "时间",
+    "ru": "Время",
+    "fr": "Heure",
+    "de": "Zeit"
+  },
+  "admin.monitor.adminLog.col.admin": {
+    "ko": "관리자",
+    "en": "Admin",
+    "ja": "管理者",
+    "zh": "管理员",
+    "ru": "Администратор",
+    "fr": "Administrateur",
+    "de": "Administrator"
+  },
+  "admin.monitor.adminLog.col.action": {
+    "ko": "액션",
+    "en": "Action",
+    "ja": "アクション",
+    "zh": "操作",
+    "ru": "Действие",
+    "fr": "Action",
+    "de": "Aktion"
+  },
+  "admin.monitor.adminLog.col.target": {
+    "ko": "대상",
+    "en": "Target",
+    "ja": "対象",
+    "zh": "对象",
+    "ru": "Объект",
+    "fr": "Cible",
+    "de": "Ziel"
+  },
+  "admin.monitor.adminLog.col.path": {
+    "ko": "경로",
+    "en": "Path",
+    "ja": "パス",
+    "zh": "路径",
+    "ru": "Путь",
+    "fr": "Chemin",
+    "de": "Pfad"
+  },
+  "admin.monitor.adminLog.col.ip": {
+    "ko": "IP",
+    "en": "IP",
+    "ja": "IP",
+    "zh": "IP",
+    "ru": "IP",
+    "fr": "IP",
+    "de": "IP"
+  },
+  "admin.monitor.request.title": {
+    "ko": "요청 이력",
+    "en": "Request history",
+    "ja": "リクエスト履歴",
+    "zh": "请求记录",
+    "ru": "История запросов",
+    "fr": "Historique des requêtes",
+    "de": "Anfrageverlauf"
+  },
+  "admin.monitor.request.subtitle": {
+    "ko": "API 요청 이력을 조회합니다",
+    "en": "View API request history",
+    "ja": "APIリクエスト履歴を照会します",
+    "zh": "查询 API 请求记录",
+    "ru": "Просмотр истории API-запросов",
+    "fr": "Consulter l'historique des requêtes API",
+    "de": "API-Anfrageverlauf anzeigen"
+  },
+  "admin.monitor.request.searchPlaceholder": {
+    "ko": "회원 UID 검색",
+    "en": "Search by member UID",
+    "ja": "会員UIDを検索",
+    "zh": "搜索会员 UID",
+    "ru": "Поиск по UID участника",
+    "fr": "Rechercher par UID de membre",
+    "de": "Nach Mitglieds-UID suchen"
+  },
+  "admin.monitor.request.filter.method": {
+    "ko": "메서드",
+    "en": "Method",
+    "ja": "メソッド",
+    "zh": "方法",
+    "ru": "Метод",
+    "fr": "Méthode",
+    "de": "Methode"
+  },
+  "admin.monitor.request.anonymous": {
+    "ko": "비로그인",
+    "en": "Not logged in",
+    "ja": "未ログイン",
+    "zh": "未登录",
+    "ru": "Не авторизован",
+    "fr": "Non connecté",
+    "de": "Nicht angemeldet"
+  },
+  "admin.monitor.request.col.createdAt": {
+    "ko": "시각",
+    "en": "Time",
+    "ja": "時刻",
+    "zh": "时间",
+    "ru": "Время",
+    "fr": "Heure",
+    "de": "Zeit"
+  },
+  "admin.monitor.request.col.uid": {
+    "ko": "회원",
+    "en": "Member",
+    "ja": "会員",
+    "zh": "会员",
+    "ru": "Участник",
+    "fr": "Membre",
+    "de": "Mitglied"
+  },
+  "admin.monitor.request.col.method": {
+    "ko": "메서드",
+    "en": "Method",
+    "ja": "メソッド",
+    "zh": "方法",
+    "ru": "Метод",
+    "fr": "Méthode",
+    "de": "Methode"
+  },
+  "admin.monitor.request.col.path": {
+    "ko": "경로",
+    "en": "Path",
+    "ja": "パス",
+    "zh": "路径",
+    "ru": "Путь",
+    "fr": "Chemin",
+    "de": "Pfad"
+  },
+  "admin.monitor.request.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "admin.monitor.request.col.responseTime": {
+    "ko": "응답(ms)",
+    "en": "Response (ms)",
+    "ja": "応答(ms)",
+    "zh": "响应(ms)",
+    "ru": "Ответ (мс)",
+    "fr": "Réponse (ms)",
+    "de": "Antwort (ms)"
+  },
+  "admin.monitor.request.col.ip": {
+    "ko": "IP",
+    "en": "IP",
+    "ja": "IP",
+    "zh": "IP",
+    "ru": "IP",
+    "fr": "IP",
+    "de": "IP"
+  },
+  "admin.monitor.points.title": {
+    "ko": "포인트 이력",
+    "en": "Points history",
+    "ja": "ポイント履歴",
+    "zh": "积分记录",
+    "ru": "История баллов",
+    "fr": "Historique des points",
+    "de": "Punkteverlauf"
+  },
+  "admin.monitor.points.subtitle": {
+    "ko": "포인트 가감 원장을 조회합니다",
+    "en": "View the points ledger",
+    "ja": "ポイントの増減元帳を照会します",
+    "zh": "查询积分增减账本",
+    "ru": "Просмотр журнала начисления и списания баллов",
+    "fr": "Consulter le grand livre des points",
+    "de": "Punkte-Kontobuch anzeigen"
+  },
+  "admin.monitor.points.searchPlaceholder": {
+    "ko": "회원 UID 검색",
+    "en": "Search by member UID",
+    "ja": "会員UIDを検索",
+    "zh": "搜索会员 UID",
+    "ru": "Поиск по UID участника",
+    "fr": "Rechercher par UID de membre",
+    "de": "Nach Mitglieds-UID suchen"
+  },
+  "admin.monitor.points.filter.reason": {
+    "ko": "사유",
+    "en": "Reason",
+    "ja": "理由",
+    "zh": "原因",
+    "ru": "Причина",
+    "fr": "Motif",
+    "de": "Grund"
+  },
+  "admin.monitor.points.col.createdAt": {
+    "ko": "시각",
+    "en": "Time",
+    "ja": "時刻",
+    "zh": "时间",
+    "ru": "Время",
+    "fr": "Heure",
+    "de": "Zeit"
+  },
+  "admin.monitor.points.col.user": {
+    "ko": "회원",
+    "en": "Member",
+    "ja": "会員",
+    "zh": "会员",
+    "ru": "Участник",
+    "fr": "Membre",
+    "de": "Mitglied"
+  },
+  "admin.monitor.points.col.change": {
+    "ko": "증감",
+    "en": "Change",
+    "ja": "増減",
+    "zh": "增减",
+    "ru": "Изменение",
+    "fr": "Variation",
+    "de": "Änderung"
+  },
+  "admin.monitor.points.col.balance": {
+    "ko": "잔액",
+    "en": "Balance",
+    "ja": "残高",
+    "zh": "余额",
+    "ru": "Баланс",
+    "fr": "Solde",
+    "de": "Saldo"
+  },
+  "admin.monitor.points.col.reason": {
+    "ko": "사유",
+    "en": "Reason",
+    "ja": "理由",
+    "zh": "原因",
+    "ru": "Причина",
+    "fr": "Motif",
+    "de": "Grund"
+  },
+  "admin.monitor.points.col.memo": {
+    "ko": "메모",
+    "en": "Memo",
+    "ja": "メモ",
+    "zh": "备注",
+    "ru": "Заметка",
+    "fr": "Mémo",
+    "de": "Notiz"
+  },
+  "admin.system.refresh": {
+    "ko": "새로고침",
+    "en": "Refresh",
+    "ja": "更新",
+    "zh": "刷新",
+    "ru": "Обновить",
+    "fr": "Actualiser",
+    "de": "Aktualisieren"
+  },
+  "admin.system.health.cpuLoad": {
+    "ko": "CPU 로드",
+    "en": "CPU load",
+    "ja": "CPU 負荷",
+    "zh": "CPU 负载",
+    "ru": "Нагрузка ЦП",
+    "fr": "Charge CPU",
+    "de": "CPU-Last"
+  },
+  "admin.system.health.dbConnections": {
+    "ko": "DB 연결",
+    "en": "DB connections",
+    "ja": "DB 接続",
+    "zh": "数据库连接",
+    "ru": "Подключения к БД",
+    "fr": "Connexions BD",
+    "de": "DB-Verbindungen"
+  },
+  "admin.system.health.memoryRss": {
+    "ko": "메모리 (RSS)",
+    "en": "Memory (RSS)",
+    "ja": "メモリ (RSS)",
+    "zh": "内存 (RSS)",
+    "ru": "Память (RSS)",
+    "fr": "Mémoire (RSS)",
+    "de": "Speicher (RSS)"
+  },
+  "admin.system.health.heap": {
+    "ko": "힙",
+    "en": "Heap",
+    "ja": "ヒープ",
+    "zh": "堆",
+    "ru": "Куча",
+    "fr": "Tas",
+    "de": "Heap"
+  },
+  "admin.system.health.disk": {
+    "ko": "디스크",
+    "en": "Disk",
+    "ja": "ディスク",
+    "zh": "磁盘",
+    "ru": "Диск",
+    "fr": "Disque",
+    "de": "Festplatte"
+  },
+  "admin.system.health.processCpu": {
+    "ko": "프로세스 CPU",
+    "en": "Process CPU",
+    "ja": "プロセス CPU",
+    "zh": "进程 CPU",
+    "ru": "ЦП процесса",
+    "fr": "CPU du processus",
+    "de": "Prozess-CPU"
+  },
+  "admin.system.health.availableMemory": {
+    "ko": "가용 메모리",
+    "en": "Available memory",
+    "ja": "利用可能メモリ",
+    "zh": "可用内存",
+    "ru": "Доступная память",
+    "fr": "Mémoire disponible",
+    "de": "Verfügbarer Speicher"
+  },
+  "admin.system.hero.connections": {
+    "ko": "커넥션",
+    "en": "Connections",
+    "ja": "コネクション",
+    "zh": "连接",
+    "ru": "Подключения",
+    "fr": "Connexions",
+    "de": "Verbindungen"
+  },
+  "admin.system.hero.usageHint": {
+    "ko": "{percent}% 사용",
+    "en": "{percent}% used",
+    "ja": "{percent}% 使用",
+    "zh": "已用 {percent}%",
+    "ru": "Использовано {percent}%",
+    "fr": "{percent}% utilisé",
+    "de": "{percent}% belegt"
+  },
+  "admin.system.hero.activeQueries": {
+    "ko": "활성 쿼리",
+    "en": "Active queries",
+    "ja": "アクティブクエリ",
+    "zh": "活动查询",
+    "ru": "Активные запросы",
+    "fr": "Requêtes actives",
+    "de": "Aktive Abfragen"
+  },
+  "admin.system.hero.longestHint": {
+    "ko": "최장 {seconds}s",
+    "en": "Longest {seconds}s",
+    "ja": "最長 {seconds}s",
+    "zh": "最长 {seconds}s",
+    "ru": "Макс. {seconds} с",
+    "fr": "Max. {seconds} s",
+    "de": "Längste {seconds}s"
+  },
+  "admin.system.hero.noWait": {
+    "ko": "대기 없음",
+    "en": "No wait",
+    "ja": "待機なし",
+    "zh": "无等待",
+    "ru": "Нет ожидания",
+    "fr": "Aucune attente",
+    "de": "Keine Wartezeit"
+  },
+  "admin.system.hero.dbSize": {
+    "ko": "DB 크기",
+    "en": "DB size",
+    "ja": "DB サイズ",
+    "zh": "数据库大小",
+    "ru": "Размер БД",
+    "fr": "Taille BD",
+    "de": "DB-Größe"
+  },
+  "admin.system.hero.backendCpu": {
+    "ko": "백엔드 CPU",
+    "en": "Backend CPU",
+    "ja": "バックエンド CPU",
+    "zh": "后端 CPU",
+    "ru": "ЦП бэкенда",
+    "fr": "CPU backend",
+    "de": "Backend-CPU"
+  },
+  "admin.system.pool.title": {
+    "ko": "DB 커넥션 풀",
+    "en": "DB connection pool",
+    "ja": "DB コネクションプール",
+    "zh": "数据库连接池",
+    "ru": "Пул подключений к БД",
+    "fr": "Pool de connexions BD",
+    "de": "DB-Verbindungspool"
+  },
+  "admin.system.pool.usageRate": {
+    "ko": "사용률",
+    "en": "Usage",
+    "ja": "使用率",
+    "zh": "使用率",
+    "ru": "Использование",
+    "fr": "Utilisation",
+    "de": "Auslastung"
+  },
+  "admin.system.summary.title": {
+    "ko": "DB 요약",
+    "en": "DB summary",
+    "ja": "DB サマリー",
+    "zh": "数据库摘要",
+    "ru": "Сводка БД",
+    "fr": "Résumé BD",
+    "de": "DB-Zusammenfassung"
+  },
+  "admin.system.summary.dbSize": {
+    "ko": "DB 크기",
+    "en": "DB size",
+    "ja": "DB サイズ",
+    "zh": "数据库大小",
+    "ru": "Размер БД",
+    "fr": "Taille BD",
+    "de": "DB-Größe"
+  },
+  "admin.system.redis.title": {
+    "ko": "Redis 관리",
+    "en": "Redis management",
+    "ja": "Redis 管理",
+    "zh": "Redis 管理",
+    "ru": "Управление Redis",
+    "fr": "Gestion Redis",
+    "de": "Redis-Verwaltung"
+  },
+  "admin.system.redis.subtitle": {
+    "ko": "INFO 모니터링 · 키 검색 · 편집 · 삭제",
+    "en": "INFO monitoring · key search · edit · delete",
+    "ja": "INFO 監視 · キー検索 · 編集 · 削除",
+    "zh": "INFO 监控 · 键搜索 · 编辑 · 删除",
+    "ru": "Мониторинг INFO · поиск ключей · правка · удаление",
+    "fr": "Surveillance INFO · recherche de clés · édition · suppression",
+    "de": "INFO-Überwachung · Schlüsselsuche · Bearbeiten · Löschen"
+  },
+  "admin.system.redis.refreshAria": {
+    "ko": "Redis 상태 새로고침",
+    "en": "Refresh Redis status",
+    "ja": "Redis の状態を更新",
+    "zh": "刷新 Redis 状态",
+    "ru": "Обновить состояние Redis",
+    "fr": "Actualiser l'état de Redis",
+    "de": "Redis-Status aktualisieren"
+  },
+  "admin.system.server.title": {
+    "ko": "서버 상태",
+    "en": "Server status",
+    "ja": "サーバー状態",
+    "zh": "服务器状态",
+    "ru": "Состояние сервера",
+    "fr": "État du serveur",
+    "de": "Serverstatus"
+  },
+  "admin.system.server.subtitle": {
+    "ko": "프로세스와 DB 지표 · 30초 갱신",
+    "en": "Process and DB metrics · refreshed every 30s",
+    "ja": "プロセスと DB メトリクス · 30秒ごとに更新",
+    "zh": "进程与数据库指标 · 每30秒刷新",
+    "ru": "Метрики процесса и БД · обновление каждые 30 с",
+    "fr": "Métriques du processus et de la BD · actualisées toutes les 30 s",
+    "de": "Prozess- und DB-Metriken · alle 30 s aktualisiert"
+  },
+  "admin.system.server.refreshAria": {
+    "ko": "서버 상태 새로고침",
+    "en": "Refresh server status",
+    "ja": "サーバー状態を更新",
+    "zh": "刷新服务器状态",
+    "ru": "Обновить состояние сервера",
+    "fr": "Actualiser l'état du serveur",
+    "de": "Serverstatus aktualisieren"
+  },
+  "admin.system.section.process": {
+    "ko": "프로세스",
+    "en": "Process",
+    "ja": "プロセス",
+    "zh": "进程",
+    "ru": "Процесс",
+    "fr": "Processus",
+    "de": "Prozess"
+  },
+  "admin.system.section.database": {
+    "ko": "데이터베이스",
+    "en": "Database",
+    "ja": "データベース",
+    "zh": "数据库",
+    "ru": "База данных",
+    "fr": "Base de données",
+    "de": "Datenbank"
+  },
+  "admin.system.section.activeQueries": {
+    "ko": "실행 중 쿼리",
+    "en": "Running queries",
+    "ja": "実行中のクエリ",
+    "zh": "运行中的查询",
+    "ru": "Выполняемые запросы",
+    "fr": "Requêtes en cours",
+    "de": "Laufende Abfragen"
+  },
+  "admin.system.section.storage": {
+    "ko": "스토리지",
+    "en": "Storage",
+    "ja": "ストレージ",
+    "zh": "存储",
+    "ru": "Хранилище",
+    "fr": "Stockage",
+    "de": "Speicher"
+  },
+  "admin.system.section.queryStats": {
+    "ko": "쿼리 통계 (pg_stat_statements)",
+    "en": "Query statistics (pg_stat_statements)",
+    "ja": "クエリ統計 (pg_stat_statements)",
+    "zh": "查询统计 (pg_stat_statements)",
+    "ru": "Статистика запросов (pg_stat_statements)",
+    "fr": "Statistiques de requêtes (pg_stat_statements)",
+    "de": "Abfragestatistik (pg_stat_statements)"
+  },
+  "admin.system.process.frontend": {
+    "ko": "프론트엔드",
+    "en": "Frontend",
+    "ja": "フロントエンド",
+    "zh": "前端",
+    "ru": "Фронтенд",
+    "fr": "Frontend",
+    "de": "Frontend"
+  },
+  "admin.system.process.backend": {
+    "ko": "백엔드",
+    "en": "Backend",
+    "ja": "バックエンド",
+    "zh": "后端",
+    "ru": "Бэкенд",
+    "fr": "Backend",
+    "de": "Backend"
+  },
+  "admin.system.storage.tableStats": {
+    "ko": "테이블 통계",
+    "en": "Table statistics",
+    "ja": "テーブル統計",
+    "zh": "表统计",
+    "ru": "Статистика таблиц",
+    "fr": "Statistiques des tables",
+    "de": "Tabellenstatistik"
+  },
+  "admin.system.storage.unusedIndexes": {
+    "ko": "미사용 인덱스",
+    "en": "Unused indexes",
+    "ja": "未使用インデックス",
+    "zh": "未使用的索引",
+    "ru": "Неиспользуемые индексы",
+    "fr": "Index inutilisés",
+    "de": "Ungenutzte Indizes"
+  },
+  "admin.system.stats.slow": {
+    "ko": "느린 쿼리 (평균)",
+    "en": "Slow queries (avg)",
+    "ja": "遅いクエリ (平均)",
+    "zh": "慢查询 (平均)",
+    "ru": "Медленные запросы (сред.)",
+    "fr": "Requêtes lentes (moy.)",
+    "de": "Langsame Abfragen (Ø)"
+  },
+  "admin.system.stats.frequent": {
+    "ko": "자주 호출되는 쿼리",
+    "en": "Frequently called queries",
+    "ja": "頻繁に呼ばれるクエリ",
+    "zh": "频繁调用的查询",
+    "ru": "Часто вызываемые запросы",
+    "fr": "Requêtes fréquentes",
+    "de": "Häufig aufgerufene Abfragen"
+  },
+  "admin.system.stats.top": {
+    "ko": "누적 부하 Top",
+    "en": "Top cumulative load",
+    "ja": "累積負荷トップ",
+    "zh": "累计负载 Top",
+    "ru": "Топ по совокупной нагрузке",
+    "fr": "Charge cumulée max.",
+    "de": "Top-Gesamtlast"
+  },
+  "admin.system.col.duration": {
+    "ko": "지속",
+    "en": "Duration",
+    "ja": "継続",
+    "zh": "持续",
+    "ru": "Длит.",
+    "fr": "Durée",
+    "de": "Dauer"
+  },
+  "admin.system.col.wait": {
+    "ko": "대기",
+    "en": "Wait",
+    "ja": "待機",
+    "zh": "等待",
+    "ru": "Ожидание",
+    "fr": "Attente",
+    "de": "Warten"
+  },
+  "admin.system.col.query": {
+    "ko": "쿼리",
+    "en": "Query",
+    "ja": "クエリ",
+    "zh": "查询",
+    "ru": "Запрос",
+    "fr": "Requête",
+    "de": "Abfrage"
+  },
+  "admin.system.col.table": {
+    "ko": "테이블",
+    "en": "Table",
+    "ja": "テーブル",
+    "zh": "表",
+    "ru": "Таблица",
+    "fr": "Table",
+    "de": "Tabelle"
+  },
+  "admin.system.col.rows": {
+    "ko": "행",
+    "en": "Rows",
+    "ja": "行",
+    "zh": "行",
+    "ru": "Строки",
+    "fr": "Lignes",
+    "de": "Zeilen"
+  },
+  "admin.system.col.size": {
+    "ko": "크기",
+    "en": "Size",
+    "ja": "サイズ",
+    "zh": "大小",
+    "ru": "Размер",
+    "fr": "Taille",
+    "de": "Größe"
+  },
+  "admin.system.col.index": {
+    "ko": "인덱스",
+    "en": "Index",
+    "ja": "インデックス",
+    "zh": "索引",
+    "ru": "Индекс",
+    "fr": "Index",
+    "de": "Index"
+  },
+  "admin.system.col.calls": {
+    "ko": "호출",
+    "en": "Calls",
+    "ja": "呼び出し",
+    "zh": "调用",
+    "ru": "Вызовы",
+    "fr": "Appels",
+    "de": "Aufrufe"
+  },
+  "admin.system.col.mean": {
+    "ko": "평균",
+    "en": "Mean",
+    "ja": "平均",
+    "zh": "平均",
+    "ru": "Среднее",
+    "fr": "Moyenne",
+    "de": "Mittel"
+  },
+  "admin.system.col.total": {
+    "ko": "누적",
+    "en": "Total",
+    "ja": "累計",
+    "zh": "累计",
+    "ru": "Итого",
+    "fr": "Total",
+    "de": "Gesamt"
+  },
+  "admin.system.empty.activeQueries": {
+    "ko": "실행 중인 쿼리가 없습니다.",
+    "en": "No running queries.",
+    "ja": "実行中のクエリはありません。",
+    "zh": "没有正在运行的查询。",
+    "ru": "Нет выполняемых запросов.",
+    "fr": "Aucune requête en cours.",
+    "de": "Keine laufenden Abfragen."
+  },
+  "admin.system.empty.noData": {
+    "ko": "데이터가 없습니다.",
+    "en": "No data.",
+    "ja": "データがありません。",
+    "zh": "没有数据。",
+    "ru": "Нет данных.",
+    "fr": "Aucune donnée.",
+    "de": "Keine Daten."
+  },
+  "admin.system.empty.unusedIndexes": {
+    "ko": "미사용 인덱스가 없습니다.",
+    "en": "No unused indexes.",
+    "ja": "未使用インデックスはありません。",
+    "zh": "没有未使用的索引。",
+    "ru": "Нет неиспользуемых индексов.",
+    "fr": "Aucun index inutilisé.",
+    "de": "Keine ungenutzten Indizes."
+  },
+  "admin.system.empty.queryStats": {
+    "ko": "데이터 없음 (확장 미설치 시 비어 있음)",
+    "en": "No data (empty if the extension is not installed)",
+    "ja": "データなし (拡張未インストール時は空)",
+    "zh": "无数据 (未安装扩展时为空)",
+    "ru": "Нет данных (пусто, если расширение не установлено)",
+    "fr": "Aucune donnée (vide si l'extension n'est pas installée)",
+    "de": "Keine Daten (leer, wenn die Erweiterung nicht installiert ist)"
+  },
+  "admin.system.uptime.dayHour": {
+    "ko": "{days}일 {hours}시간",
+    "en": "{days}d {hours}h",
+    "ja": "{days}日 {hours}時間",
+    "zh": "{days}天 {hours}小时",
+    "ru": "{days} д {hours} ч",
+    "fr": "{days} j {hours} h",
+    "de": "{days} T {hours} Std."
+  },
+  "admin.system.uptime.hourMin": {
+    "ko": "{hours}시간 {minutes}분",
+    "en": "{hours}h {minutes}m",
+    "ja": "{hours}時間 {minutes}分",
+    "zh": "{hours}小时 {minutes}分",
+    "ru": "{hours} ч {minutes} мин",
+    "fr": "{hours} h {minutes} min",
+    "de": "{hours} Std. {minutes} Min."
+  },
+  "admin.system.uptime.min": {
+    "ko": "{minutes}분",
+    "en": "{minutes}m",
+    "ja": "{minutes}分",
+    "zh": "{minutes}分",
+    "ru": "{minutes} мин",
+    "fr": "{minutes} min",
+    "de": "{minutes} Min."
+  },
+  "admin.system.page.serverTitle": {
+    "ko": "서버 - 어드민",
+    "en": "Server - Admin",
+    "ja": "サーバー - 管理",
+    "zh": "服务器 - 管理",
+    "ru": "Сервер - Админ",
+    "fr": "Serveur - Admin",
+    "de": "Server - Admin"
+  },
+  "admin.common.empty": {
+    "ko": "데이터가 없습니다.",
+    "en": "No data available.",
+    "ja": "データがありません。",
+    "zh": "暂无数据。",
+    "ru": "Нет данных.",
+    "fr": "Aucune donnée disponible.",
+    "de": "Keine Daten vorhanden."
+  },
+  "admin.common.noData": {
+    "ko": "데이터 없음",
+    "en": "No data",
+    "ja": "データなし",
+    "zh": "无数据",
+    "ru": "Нет данных",
+    "fr": "Aucune donnée",
+    "de": "Keine Daten"
+  },
+  "admin.common.selectAll": {
+    "ko": "모두 선택",
+    "en": "Select all",
+    "ja": "すべて選択",
+    "zh": "全选",
+    "ru": "Выбрать все",
+    "fr": "Tout sélectionner",
+    "de": "Alle auswählen"
+  },
+  "admin.common.selectRow": {
+    "ko": "행 선택",
+    "en": "Select row",
+    "ja": "行を選択",
+    "zh": "选择行",
+    "ru": "Выбрать строку",
+    "fr": "Sélectionner la ligne",
+    "de": "Zeile auswählen"
+  },
+  "admin.common.searchPlaceholder": {
+    "ko": "검색...",
+    "en": "Search...",
+    "ja": "検索...",
+    "zh": "搜索...",
+    "ru": "Поиск...",
+    "fr": "Rechercher...",
+    "de": "Suchen..."
+  },
+  "admin.common.create": {
+    "ko": "신규",
+    "en": "New",
+    "ja": "新規",
+    "zh": "新建",
+    "ru": "Создать",
+    "fr": "Nouveau",
+    "de": "Neu"
+  },
+  "admin.common.refresh": {
+    "ko": "새로고침",
+    "en": "Refresh",
+    "ja": "更新",
+    "zh": "刷新",
+    "ru": "Обновить",
+    "fr": "Actualiser",
+    "de": "Aktualisieren"
+  },
+  "admin.common.excelDownload": {
+    "ko": "엑셀 다운로드",
+    "en": "Download Excel",
+    "ja": "Excelダウンロード",
+    "zh": "下载Excel",
+    "ru": "Скачать Excel",
+    "fr": "Télécharger Excel",
+    "de": "Excel herunterladen"
+  },
+  "admin.telegram.metaTitle": {
+    "ko": "텔레그램 - 어드민",
+    "en": "Telegram - Admin",
+    "ja": "Telegram - 管理",
+    "zh": "Telegram - 管理",
+    "ru": "Telegram — Админ",
+    "fr": "Telegram - Admin",
+    "de": "Telegram - Admin"
+  },
+  "admin.telegram.title": {
+    "ko": "텔레그램 봇",
+    "en": "Telegram Bot",
+    "ja": "Telegramボット",
+    "zh": "Telegram 机器人",
+    "ru": "Telegram-бот",
+    "fr": "Bot Telegram",
+    "de": "Telegram-Bot"
+  },
+  "admin.telegram.description": {
+    "ko": "서버 상태 리포트 발송용 봇 토큰·채팅을 설정하고 연결을 테스트합니다. 첫 저장 시 시간당 리포트 스케줄이 자동 등록됩니다.",
+    "en": "Configure the bot token and chat for sending server status reports and test the connection. An hourly report schedule is registered automatically on the first save.",
+    "ja": "サーバー状態レポート送信用のボットトークンとチャットを設定し、接続をテストします。初回保存時に1時間ごとのレポートスケジュールが自動登録されます。",
+    "zh": "配置用于发送服务器状态报告的机器人令牌和聊天，并测试连接。首次保存时会自动注册每小时报告计划。",
+    "ru": "Настройте токен бота и чат для отправки отчётов о состоянии сервера и проверьте подключение. При первом сохранении автоматически регистрируется ежечасное расписание отчётов.",
+    "fr": "Configurez le jeton du bot et le chat pour l'envoi des rapports d'état du serveur, puis testez la connexion. Une planification horaire des rapports est enregistrée automatiquement lors du premier enregistrement.",
+    "de": "Konfigurieren Sie das Bot-Token und den Chat zum Senden von Serverstatusberichten und testen Sie die Verbindung. Beim ersten Speichern wird automatisch ein stündlicher Berichtszeitplan registriert."
+  },
+  "admin.telegram.botSettings": {
+    "ko": "봇 설정",
+    "en": "Bot settings",
+    "ja": "ボット設定",
+    "zh": "机器人设置",
+    "ru": "Настройки бота",
+    "fr": "Paramètres du bot",
+    "de": "Bot-Einstellungen"
+  },
+  "admin.telegram.botToken": {
+    "ko": "봇 토큰 (BotFather)",
+    "en": "Bot token (BotFather)",
+    "ja": "ボットトークン (BotFather)",
+    "zh": "机器人令牌 (BotFather)",
+    "ru": "Токен бота (BotFather)",
+    "fr": "Jeton du bot (BotFather)",
+    "de": "Bot-Token (BotFather)"
+  },
+  "admin.telegram.botTokenPlaceholder": {
+    "ko": "예: 123456:ABC-...",
+    "en": "e.g. 123456:ABC-...",
+    "ja": "例: 123456:ABC-...",
+    "zh": "例如：123456:ABC-...",
+    "ru": "напр.: 123456:ABC-...",
+    "fr": "ex. : 123456:ABC-...",
+    "de": "z. B. 123456:ABC-..."
+  },
+  "admin.telegram.currentValueHint": {
+    "ko": "현재: {value} (변경 시에만 입력)",
+    "en": "Current: {value} (enter only to change)",
+    "ja": "現在: {value}（変更する場合のみ入力）",
+    "zh": "当前：{value}（仅在更改时输入）",
+    "ru": "Текущее: {value} (вводите только для изменения)",
+    "fr": "Actuel : {value} (saisir uniquement pour modifier)",
+    "de": "Aktuell: {value} (nur zum Ändern eingeben)"
+  },
+  "admin.telegram.chatId": {
+    "ko": "채팅 ID",
+    "en": "Chat ID",
+    "ja": "チャットID",
+    "zh": "聊天 ID",
+    "ru": "ID чата",
+    "fr": "ID du chat",
+    "de": "Chat-ID"
+  },
+  "admin.telegram.chatIdPlaceholder": {
+    "ko": "예: -1001234567890",
+    "en": "e.g. -1001234567890",
+    "ja": "例: -1001234567890",
+    "zh": "例如：-1001234567890",
+    "ru": "напр.: -1001234567890",
+    "fr": "ex. : -1001234567890",
+    "de": "z. B. -1001234567890"
+  },
+  "admin.telegram.threadId": {
+    "ko": "스레드 ID (선택)",
+    "en": "Thread ID (optional)",
+    "ja": "スレッドID（任意）",
+    "zh": "话题 ID（可选）",
+    "ru": "ID треда (необязательно)",
+    "fr": "ID du fil (facultatif)",
+    "de": "Thread-ID (optional)"
+  },
+  "admin.telegram.threadIdPlaceholder": {
+    "ko": "포럼 토픽 ID, 비우면 미사용",
+    "en": "Forum topic ID; leave empty to disable",
+    "ja": "フォーラムトピックID、空欄で未使用",
+    "zh": "论坛话题 ID，留空则不使用",
+    "ru": "ID темы форума, оставьте пустым, чтобы не использовать",
+    "fr": "ID du sujet du forum ; laisser vide pour désactiver",
+    "de": "Forum-Thema-ID; leer lassen, um zu deaktivieren"
+  },
+  "admin.telegram.webhookSecret": {
+    "ko": "웹훅 시크릿 (P1 웹훅용, 선택)",
+    "en": "Webhook secret (for P1 webhook, optional)",
+    "ja": "Webhookシークレット（P1 Webhook用、任意）",
+    "zh": "Webhook 密钥（用于 P1 Webhook，可选）",
+    "ru": "Секрет вебхука (для вебхука P1, необязательно)",
+    "fr": "Secret du webhook (pour le webhook P1, facultatif)",
+    "de": "Webhook-Secret (für P1-Webhook, optional)"
+  },
+  "admin.telegram.webhookSecretPlaceholder": {
+    "ko": "webhook 검증용 시크릿",
+    "en": "Secret for webhook verification",
+    "ja": "Webhook検証用のシークレット",
+    "zh": "用于 webhook 验证的密钥",
+    "ru": "Секрет для проверки вебхука",
+    "fr": "Secret pour la vérification du webhook",
+    "de": "Secret zur Webhook-Verifizierung"
+  },
+  "admin.telegram.webhookUrl": {
+    "ko": "웹훅 URL (선택)",
+    "en": "Webhook URL (optional)",
+    "ja": "Webhook URL（任意）",
+    "zh": "Webhook URL（可选）",
+    "ru": "URL вебхука (необязательно)",
+    "fr": "URL du webhook (facultatif)",
+    "de": "Webhook-URL (optional)"
+  },
+  "admin.telegram.menuText": {
+    "ko": "메뉴 안내문 (선택)",
+    "en": "Menu message (optional)",
+    "ja": "メニュー案内文（任意）",
+    "zh": "菜单说明文字（可选）",
+    "ru": "Текст меню (необязательно)",
+    "fr": "Message du menu (facultatif)",
+    "de": "Menütext (optional)"
+  },
+  "admin.telegram.menuTextPlaceholder": {
+    "ko": "봇 /start 등에서 보여줄 안내문",
+    "en": "Message shown on bot /start, etc.",
+    "ja": "ボットの /start などで表示する案内文",
+    "zh": "在机器人 /start 等命令中显示的说明文字",
+    "ru": "Текст, отображаемый при /start бота и т. п.",
+    "fr": "Message affiché sur /start du bot, etc.",
+    "de": "Text, der bei /start des Bots usw. angezeigt wird"
+  },
+  "admin.telegram.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "admin.telegram.connectionTest": {
+    "ko": "연결 테스트",
+    "en": "Connection test",
+    "ja": "接続テスト",
+    "zh": "连接测试",
+    "ru": "Проверка подключения",
+    "fr": "Test de connexion",
+    "de": "Verbindungstest"
+  },
+  "admin.telegram.connectionTestDescription": {
+    "ko": "설정된 채팅으로 테스트 메시지를 즉시 발송합니다(큐 미경유).",
+    "en": "Sends a test message immediately to the configured chat (bypassing the queue).",
+    "ja": "設定されたチャットにテストメッセージを即時送信します（キューを経由しません）。",
+    "zh": "立即向已配置的聊天发送测试消息（不经过队列）。",
+    "ru": "Немедленно отправляет тестовое сообщение в настроенный чат (минуя очередь).",
+    "fr": "Envoie immédiatement un message de test au chat configuré (sans passer par la file d'attente).",
+    "de": "Sendet sofort eine Testnachricht an den konfigurierten Chat (unter Umgehung der Warteschlange)."
+  },
+  "admin.telegram.sendTest": {
+    "ko": "테스트 발송",
+    "en": "Send test",
+    "ja": "テスト送信",
+    "zh": "发送测试",
+    "ru": "Отправить тест",
+    "fr": "Envoyer un test",
+    "de": "Test senden"
+  },
+  "admin.telegram.testMessageDefault": {
+    "ko": "🔔 텔레그램 연결 테스트",
+    "en": "🔔 Telegram connection test",
+    "ja": "🔔 Telegram接続テスト",
+    "zh": "🔔 Telegram 连接测试",
+    "ru": "🔔 Проверка подключения Telegram",
+    "fr": "🔔 Test de connexion Telegram",
+    "de": "🔔 Telegram-Verbindungstest"
+  },
+  "admin.telegram.threadIdMustBeInteger": {
+    "ko": "threadId는 정수여야 합니다",
+    "en": "threadId must be an integer",
+    "ja": "threadIdは整数である必要があります",
+    "zh": "threadId 必须是整数",
+    "ru": "threadId должен быть целым числом",
+    "fr": "threadId doit être un entier",
+    "de": "threadId muss eine Ganzzahl sein"
+  },
+  "admin.telegram.saveSuccess": {
+    "ko": "설정 저장 완료",
+    "en": "Settings saved",
+    "ja": "設定を保存しました",
+    "zh": "设置已保存",
+    "ru": "Настройки сохранены",
+    "fr": "Paramètres enregistrés",
+    "de": "Einstellungen gespeichert"
+  },
+  "admin.telegram.saveError": {
+    "ko": "저장 실패",
+    "en": "Failed to save",
+    "ja": "保存に失敗しました",
+    "zh": "保存失败",
+    "ru": "Не удалось сохранить",
+    "fr": "Échec de l'enregistrement",
+    "de": "Speichern fehlgeschlagen"
+  },
+  "admin.telegram.sendSuccess": {
+    "ko": "발송 성공 (id={id})",
+    "en": "Sent successfully (id={id})",
+    "ja": "送信成功 (id={id})",
+    "zh": "发送成功 (id={id})",
+    "ru": "Успешно отправлено (id={id})",
+    "fr": "Envoi réussi (id={id})",
+    "de": "Erfolgreich gesendet (id={id})"
+  },
+  "admin.telegram.sendFailReason": {
+    "ko": "발송 실패: {reason}",
+    "en": "Failed to send: {reason}",
+    "ja": "送信失敗: {reason}",
+    "zh": "发送失败：{reason}",
+    "ru": "Не удалось отправить: {reason}",
+    "fr": "Échec de l'envoi : {reason}",
+    "de": "Senden fehlgeschlagen: {reason}"
+  },
+  "admin.telegram.telegramError": {
+    "ko": "telegram 오류",
+    "en": "telegram error",
+    "ja": "telegramエラー",
+    "zh": "telegram 错误",
+    "ru": "ошибка telegram",
+    "fr": "erreur telegram",
+    "de": "telegram-Fehler"
+  },
+  "admin.telegram.sendFailCheck": {
+    "ko": "발송 실패 — chatId/토큰을 확인하세요",
+    "en": "Failed to send — check the chatId/token",
+    "ja": "送信失敗 — chatId/トークンを確認してください",
+    "zh": "发送失败 — 请检查 chatId/令牌",
+    "ru": "Не удалось отправить — проверьте chatId/токен",
+    "fr": "Échec de l'envoi — vérifiez le chatId/jeton",
+    "de": "Senden fehlgeschlagen — chatId/Token prüfen"
+  },
+  "admin.telegram.webhookInfoError": {
+    "ko": "웹훅 정보 조회 실패",
+    "en": "Failed to fetch webhook info",
+    "ja": "Webhook情報の取得に失敗しました",
+    "zh": "获取 webhook 信息失败",
+    "ru": "Не удалось получить информацию о вебхуке",
+    "fr": "Échec de la récupération des informations du webhook",
+    "de": "Webhook-Informationen konnten nicht abgerufen werden"
+  },
+  "admin.telegram.webhookRegisterSuccess": {
+    "ko": "웹훅 등록 완료",
+    "en": "Webhook registered",
+    "ja": "Webhookを登録しました",
+    "zh": "Webhook 已注册",
+    "ru": "Вебхук зарегистрирован",
+    "fr": "Webhook enregistré",
+    "de": "Webhook registriert"
+  },
+  "admin.telegram.webhookRegisterError": {
+    "ko": "웹훅 등록 실패 — URL/시크릿을 확인하세요",
+    "en": "Failed to register webhook — check the URL/secret",
+    "ja": "Webhookの登録に失敗しました — URL/シークレットを確認してください",
+    "zh": "注册 webhook 失败 — 请检查 URL/密钥",
+    "ru": "Не удалось зарегистрировать вебхук — проверьте URL/секрет",
+    "fr": "Échec de l'enregistrement du webhook — vérifiez l'URL/le secret",
+    "de": "Webhook konnte nicht registriert werden — URL/Secret prüfen"
+  },
+  "admin.telegram.webhookDeleteSuccess": {
+    "ko": "웹훅 삭제 완료",
+    "en": "Webhook deleted",
+    "ja": "Webhookを削除しました",
+    "zh": "Webhook 已删除",
+    "ru": "Вебхук удалён",
+    "fr": "Webhook supprimé",
+    "de": "Webhook gelöscht"
+  },
+  "admin.telegram.webhookDeleteError": {
+    "ko": "웹훅 삭제 실패",
+    "en": "Failed to delete webhook",
+    "ja": "Webhookの削除に失敗しました",
+    "zh": "删除 webhook 失败",
+    "ru": "Не удалось удалить вебхук",
+    "fr": "Échec de la suppression du webhook",
+    "de": "Webhook konnte nicht gelöscht werden"
+  },
+  "admin.telegram.webhook": {
+    "ko": "웹훅 (P1)",
+    "en": "Webhook (P1)",
+    "ja": "Webhook (P1)",
+    "zh": "Webhook (P1)",
+    "ru": "Вебхук (P1)",
+    "fr": "Webhook (P1)",
+    "de": "Webhook (P1)"
+  },
+  "admin.telegram.webhookDescription": {
+    "ko": "봇 설정의 웹훅 URL·시크릿으로 텔레그램 webhook을 등록/삭제합니다.",
+    "en": "Registers/deletes the Telegram webhook using the webhook URL and secret from the bot settings.",
+    "ja": "ボット設定のWebhook URL・シークレットを使ってTelegram webhookを登録/削除します。",
+    "zh": "使用机器人设置中的 webhook URL 和密钥注册/删除 Telegram webhook。",
+    "ru": "Регистрирует/удаляет вебхук Telegram, используя URL и секрет вебхука из настроек бота.",
+    "fr": "Enregistre/supprime le webhook Telegram à l'aide de l'URL et du secret du webhook des paramètres du bot.",
+    "de": "Registriert/löscht den Telegram-Webhook mithilfe der Webhook-URL und des Secrets aus den Bot-Einstellungen."
+  },
+  "admin.telegram.notSet": {
+    "ko": "(미설정)",
+    "en": "(not set)",
+    "ja": "（未設定）",
+    "zh": "（未设置）",
+    "ru": "(не задано)",
+    "fr": "(non défini)",
+    "de": "(nicht festgelegt)"
+  },
+  "admin.telegram.webhookInfo": {
+    "ko": "정보 조회",
+    "en": "Get info",
+    "ja": "情報取得",
+    "zh": "查询信息",
+    "ru": "Получить информацию",
+    "fr": "Obtenir les infos",
+    "de": "Info abrufen"
+  },
+  "admin.telegram.webhookRegister": {
+    "ko": "등록",
+    "en": "Register",
+    "ja": "登録",
+    "zh": "注册",
+    "ru": "Зарегистрировать",
+    "fr": "Enregistrer",
+    "de": "Registrieren"
+  },
+  "admin.telegram.webhookDelete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "admin.loadFailed": {
+    "ko": "데이터를 불러오지 못했습니다.",
+    "en": "Couldn't load data.",
+    "ja": "データを読み込めませんでした。",
+    "zh": "无法加载数据。",
+    "ru": "Не удалось загрузить данные.",
+    "fr": "Impossible de charger les données.",
+    "de": "Daten konnten nicht geladen werden."
+  },
+  "admin.common.retry": {
+    "ko": "다시 시도",
+    "en": "Retry",
+    "ja": "再試行",
+    "zh": "重试",
+    "ru": "Повторить",
+    "fr": "Réessayer",
+    "de": "Erneut versuchen"
+  }
+}

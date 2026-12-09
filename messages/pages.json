@@ -1,0 +1,614 @@
+{
+  "page.home.guest.title": {
+    "ko": "환영합니다",
+    "en": "Welcome",
+    "ja": "ようこそ",
+    "zh": "欢迎",
+    "ru": "Добро пожаловать",
+    "fr": "Bienvenue",
+    "de": "Willkommen"
+  },
+  "page.home.guest.panelTitle": {
+    "ko": "시작하기",
+    "en": "Get started",
+    "ja": "はじめる",
+    "zh": "开始使用",
+    "ru": "Начать",
+    "fr": "Commencer",
+    "de": "Erste Schritte"
+  },
+  "page.home.guest.body": {
+    "ko": "로그인하면 대시보드와 워크스페이스를 이용할 수 있어요.",
+    "en": "Log in to access your dashboard and workspace.",
+    "ja": "ログインするとダッシュボードとワークスペースをご利用いただけます。",
+    "zh": "登录后即可使用仪表板和工作区。",
+    "ru": "Войдите, чтобы получить доступ к панели управления и рабочему пространству.",
+    "fr": "Connectez-vous pour accéder à votre tableau de bord et à votre espace de travail.",
+    "de": "Melden Sie sich an, um auf Ihr Dashboard und Ihren Arbeitsbereich zuzugreifen."
+  },
+  "page.home.guest.loginLink": {
+    "ko": "로그인하기",
+    "en": "Log in",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Войти",
+    "fr": "Se connecter",
+    "de": "Anmelden"
+  },
+  "page.home.dashboard.title": {
+    "ko": "대시보드",
+    "en": "Dashboard",
+    "ja": "ダッシュボード",
+    "zh": "仪表板",
+    "ru": "Панель управления",
+    "fr": "Tableau de bord",
+    "de": "Dashboard"
+  },
+  "page.home.dashboard.panelTitle": {
+    "ko": "환영합니다",
+    "en": "Welcome",
+    "ja": "ようこそ",
+    "zh": "欢迎",
+    "ru": "Добро пожаловать",
+    "fr": "Bienvenue",
+    "de": "Willkommen"
+  },
+  "page.home.dashboard.greeting": {
+    "ko": "{name}님, 오늘도 좋은하루 되세요.",
+    "en": "Welcome back, {name}. Have a great day.",
+    "ja": "{name} さん、今日も良い一日をお過ごしください。",
+    "zh": "{name}，祝您今天生意兴隆。",
+    "ru": "С возвращением, {name}. Хорошего вам дня.",
+    "fr": "Bon retour, {name}. Passez une excellente journée.",
+    "de": "Willkommen zurück, {name}. Einen schönen Tag noch."
+  },
+  "page.home.portal.heroTitle": {
+    "ko": "포털에 오신 것을 환영합니다",
+    "en": "Welcome to the portal",
+    "ja": "ポータルへようこそ",
+    "zh": "欢迎来到门户",
+    "ru": "Добро пожаловать на портал",
+    "fr": "Bienvenue sur le portail",
+    "de": "Willkommen im Portal"
+  },
+  "page.home.portal.heroSubtitle": {
+    "ko": "메뉴·게시판·바로가기를 한곳에서 이용하세요.",
+    "en": "Menus, boards, and shortcuts in one place.",
+    "ja": "メニュー・掲示板・ショートカットを一箇所で。",
+    "zh": "菜单、版块与快捷入口尽在一处。",
+    "ru": "Меню, доски и ярлыки в одном месте.",
+    "fr": "Menus, forums et raccourcis au même endroit.",
+    "de": "Menüs, Boards und Shortcuts an einem Ort."
+  },
+  "page.home.portal.shortcuts": {
+    "ko": "바로가기",
+    "en": "Shortcuts",
+    "ja": "ショートカット",
+    "zh": "快捷入口",
+    "ru": "Ярлыки",
+    "fr": "Raccourcis",
+    "de": "Verknüpfungen"
+  },
+  "page.home.slider.label": {
+    "ko": "이미지 슬라이더",
+    "en": "Image slider",
+    "ja": "画像スライダー",
+    "zh": "图片轮播",
+    "ru": "Слайдер изображений",
+    "fr": "Carrousel d'images",
+    "de": "Bildslider"
+  },
+  "page.home.slider.prev": {
+    "ko": "이전 이미지",
+    "en": "Previous image",
+    "ja": "前の画像",
+    "zh": "上一张",
+    "ru": "Предыдущее изображение",
+    "fr": "Image précédente",
+    "de": "Vorheriges Bild"
+  },
+  "page.home.slider.next": {
+    "ko": "다음 이미지",
+    "en": "Next image",
+    "ja": "次の画像",
+    "zh": "下一张",
+    "ru": "Следующее изображение",
+    "fr": "Image suivante",
+    "de": "Nächstes Bild"
+  },
+  "page.home.hub.heroTitle": {
+    "ko": "커뮤니티",
+    "en": "Community",
+    "ja": "コミュニティ",
+    "zh": "社区",
+    "ru": "Сообщество",
+    "fr": "Communauté",
+    "de": "Community"
+  },
+  "page.home.hub.heroSubtitle": {
+    "ko": "여러 게시판의 최신글을 한 화면에서 모아 봅니다.",
+    "en": "Latest posts from multiple boards on one screen.",
+    "ja": "複数掲示板の最新記事を一画面に。",
+    "zh": "在一页汇集多版块最新帖。",
+    "ru": "Свежие посты с нескольких досок на одном экране.",
+    "fr": "Derniers messages de plusieurs forums sur un écran.",
+    "de": "Neueste Beiträge mehrerer Boards auf einem Bildschirm."
+  },
+  "page.home.hub.latestFallback": {
+    "ko": "최신글",
+    "en": "Latest",
+    "ja": "最新",
+    "zh": "最新",
+    "ru": "Свежее",
+    "fr": "Récent",
+    "de": "Neueste"
+  },
+  "page.home.hub.allLatest": {
+    "ko": "전체 최신글",
+    "en": "All latest",
+    "ja": "全体の最新",
+    "zh": "全部最新",
+    "ru": "Все свежие",
+    "fr": "Tout le récent",
+    "de": "Alle Neuesten"
+  },
+  "page.home.hub.boardBlock": {
+    "ko": "게시판 모음",
+    "en": "Board highlights",
+    "ja": "掲示板ハイライト",
+    "zh": "版块精选",
+    "ru": "Подборка досок",
+    "fr": "Sélection forums",
+    "de": "Board-Highlights"
+  },
+  "page.home.hub.boards": {
+    "ko": "게시판",
+    "en": "Boards",
+    "ja": "掲示板",
+    "zh": "版块",
+    "ru": "Доски",
+    "fr": "Forums",
+    "de": "Boards"
+  },
+  "page.home.hub.more": {
+    "ko": "더보기",
+    "en": "More",
+    "ja": "もっと見る",
+    "zh": "更多",
+    "ru": "Ещё",
+    "fr": "Plus",
+    "de": "Mehr"
+  },
+  "page.home.hub.empty": {
+    "ko": "아직 글이 없습니다.",
+    "en": "No posts yet.",
+    "ja": "まだ投稿がありません。",
+    "zh": "暂无帖子。",
+    "ru": "Пока нет постов.",
+    "fr": "Pas encore de messages.",
+    "de": "Noch keine Beiträge."
+  },
+  "page.legal.tab.terms": {
+    "ko": "이용약관",
+    "en": "Terms of Service",
+    "ja": "利用規約",
+    "zh": "服务条款",
+    "ru": "Условия использования",
+    "fr": "Conditions d'utilisation",
+    "de": "Nutzungsbedingungen"
+  },
+  "page.legal.tab.privacy": {
+    "ko": "개인정보처리방침",
+    "en": "Privacy Policy",
+    "ja": "プライバシーポリシー",
+    "zh": "隐私政策",
+    "ru": "Политика конфиденциальности",
+    "fr": "Politique de confidentialité",
+    "de": "Datenschutzrichtlinie"
+  },
+  "page.legal.title.terms": {
+    "ko": "서비스 이용약관",
+    "en": "Terms of Service",
+    "ja": "サービス利用規約",
+    "zh": "服务使用条款",
+    "ru": "Условия использования сервиса",
+    "fr": "Conditions d'utilisation du service",
+    "de": "Nutzungsbedingungen des Dienstes"
+  },
+  "page.legal.title.privacy": {
+    "ko": "개인정보처리방침",
+    "en": "Privacy Policy",
+    "ja": "プライバシーポリシー",
+    "zh": "隐私政策",
+    "ru": "Политика конфиденциальности",
+    "fr": "Politique de confidentialité",
+    "de": "Datenschutzrichtlinie"
+  },
+  "page.legal.effectiveDate": {
+    "ko": "시행일: {date}",
+    "en": "Effective date: {date}",
+    "ja": "施行日: {date}",
+    "zh": "生效日期：{date}",
+    "ru": "Дата вступления в силу: {date}",
+    "fr": "Date d'entrée en vigueur : {date}",
+    "de": "Gültig ab: {date}"
+  },
+  "page.legal.table.purpose": {
+    "ko": "처리 목적",
+    "en": "Purpose of processing",
+    "ja": "処理の目的",
+    "zh": "处理目的",
+    "ru": "Цель обработки",
+    "fr": "Finalité du traitement",
+    "de": "Verarbeitungszweck"
+  },
+  "page.legal.table.items": {
+    "ko": "개인정보 항목",
+    "en": "Personal data items",
+    "ja": "個人情報の項目",
+    "zh": "个人信息项目",
+    "ru": "Категории персональных данных",
+    "fr": "Données personnelles concernées",
+    "de": "Personenbezogene Datenkategorien"
+  },
+  "page.legal.table.retention": {
+    "ko": "보유기간",
+    "en": "Retention period",
+    "ja": "保有期間",
+    "zh": "保留期限",
+    "ru": "Срок хранения",
+    "fr": "Durée de conservation",
+    "de": "Aufbewahrungsdauer"
+  },
+  "page.support.phone": {
+    "ko": "전화",
+    "en": "Phone",
+    "ja": "電話",
+    "zh": "电话",
+    "ru": "Телефон",
+    "fr": "Téléphone",
+    "de": "Telefon"
+  },
+  "page.support.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "page.support.title": {
+    "ko": "고객센터",
+    "en": "Support Center",
+    "ja": "カスタマーサポート",
+    "zh": "客户服务中心",
+    "ru": "Центр поддержки",
+    "fr": "Centre d'assistance",
+    "de": "Kundenservice"
+  },
+  "page.support.intro": {
+    "ko": "문의는 아래 연락처로 주세요. FAQ·문의 게시판은 준비 중입니다.",
+    "en": "Please reach us using the contact details below. The FAQ and inquiry board are coming soon.",
+    "ja": "お問い合わせは下記の連絡先までお願いします。FAQ・お問い合わせ掲示板は準備中です。",
+    "zh": "请通过以下联系方式与我们联系。常见问题和咨询板块正在筹备中。",
+    "ru": "Свяжитесь с нами по указанным ниже контактам. Раздел FAQ и форма обращений скоро появятся.",
+    "fr": "Contactez-nous en utilisant les coordonnées ci-dessous. La FAQ et le formulaire de contact arrivent bientôt.",
+    "de": "Bitte kontaktieren Sie uns über die untenstehenden Angaben. FAQ und Kontaktformular sind in Vorbereitung."
+  },
+  "page.forbidden.title": {
+    "ko": "403 — 접근 권한이 없습니다",
+    "en": "403 — You don't have permission to access this page",
+    "ja": "403 — アクセス権限がありません",
+    "zh": "403 — 您没有访问权限",
+    "ru": "403 — У вас нет прав доступа",
+    "fr": "403 — Vous n'avez pas l'autorisation d'accéder à cette page",
+    "de": "403 — Sie haben keine Zugriffsberechtigung"
+  },
+  "page.forbidden.home": {
+    "ko": "홈으로",
+    "en": "Go home",
+    "ja": "ホームへ",
+    "zh": "返回首页",
+    "ru": "На главную",
+    "fr": "Accueil",
+    "de": "Zur Startseite"
+  },
+  "page.sitemap.title": {
+    "ko": "사이트맵",
+    "en": "Sitemap",
+    "ja": "サイトマップ",
+    "zh": "网站地图",
+    "ru": "Карта сайта",
+    "fr": "Plan du site",
+    "de": "Sitemap"
+  },
+  "page.sitemap.description": {
+    "ko": "사이트의 전체 서비스를 한눈에 확인하실 수 있습니다.",
+    "en": "Browse all main pages and services at a glance.",
+    "ja": "サイトの全サービスを一覧で確認できます。",
+    "zh": "一目了然查看站点全部主要服务。",
+    "ru": "Все основные разделы сайта в одном месте.",
+    "fr": "Consultez l'ensemble des services du site en un coup d'œil.",
+    "de": "Alle wichtigen Bereiche der Website auf einen Blick."
+  },
+  "page.sitemap.crumb.home": {
+    "ko": "홈",
+    "en": "Home",
+    "ja": "ホーム",
+    "zh": "首页",
+    "ru": "Главная",
+    "fr": "Accueil",
+    "de": "Start"
+  },
+  "page.sitemap.section.service": {
+    "ko": "서비스",
+    "en": "Service",
+    "ja": "サービス",
+    "zh": "服务",
+    "ru": "Сервис",
+    "fr": "Service",
+    "de": "Service"
+  },
+  "page.sitemap.section.account": {
+    "ko": "계정",
+    "en": "Account",
+    "ja": "アカウント",
+    "zh": "账户",
+    "ru": "Аккаунт",
+    "fr": "Compte",
+    "de": "Konto"
+  },
+  "page.sitemap.section.support": {
+    "ko": "고객지원",
+    "en": "Support",
+    "ja": "サポート",
+    "zh": "客户支持",
+    "ru": "Поддержка",
+    "fr": "Assistance",
+    "de": "Support"
+  },
+  "page.sitemap.section.discover": {
+    "ko": "탐색",
+    "en": "Discover",
+    "ja": "探索",
+    "zh": "探索",
+    "ru": "Обзор",
+    "fr": "Découvrir",
+    "de": "Entdecken"
+  },
+  "page.sitemap.link.home": {
+    "ko": "홈",
+    "en": "Home",
+    "ja": "ホーム",
+    "zh": "首页",
+    "ru": "Главная",
+    "fr": "Accueil",
+    "de": "Start"
+  },
+  "page.sitemap.link.board": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "论坛",
+    "ru": "Доска",
+    "fr": "Forum",
+    "de": "Board"
+  },
+  "page.sitemap.link.alarms": {
+    "ko": "알림",
+    "en": "Alarms",
+    "ja": "通知",
+    "zh": "通知",
+    "ru": "Уведомления",
+    "fr": "Alertes",
+    "de": "Benachrichtigungen"
+  },
+  "page.sitemap.link.settings": {
+    "ko": "설정",
+    "en": "Settings",
+    "ja": "設定",
+    "zh": "设置",
+    "ru": "Настройки",
+    "fr": "Paramètres",
+    "de": "Einstellungen"
+  },
+  "page.sitemap.link.login": {
+    "ko": "로그인",
+    "en": "Login",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Вход",
+    "fr": "Connexion",
+    "de": "Anmelden"
+  },
+  "page.sitemap.link.register": {
+    "ko": "회원가입",
+    "en": "Register",
+    "ja": "会員登録",
+    "zh": "注册",
+    "ru": "Регистрация",
+    "fr": "Inscription",
+    "de": "Registrieren"
+  },
+  "page.sitemap.link.verify": {
+    "ko": "이메일 인증",
+    "en": "Email verify",
+    "ja": "メール認証",
+    "zh": "邮箱验证",
+    "ru": "Подтверждение email",
+    "fr": "Vérification e-mail",
+    "de": "E-Mail-Bestätigung"
+  },
+  "page.sitemap.link.support": {
+    "ko": "고객센터",
+    "en": "Support",
+    "ja": "カスタマーセンター",
+    "zh": "客服中心",
+    "ru": "Служба поддержки",
+    "fr": "Centre d'aide",
+    "de": "Kundenservice"
+  },
+  "page.sitemap.link.legal": {
+    "ko": "약관·개인정보",
+    "en": "Legal",
+    "ja": "規約・プライバシー",
+    "zh": "条款与隐私",
+    "ru": "Правовая информация",
+    "fr": "Mentions légales",
+    "de": "Rechtliches"
+  },
+  "page.sitemap.link.legalTerms": {
+    "ko": "이용약관",
+    "en": "Terms of service",
+    "ja": "利用規約",
+    "zh": "服务条款",
+    "ru": "Условия использования",
+    "fr": "Conditions d'utilisation",
+    "de": "Nutzungsbedingungen"
+  },
+  "page.sitemap.link.legalPrivacy": {
+    "ko": "개인정보처리방침",
+    "en": "Privacy policy",
+    "ja": "プライバシーポリシー",
+    "zh": "隐私政策",
+    "ru": "Политика конфиденциальности",
+    "fr": "Politique de confidentialité",
+    "de": "Datenschutz"
+  },
+  "page.sitemap.link.sitemap": {
+    "ko": "사이트맵",
+    "en": "Sitemap",
+    "ja": "サイトマップ",
+    "zh": "网站地图",
+    "ru": "Карта сайта",
+    "fr": "Plan du site",
+    "de": "Sitemap"
+  },
+  "page.sitemap.link.rss": {
+    "ko": "RSS 피드",
+    "en": "RSS feed",
+    "ja": "RSSフィード",
+    "zh": "RSS 订阅",
+    "ru": "RSS-лента",
+    "fr": "Flux RSS",
+    "de": "RSS-Feed"
+  },
+  "page.sitemap.link.sitemapXml": {
+    "ko": "Sitemap XML",
+    "en": "Sitemap XML",
+    "ja": "Sitemap XML",
+    "zh": "Sitemap XML",
+    "ru": "Sitemap XML",
+    "fr": "Sitemap XML",
+    "de": "Sitemap XML"
+  },
+  "page.home.hub.popularFallback": {
+    "ko": "인기글",
+    "en": "Popular",
+    "ja": "人気",
+    "zh": "热门",
+    "ru": "Популярное",
+    "fr": "Populaire",
+    "de": "Beliebt"
+  },
+  "page.home.emptyVisible": {
+    "ko": "표시할 홈 위젯이 없습니다.",
+    "en": "No home widgets to show.",
+    "ja": "表示するホームウィジェットがありません。",
+    "zh": "没有可显示的首页组件。",
+    "ru": "Нет виджетов для главной.",
+    "fr": "Aucun widget d'accueil à afficher.",
+    "de": "Keine Startseiten-Widgets zum Anzeigen."
+  },
+  "page.home.portal.memberCardTitle": {
+    "ko": "내 계정",
+    "en": "My account",
+    "ja": "マイアカウント",
+    "zh": "我的账户",
+    "ru": "Мой аккаунт",
+    "fr": "Mon compte",
+    "de": "Mein Konto"
+  },
+  "page.home.portal.memberNameSuffix": {
+    "ko": "님",
+    "en": " ",
+    "ja": "さん",
+    "zh": " ",
+    "ru": " ",
+    "fr": " ",
+    "de": " "
+  },
+  "page.error.title": {
+    "ko": "문제가 발생했습니다",
+    "en": "Something went wrong",
+    "ja": "問題が発生しました",
+    "zh": "出现了问题",
+    "ru": "Что-то пошло не так",
+    "fr": "Un problème est survenu",
+    "de": "Etwas ist schiefgelaufen"
+  },
+  "page.error.body": {
+    "ko": "잠시 후 다시 시도해 주세요.",
+    "en": "Please try again in a moment.",
+    "ja": "しばらくしてからもう一度お試しください。",
+    "zh": "请稍后再试。",
+    "ru": "Повторите попытку чуть позже.",
+    "fr": "Veuillez réessayer dans un instant.",
+    "de": "Bitte versuchen Sie es gleich noch einmal."
+  },
+  "page.error.retry": {
+    "ko": "다시 시도",
+    "en": "Try again",
+    "ja": "再試行",
+    "zh": "重试",
+    "ru": "Повторить",
+    "fr": "Réessayer",
+    "de": "Erneut versuchen"
+  },
+  "page.notFound.title": {
+    "ko": "페이지를 찾을 수 없습니다",
+    "en": "Page not found",
+    "ja": "ページが見つかりません",
+    "zh": "找不到页面",
+    "ru": "Страница не найдена",
+    "fr": "Page introuvable",
+    "de": "Seite nicht gefunden"
+  },
+  "page.notFound.body": {
+    "ko": "주소가 바뀌었거나 삭제된 페이지일 수 있습니다.",
+    "en": "The address may have changed or the page was removed.",
+    "ja": "アドレスが変更されたか、ページが削除された可能性があります。",
+    "zh": "地址可能已更改，或页面已被删除。",
+    "ru": "Возможно, адрес изменился или страница была удалена.",
+    "fr": "L'adresse a peut-être changé ou la page a été supprimée.",
+    "de": "Die Adresse hat sich möglicherweise geändert oder die Seite wurde entfernt."
+  },
+  "page.unsaved": {
+    "ko": "저장하지 않은 변경 사항이 있습니다. 이 페이지를 떠날까요?",
+    "en": "You have unsaved changes. Leave this page?",
+    "ja": "保存されていない変更があります。このページを離れますか？",
+    "zh": "有未保存的更改。要离开此页面吗？",
+    "ru": "Есть несохранённые изменения. Покинуть страницу?",
+    "fr": "Vous avez des modifications non enregistrées. Quitter cette page ?",
+    "de": "Sie haben ungespeicherte Änderungen. Diese Seite verlassen?"
+  },
+  "page.prompt.placeholder": {
+    "ko": "메시지를 입력하세요",
+    "en": "Type a message",
+    "ja": "メッセージを入力",
+    "zh": "输入消息",
+    "ru": "Введите сообщение",
+    "fr": "Écrivez un message",
+    "de": "Nachricht eingeben"
+  },
+  "page.prompt.send": {
+    "ko": "메시지 보내기",
+    "en": "Send message",
+    "ja": "メッセージを送信",
+    "zh": "发送消息",
+    "ru": "Отправить сообщение",
+    "fr": "Envoyer le message",
+    "de": "Nachricht senden"
+  }
+}

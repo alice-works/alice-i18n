@@ -1,0 +1,1019 @@
+{
+  "alarm.msg.welcome.title": {
+    "ko": "환영합니다",
+    "en": "Welcome",
+    "ja": "ようこそ",
+    "zh": "欢迎",
+    "ru": "Добро пожаловать",
+    "fr": "Bienvenue",
+    "de": "Willkommen"
+  },
+  "alarm.msg.welcome.body": {
+    "ko": "{name}님, 가입을 환영해요!",
+    "en": "Welcome aboard, {name}!",
+    "ja": "{name}さん、ご登録ありがとうございます！",
+    "zh": "{name}，欢迎加入！",
+    "ru": "Добро пожаловать, {name}!",
+    "fr": "Bienvenue, {name} !",
+    "de": "Willkommen, {name}!"
+  },
+  "alarm.msg.auth.appLogin.title": {
+    "ko": "새 앱 로그인",
+    "en": "New app login",
+    "ja": "新しいアプリログイン",
+    "zh": "新的应用登录",
+    "ru": "Новый вход в приложении",
+    "fr": "Nouvelle connexion depuis l'application",
+    "de": "Neue Anmeldung in der App"
+  },
+  "alarm.msg.auth.appLogin.body": {
+    "ko": "앱에서 새 로그인이 감지되었습니다({device}, IP {ip}). 본인이 아니라면 설정에서 비밀번호를 변경해 주세요.",
+    "en": "A new app sign-in was detected ({device}, IP {ip}). If this wasn't you, change your password in Settings.",
+    "ja": "アプリでの新しいログインが検出されました（{device}、IP {ip}）。心当たりがない場合は設定からパスワードを変更してください。",
+    "zh": "检测到新的应用登录（{device}，IP {ip}）。如非本人操作，请在设置中更改密码。",
+    "ru": "Обнаружен новый вход в приложении ({device}, IP {ip}). Если это были не вы, смените пароль в настройках.",
+    "fr": "Une nouvelle connexion depuis l'application a été détectée ({device}, IP {ip}). Si ce n'était pas vous, modifiez votre mot de passe dans les paramètres.",
+    "de": "Eine neue Anmeldung in der App wurde erkannt ({device}, IP {ip}). Falls Sie das nicht waren, ändern Sie Ihr Passwort in den Einstellungen."
+  },
+  "alarm.msg.adminBroadcast.title": {
+    "ko": "{title}",
+    "en": "{title}",
+    "ja": "{title}",
+    "zh": "{title}",
+    "ru": "{title}",
+    "fr": "{title}",
+    "de": "{title}"
+  },
+  "alarm.msg.adminBroadcast.body": {
+    "ko": "{body}",
+    "en": "{body}",
+    "ja": "{body}",
+    "zh": "{body}",
+    "ru": "{body}",
+    "fr": "{body}",
+    "de": "{body}"
+  },
+  "alarm.admin.title": {
+    "ko": "관리자 알림 발송",
+    "en": "Send admin notification",
+    "ja": "管理者通知を送信",
+    "zh": "发送管理员通知",
+    "ru": "Отправка уведомления администратора",
+    "fr": "Envoyer une notification administrateur",
+    "de": "Administratorbenachrichtigung senden"
+  },
+  "alarm.admin.description": {
+    "ko": "쉼표·공백·줄바꿈으로 사용자 ID(uid)를 구분하세요.",
+    "en": "Separate user IDs (uid) with commas, spaces, or new lines.",
+    "ja": "ユーザーID(uid)をカンマ・空白・改行で区切ってください。",
+    "zh": "请用逗号、空格或换行分隔用户 ID（uid）。",
+    "ru": "Разделяйте ID (uid) запятыми, пробелами или переносами.",
+    "fr": "Séparez les ID (uid) par virgules, espaces ou lignes.",
+    "de": "Trennen Sie Benutzer-IDs (uid) durch Kommas, Leerzeichen oder Zeilen."
+  },
+  "alarm.admin.userIds": {
+    "ko": "사용자 ID",
+    "en": "User IDs",
+    "ja": "ユーザーID",
+    "zh": "用户 ID",
+    "ru": "ID пользователей",
+    "fr": "Identifiants utilisateur",
+    "de": "Benutzer-IDs"
+  },
+  "alarm.admin.userIdsPlaceholder": {
+    "ko": "uid1, uid2",
+    "en": "uid1, uid2",
+    "ja": "uid1, uid2",
+    "zh": "uid1, uid2",
+    "ru": "uid1, uid2",
+    "fr": "uid1, uid2",
+    "de": "uid1, uid2"
+  },
+  "alarm.admin.messageTitle": {
+    "ko": "제목",
+    "en": "Title",
+    "ja": "タイトル",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Titel"
+  },
+  "alarm.admin.messageBody": {
+    "ko": "내용",
+    "en": "Message",
+    "ja": "本文",
+    "zh": "内容",
+    "ru": "Сообщение",
+    "fr": "Message",
+    "de": "Nachricht"
+  },
+  "alarm.admin.link": {
+    "ko": "링크(선택)",
+    "en": "Link (optional)",
+    "ja": "リンク（任意）",
+    "zh": "链接（可选）",
+    "ru": "Ссылка (необязательно)",
+    "fr": "Lien (facultatif)",
+    "de": "Link (optional)"
+  },
+  "alarm.admin.send": {
+    "ko": "발송",
+    "en": "Send",
+    "ja": "送信",
+    "zh": "发送",
+    "ru": "Отправить",
+    "fr": "Envoyer",
+    "de": "Senden"
+  },
+  "alarm.admin.sending": {
+    "ko": "발송 중…",
+    "en": "Sending…",
+    "ja": "送信中…",
+    "zh": "发送中…",
+    "ru": "Отправка…",
+    "fr": "Envoi…",
+    "de": "Wird gesendet…"
+  },
+  "alarm.admin.result": {
+    "ko": "대상 {eligible}명 중 {created}명에게 알림을 저장했습니다.",
+    "en": "Stored notifications for {created} of {eligible} eligible users.",
+    "ja": "対象{eligible}人のうち{created}人に通知を保存しました。",
+    "zh": "已为 {eligible} 名有效用户中的 {created} 名保存通知。",
+    "ru": "Уведомления сохранены для {created} из {eligible} доступных пользователей.",
+    "fr": "Notifications enregistrées pour {created} des {eligible} utilisateurs éligibles.",
+    "de": "Benachrichtigungen für {created} von {eligible} berechtigten Benutzern gespeichert."
+  },
+  "alarm.admin.failed": {
+    "ko": "알림 발송에 실패했습니다.",
+    "en": "Failed to send notifications.",
+    "ja": "通知の送信に失敗しました。",
+    "zh": "通知发送失败。",
+    "ru": "Не удалось отправить уведомления.",
+    "fr": "Échec de l’envoi des notifications.",
+    "de": "Benachrichtigungen konnten nicht gesendet werden."
+  },
+  "alarm.msg.board.comment.title": {
+    "ko": "새 댓글",
+    "en": "New comment",
+    "ja": "新しいコメント",
+    "zh": "新评论",
+    "ru": "Новый комментарий",
+    "fr": "Nouveau commentaire",
+    "de": "Neuer Kommentar"
+  },
+  "alarm.msg.board.comment.body": {
+    "ko": "{author}님이 회원님의 글에 댓글을 남겼습니다.",
+    "en": "{author} commented on your post.",
+    "ja": "{author}さんがあなたの投稿にコメントしました。",
+    "zh": "{author} 评论了您的帖子。",
+    "ru": "{author} прокомментировал(а) вашу запись.",
+    "fr": "{author} a commenté votre publication.",
+    "de": "{author} hat Ihren Beitrag kommentiert."
+  },
+  "alarm.msg.board.reply.title": {
+    "ko": "새 답글",
+    "en": "New reply",
+    "ja": "新しい返信",
+    "zh": "新回复",
+    "ru": "Новый ответ",
+    "fr": "Nouvelle réponse",
+    "de": "Neue Antwort"
+  },
+  "alarm.msg.board.reply.body": {
+    "ko": "{author}님이 회원님의 댓글에 답글을 남겼습니다.",
+    "en": "{author} replied to your comment.",
+    "ja": "{author}さんがあなたのコメントに返信しました。",
+    "zh": "{author} 回复了您的评论。",
+    "ru": "{author} ответил(а) на ваш комментарий.",
+    "fr": "{author} a répondu à votre commentaire.",
+    "de": "{author} hat auf Ihren Kommentar geantwortet."
+  },
+  "alarm.msg.board.report.title": {
+    "ko": "새 신고",
+    "en": "New report",
+    "ja": "新しい通報",
+    "zh": "新举报",
+    "ru": "Новая жалоба",
+    "fr": "Nouveau signalement",
+    "de": "Neue Meldung"
+  },
+  "alarm.msg.board.report.body": {
+    "ko": "검토가 필요한 신고가 접수되었습니다.",
+    "en": "A new report needs review.",
+    "ja": "確認が必要な通報が届きました。",
+    "zh": "有一条举报需要审核。",
+    "ru": "Поступила жалоба, требующая рассмотрения.",
+    "fr": "Un nouveau signalement nécessite un examen.",
+    "de": "Eine neue Meldung erfordert eine Überprüfung."
+  },
+  "alarm.msg.board.automod.title": {
+    "ko": "자동 모더레이션",
+    "en": "Auto-moderation",
+    "ja": "自動モデレーション",
+    "zh": "自动审核",
+    "ru": "Автомодерация",
+    "fr": "Modération automatique",
+    "de": "Auto-Moderation"
+  },
+  "alarm.msg.board.automod.body": {
+    "ko": "AI가 위반 콘텐츠를 자동으로 정지했습니다. 검토해 주세요.",
+    "en": "AI auto-suspended violating content. Please review.",
+    "ja": "AIが違反コンテンツを自動停止しました。ご確認ください。",
+    "zh": "AI 已自动暂停违规内容，请审核。",
+    "ru": "ИИ автоматически заблокировал нарушающий контент. Проверьте.",
+    "fr": "L'IA a suspendu automatiquement un contenu en infraction. Veuillez vérifier.",
+    "de": "Die KI hat regelwidrige Inhalte automatisch gesperrt. Bitte prüfen."
+  },
+  "alarm.type.system": {
+    "ko": "시스템",
+    "en": "System",
+    "ja": "システム",
+    "zh": "系统",
+    "ru": "Система",
+    "fr": "Système",
+    "de": "System"
+  },
+  "alarm.type.account": {
+    "ko": "계정",
+    "en": "Account",
+    "ja": "アカウント",
+    "zh": "账户",
+    "ru": "Аккаунт",
+    "fr": "Compte",
+    "de": "Konto"
+  },
+  "alarm.type.admin": {
+    "ko": "관리자",
+    "en": "Admin",
+    "ja": "管理者",
+    "zh": "管理员",
+    "ru": "Администратор",
+    "fr": "Administrateur",
+    "de": "Administrator"
+  },
+  "alarm.type.comment": {
+    "ko": "댓글",
+    "en": "Comment",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комментарий",
+    "fr": "Commentaire",
+    "de": "Kommentar"
+  },
+  "alarm.type.reply": {
+    "ko": "답글",
+    "en": "Reply",
+    "ja": "返信",
+    "zh": "回复",
+    "ru": "Ответ",
+    "fr": "Réponse",
+    "de": "Antwort"
+  },
+  "alarm.type.report": {
+    "ko": "신고",
+    "en": "Report",
+    "ja": "通報",
+    "zh": "举报",
+    "ru": "Жалоба",
+    "fr": "Signalement",
+    "de": "Meldung"
+  },
+  "alarm.list.title": {
+    "ko": "알림",
+    "en": "Notifications",
+    "ja": "通知",
+    "zh": "通知",
+    "ru": "Уведомления",
+    "fr": "Notifications",
+    "de": "Benachrichtigungen"
+  },
+  "alarm.list.showAll": {
+    "ko": "전체 보기",
+    "en": "Show all",
+    "ja": "すべて表示",
+    "zh": "查看全部",
+    "ru": "Показать все",
+    "fr": "Tout afficher",
+    "de": "Alle anzeigen"
+  },
+  "alarm.list.viewAll": {
+    "ko": "전체 알림 보기",
+    "en": "View all notifications",
+    "ja": "すべての通知を見る",
+    "zh": "查看全部通知",
+    "ru": "Все уведомления",
+    "fr": "Voir toutes les notifications",
+    "de": "Alle Benachrichtigungen"
+  },
+  "alarm.list.unreadOnly": {
+    "ko": "안 읽음만",
+    "en": "Unread only",
+    "ja": "未読のみ",
+    "zh": "仅未读",
+    "ru": "Только непрочитанные",
+    "fr": "Non lus uniquement",
+    "de": "Nur ungelesene"
+  },
+  "alarm.list.markAll": {
+    "ko": "모두 읽음",
+    "en": "Mark all read",
+    "ja": "すべて既読",
+    "zh": "全部标为已读",
+    "ru": "Отметить все как прочитанные",
+    "fr": "Tout marquer comme lu",
+    "de": "Alle als gelesen markieren"
+  },
+  "alarm.list.empty": {
+    "ko": "알림이 없습니다.",
+    "en": "No notifications.",
+    "ja": "通知はありません。",
+    "zh": "暂无通知。",
+    "ru": "Нет уведомлений.",
+    "fr": "Aucune notification.",
+    "de": "Keine Benachrichtigungen."
+  },
+  "alarm.list.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "alarm.list.deleteFailed": {
+    "ko": "삭제에 실패했습니다.",
+    "en": "Failed to delete.",
+    "ja": "削除に失敗しました。",
+    "zh": "删除失败。",
+    "ru": "Не удалось удалить.",
+    "fr": "Échec de la suppression.",
+    "de": "Löschen fehlgeschlagen."
+  },
+  "alarm.list.markAllDone": {
+    "ko": "모두 읽음 처리했습니다.",
+    "en": "All marked as read.",
+    "ja": "すべて既読にしました。",
+    "zh": "已全部标为已读。",
+    "ru": "Все отмечены как прочитанные.",
+    "fr": "Tout a été marqué comme lu.",
+    "de": "Alle als gelesen markiert."
+  },
+  "alarm.list.markAllFailed": {
+    "ko": "처리에 실패했습니다.",
+    "en": "Operation failed.",
+    "ja": "処理に失敗しました。",
+    "zh": "操作失败。",
+    "ru": "Не удалось выполнить операцию.",
+    "fr": "L'opération a échoué.",
+    "de": "Vorgang fehlgeschlagen."
+  },
+  "alarm.prefs.title": {
+    "ko": "알림 설정",
+    "en": "Notification settings",
+    "ja": "通知設定",
+    "zh": "通知设置",
+    "ru": "Настройки уведомлений",
+    "fr": "Paramètres de notification",
+    "de": "Benachrichtigungseinstellungen"
+  },
+  "alarm.prefs.colType": {
+    "ko": "유형",
+    "en": "Type",
+    "ja": "種類",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "alarm.prefs.colInApp": {
+    "ko": "앱 내",
+    "en": "In-app",
+    "ja": "アプリ内",
+    "zh": "应用内",
+    "ru": "В приложении",
+    "fr": "Dans l'application",
+    "de": "In-App"
+  },
+  "alarm.prefs.colEmail": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Эл. почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "alarm.prefs.colPush": {
+    "ko": "푸시",
+    "en": "Push",
+    "ja": "プッシュ",
+    "zh": "推送",
+    "ru": "Push",
+    "fr": "Push",
+    "de": "Push"
+  },
+  "alarm.prefs.inAppAria": {
+    "ko": "{type} 앱 내 알림",
+    "en": "{type} in-app notification",
+    "ja": "{type} アプリ内通知",
+    "zh": "{type} 应用内通知",
+    "ru": "{type} — уведомление в приложении",
+    "fr": "Notification dans l'application {type}",
+    "de": "{type} In-App-Benachrichtigung"
+  },
+  "alarm.prefs.emailAria": {
+    "ko": "{type} 이메일 알림",
+    "en": "{type} email notification",
+    "ja": "{type} メール通知",
+    "zh": "{type} 邮件通知",
+    "ru": "{type} — уведомление по эл. почте",
+    "fr": "Notification par e-mail {type}",
+    "de": "{type} E-Mail-Benachrichtigung"
+  },
+  "alarm.prefs.pushAria": {
+    "ko": "{type} 푸시 알림",
+    "en": "{type} push notification",
+    "ja": "{type} プッシュ通知",
+    "zh": "{type} 推送通知",
+    "ru": "{type} — push-уведомление",
+    "fr": "Notification push {type}",
+    "de": "{type} Push-Benachrichtigung"
+  },
+  "alarm.prefs.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "alarm.prefs.saved": {
+    "ko": "저장했습니다.",
+    "en": "Saved.",
+    "ja": "保存しました。",
+    "zh": "已保存。",
+    "ru": "Сохранено.",
+    "fr": "Enregistré.",
+    "de": "Gespeichert."
+  },
+  "alarm.prefs.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "alarm.toast.newAlarm": {
+    "ko": "새 알림이 도착했어요",
+    "en": "You have a new notification",
+    "ja": "新しい通知が届きました",
+    "zh": "您有一条新通知",
+    "ru": "Новое уведомление",
+    "fr": "Vous avez une nouvelle notification",
+    "de": "Sie haben eine neue Benachrichtigung"
+  },
+  "alarm.push.title": {
+    "ko": "브라우저 푸시",
+    "en": "Browser push",
+    "ja": "ブラウザプッシュ",
+    "zh": "浏览器推送",
+    "ru": "Push-уведомления браузера",
+    "fr": "Notifications push du navigateur",
+    "de": "Browser-Push"
+  },
+  "alarm.push.description": {
+    "ko": "앱을 열지 않아도 새 알림 신호를 받을 수 있습니다. 알림 내용은 앱에서 안전하게 조회합니다.",
+    "en": "Receive new-notification signals while the app is closed. Details are loaded securely in the app.",
+    "ja": "アプリを閉じていても新着通知を受け取れます。詳細はアプリ内で安全に読み込みます。",
+    "zh": "应用关闭时也可接收新通知信号。详情将在应用中安全加载。",
+    "ru": "Получайте сигналы о новых уведомлениях при закрытом приложении. Подробности безопасно загружаются в приложении.",
+    "fr": "Recevez les signaux de nouvelles notifications lorsque l’application est fermée. Les détails sont chargés de façon sécurisée dans l’application.",
+    "de": "Erhalten Sie Signale für neue Benachrichtigungen, wenn die App geschlossen ist. Details werden sicher in der App geladen."
+  },
+  "alarm.push.enable": {
+    "ko": "푸시 켜기",
+    "en": "Enable push",
+    "ja": "プッシュを有効化",
+    "zh": "启用推送",
+    "ru": "Включить push",
+    "fr": "Activer les push",
+    "de": "Push aktivieren"
+  },
+  "alarm.push.disable": {
+    "ko": "푸시 끄기",
+    "en": "Disable push",
+    "ja": "プッシュを無効化",
+    "zh": "停用推送",
+    "ru": "Отключить push",
+    "fr": "Désactiver les push",
+    "de": "Push deaktivieren"
+  },
+  "alarm.push.enabled": {
+    "ko": "브라우저 푸시를 켰습니다.",
+    "en": "Browser push enabled.",
+    "ja": "ブラウザプッシュを有効にしました。",
+    "zh": "已启用浏览器推送。",
+    "ru": "Push-уведомления браузера включены.",
+    "fr": "Notifications push du navigateur activées.",
+    "de": "Browser-Push aktiviert."
+  },
+  "alarm.push.disabled": {
+    "ko": "브라우저 푸시를 껐습니다.",
+    "en": "Browser push disabled.",
+    "ja": "ブラウザプッシュを無効にしました。",
+    "zh": "已停用浏览器推送。",
+    "ru": "Push-уведомления браузера отключены.",
+    "fr": "Notifications push du navigateur désactivées.",
+    "de": "Browser-Push deaktiviert."
+  },
+  "alarm.push.failed": {
+    "ko": "브라우저 푸시 설정을 변경하지 못했습니다.",
+    "en": "Could not update browser push settings.",
+    "ja": "ブラウザプッシュ設定を変更できませんでした。",
+    "zh": "无法更新浏览器推送设置。",
+    "ru": "Не удалось изменить настройки push-уведомлений.",
+    "fr": "Impossible de modifier les paramètres push du navigateur.",
+    "de": "Browser-Push-Einstellungen konnten nicht geändert werden."
+  },
+  "alarm.push.unsupported": {
+    "ko": "이 브라우저는 푸시 알림을 지원하지 않습니다.",
+    "en": "This browser does not support push notifications.",
+    "ja": "このブラウザはプッシュ通知に対応していません。",
+    "zh": "此浏览器不支持推送通知。",
+    "ru": "Этот браузер не поддерживает push-уведомления.",
+    "fr": "Ce navigateur ne prend pas en charge les notifications push.",
+    "de": "Dieser Browser unterstützt keine Push-Benachrichtigungen."
+  },
+  "alarm.admin.pageDesc": {
+    "ko": "회원에게 시스템 알림을 보냅니다. 대상 선택 후 제목·본문을 작성하고 발송하세요.",
+    "en": "Send system notifications to members. Choose recipients, write the message, then send.",
+    "ja": "会員へシステム通知を送ります。対象を選び、件名・本文を書いて送信します。",
+    "zh": "向会员发送系统通知。选择收件人、填写标题与正文后发送。",
+    "ru": "Отправляйте системные уведомления участникам. Выберите получателей, напишите текст и отправьте.",
+    "fr": "Envoyez des notifications système aux membres. Choisissez les destinataires, rédigez, envoyez.",
+    "de": "Senden Sie Systembenachrichtigungen an Mitglieder. Empfänger wählen, Text verfassen, senden."
+  },
+  "alarm.admin.section.recipients": {
+    "ko": "대상",
+    "en": "Recipients",
+    "ja": "対象",
+    "zh": "收件人",
+    "ru": "Получатели",
+    "fr": "Destinataires",
+    "de": "Empfänger"
+  },
+  "alarm.admin.section.message": {
+    "ko": "메시지",
+    "en": "Message",
+    "ja": "メッセージ",
+    "zh": "消息",
+    "ru": "Сообщение",
+    "fr": "Message",
+    "de": "Nachricht"
+  },
+  "alarm.admin.section.progress": {
+    "ko": "발송 진행",
+    "en": "Delivery progress",
+    "ja": "送信進捗",
+    "zh": "发送进度",
+    "ru": "Прогресс отправки",
+    "fr": "Progression de l’envoi",
+    "de": "Versandfortschritt"
+  },
+  "alarm.admin.sendAll": {
+    "ko": "전체 활성 회원",
+    "en": "All active members",
+    "ja": "全アクティブ会員",
+    "zh": "全部活跃会员",
+    "ru": "Все активные участники",
+    "fr": "Tous les membres actifs",
+    "de": "Alle aktiven Mitglieder"
+  },
+  "alarm.admin.sendAllHint": {
+    "ko": "켜면 개별 ID 입력을 건너뛰고 활성 계정 전원에게 큐잉합니다.",
+    "en": "When on, skip individual IDs and queue for every active account.",
+    "ja": "ONにすると個別IDを省略し、全アクティブへキューします。",
+    "zh": "开启后跳过单独 ID，向所有活跃账号排队发送。",
+    "ru": "Если включено — без списка ID, в очередь для всех активных.",
+    "fr": "Si activé, ignore les ID individuels et met en file tous les comptes actifs.",
+    "de": "Wenn an: ohne Einzel-IDs, Warteschlange für alle aktiven Konten."
+  },
+  "alarm.admin.recipients.allBadge": {
+    "ko": "전체",
+    "en": "Everyone",
+    "ja": "全員",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tous",
+    "de": "Alle"
+  },
+  "alarm.admin.recipients.count": {
+    "ko": "{n}명",
+    "en": "{n} selected",
+    "ja": "{n}人",
+    "zh": "{n} 人",
+    "ru": "{n} чел.",
+    "fr": "{n} sélectionné(s)",
+    "de": "{n} ausgewählt"
+  },
+  "alarm.admin.titlePlaceholder": {
+    "ko": "예: 점검 안내",
+    "en": "e.g. Maintenance notice",
+    "ja": "例: メンテのお知らせ",
+    "zh": "例如：维护通知",
+    "ru": "напр. уведомление о работах",
+    "fr": "ex. maintenance",
+    "de": "z. B. Wartungshinweis"
+  },
+  "alarm.admin.bodyPlaceholder": {
+    "ko": "회원에게 보여줄 본문을 입력하세요",
+    "en": "Write the message members will see",
+    "ja": "会員に表示する本文を入力",
+    "zh": "输入会员将看到的正文",
+    "ru": "Текст, который увидят участники",
+    "fr": "Texte que verront les membres",
+    "de": "Text, den Mitglieder sehen"
+  },
+  "alarm.admin.linkPlaceholder": {
+    "ko": "/path 또는 https://…",
+    "en": "/path or https://…",
+    "ja": "/path または https://…",
+    "zh": "/path 或 https://…",
+    "ru": "/path или https://…",
+    "fr": "/path ou https://…",
+    "de": "/path oder https://…"
+  },
+  "alarm.admin.preview": {
+    "ko": "미리보기",
+    "en": "Preview",
+    "ja": "プレビュー",
+    "zh": "预览",
+    "ru": "Превью",
+    "fr": "Aperçu",
+    "de": "Vorschau"
+  },
+  "alarm.admin.previewEmptyTitle": {
+    "ko": "(제목)",
+    "en": "(Title)",
+    "ja": "(タイトル)",
+    "zh": "（标题）",
+    "ru": "(Заголовок)",
+    "fr": "(Titre)",
+    "de": "(Titel)"
+  },
+  "alarm.admin.previewEmptyBody": {
+    "ko": "본문이 여기에 표시됩니다",
+    "en": "Message body appears here",
+    "ja": "本文がここに表示されます",
+    "zh": "正文将显示在这里",
+    "ru": "Текст сообщения появится здесь",
+    "fr": "Le corps du message apparaît ici",
+    "de": "Nachrichtentext erscheint hier"
+  },
+  "alarm.admin.reset": {
+    "ko": "초기화",
+    "en": "Reset",
+    "ja": "リセット",
+    "zh": "重置",
+    "ru": "Сбросить",
+    "fr": "Réinitialiser",
+    "de": "Zurücksetzen"
+  },
+  "alarm.admin.footer.all": {
+    "ko": "전체 활성 회원에게 발송됩니다. 발송 후 진행 상태를 확인하세요.",
+    "en": "Will queue for all active members. Watch progress after send.",
+    "ja": "全アクティブ会員へキューします。送信後に進捗を確認してください。",
+    "zh": "将向全部活跃会员排队。发送后查看进度。",
+    "ru": "В очередь для всех активных. Следите за прогрессом после отправки.",
+    "fr": "Mise en file pour tous les membres actifs. Suivez la progression.",
+    "de": "Warteschlange für alle aktiven Mitglieder. Fortschritt nach dem Senden prüfen."
+  },
+  "alarm.admin.footer.selected": {
+    "ko": "선택 {n}명에게 발송됩니다.",
+    "en": "Will send to {n} selected user(s).",
+    "ja": "選択した{n}人へ送信します。",
+    "zh": "将发送给已选 {n} 人。",
+    "ru": "Отправка выбранным: {n}.",
+    "fr": "Envoi à {n} utilisateur(s) sélectionné(s).",
+    "de": "Versand an {n} ausgewählte Benutzer."
+  },
+  "alarm.admin.stat.requested": {
+    "ko": "요청",
+    "en": "Requested",
+    "ja": "要求",
+    "zh": "请求",
+    "ru": "Запрошено",
+    "fr": "Demandés",
+    "de": "Angefordert"
+  },
+  "alarm.admin.stat.processed": {
+    "ko": "처리",
+    "en": "Processed",
+    "ja": "処理",
+    "zh": "已处理",
+    "ru": "Обработано",
+    "fr": "Traités",
+    "de": "Verarbeitet"
+  },
+  "alarm.admin.stat.created": {
+    "ko": "생성",
+    "en": "Created",
+    "ja": "作成",
+    "zh": "已创建",
+    "ru": "Создано",
+    "fr": "Créés",
+    "de": "Erstellt"
+  },
+  "alarm.admin.stat.failed": {
+    "ko": "실패",
+    "en": "Failed",
+    "ja": "失敗",
+    "zh": "失败",
+    "ru": "Ошибки",
+    "fr": "Échecs",
+    "de": "Fehlgeschlagen"
+  },
+  "alarm.admin.status.pending": {
+    "ko": "대기 중",
+    "en": "Pending",
+    "ja": "待機中",
+    "zh": "等待中",
+    "ru": "В ожидании",
+    "fr": "En attente",
+    "de": "Ausstehend"
+  },
+  "alarm.admin.status.processing": {
+    "ko": "처리 중",
+    "en": "Processing",
+    "ja": "処理中",
+    "zh": "处理中",
+    "ru": "Обработка",
+    "fr": "En cours",
+    "de": "In Verarbeitung"
+  },
+  "alarm.admin.status.completed": {
+    "ko": "완료",
+    "en": "Completed",
+    "ja": "完了",
+    "zh": "完成",
+    "ru": "Готово",
+    "fr": "Terminé",
+    "de": "Abgeschlossen"
+  },
+  "alarm.admin.status.failed": {
+    "ko": "실패",
+    "en": "Failed",
+    "ja": "失敗",
+    "zh": "失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "alarm.admin.toast.queued": {
+    "ko": "발송 큐에 등록했습니다 (대상 약 {n}명)",
+    "en": "Queued for about {n} recipient(s)",
+    "ja": "送信キューに登録（約{n}人）",
+    "zh": "已加入发送队列（约 {n} 人）",
+    "ru": "В очереди, около {n} получателей",
+    "fr": "Mis en file pour environ {n} destinataire(s)",
+    "de": "In Warteschlange, ca. {n} Empfänger"
+  },
+  "alarm.admin.toast.done": {
+    "ko": "발송 완료 · 생성 {created}/{requested}",
+    "en": "Done · created {created}/{requested}",
+    "ja": "送信完了 · 作成 {created}/{requested}",
+    "zh": "发送完成 · 创建 {created}/{requested}",
+    "ru": "Готово · создано {created}/{requested}",
+    "fr": "Terminé · créés {created}/{requested}",
+    "de": "Fertig · erstellt {created}/{requested}"
+  },
+  "alarm.admin.error.tooMany": {
+    "ko": "한 번에 최대 {n}명까지 지정할 수 있습니다.",
+    "en": "You can specify at most {n} recipients at once.",
+    "ja": "一度に指定できるのは最大{n}人です。",
+    "zh": "一次最多指定 {n} 人。",
+    "ru": "За раз не больше {n} получателей.",
+    "fr": "Maximum {n} destinataires à la fois.",
+    "de": "Höchstens {n} Empfänger auf einmal."
+  },
+  "alarm.admin.tab.send": {
+    "ko": "발송",
+    "en": "Send",
+    "ja": "送信",
+    "zh": "发送",
+    "ru": "Отправка",
+    "fr": "Envoi",
+    "de": "Senden"
+  },
+  "alarm.admin.tab.history": {
+    "ko": "이력",
+    "en": "History",
+    "ja": "履歴",
+    "zh": "历史",
+    "ru": "История",
+    "fr": "Historique",
+    "de": "Verlauf"
+  },
+  "alarm.admin.history.title": {
+    "ko": "발송 이력",
+    "en": "Send history",
+    "ja": "送信履歴",
+    "zh": "发送历史",
+    "ru": "История отправок",
+    "fr": "Historique d'envoi",
+    "de": "Sendeverlauf"
+  },
+  "alarm.admin.history.total": {
+    "ko": "총 {n}건",
+    "en": "{n} total",
+    "ja": "全{n}件",
+    "zh": "共 {n} 条",
+    "ru": "Всего {n}",
+    "fr": "{n} au total",
+    "de": "{n} gesamt"
+  },
+  "alarm.admin.history.empty": {
+    "ko": "발송 이력이 없습니다.",
+    "en": "No sends yet.",
+    "ja": "送信履歴はありません。",
+    "zh": "暂无发送记录。",
+    "ru": "Пока нет отправок.",
+    "fr": "Aucun envoi pour l'instant.",
+    "de": "Noch keine Sendungen."
+  },
+  "alarm.admin.history.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Laden…"
+  },
+  "alarm.admin.history.back": {
+    "ko": "목록",
+    "en": "Back",
+    "ja": "一覧",
+    "zh": "返回",
+    "ru": "Назад",
+    "fr": "Retour",
+    "de": "Zurück"
+  },
+  "alarm.admin.history.notFound": {
+    "ko": "방송을 찾을 수 없습니다.",
+    "en": "Broadcast not found.",
+    "ja": "配信が見つかりません。",
+    "zh": "未找到广播。",
+    "ru": "Рассылка не найдена.",
+    "fr": "Diffusion introuvable.",
+    "de": "Broadcast nicht gefunden."
+  },
+  "alarm.admin.history.recipients": {
+    "ko": "수신자",
+    "en": "Recipients",
+    "ja": "受信者",
+    "zh": "收件人",
+    "ru": "Получатели",
+    "fr": "Destinataires",
+    "de": "Empfänger"
+  },
+  "alarm.admin.history.recipientCount": {
+    "ko": "{n}명",
+    "en": "{n}",
+    "ja": "{n}人",
+    "zh": "{n} 人",
+    "ru": "{n}",
+    "fr": "{n}",
+    "de": "{n}"
+  },
+  "alarm.admin.history.emptyRecipients": {
+    "ko": "수신자가 없습니다.",
+    "en": "No recipients.",
+    "ja": "受信者がいません。",
+    "zh": "无收件人。",
+    "ru": "Нет получателей.",
+    "fr": "Aucun destinataire.",
+    "de": "Keine Empfänger."
+  },
+  "alarm.admin.history.userId": {
+    "ko": "사용자",
+    "en": "User",
+    "ja": "ユーザー",
+    "zh": "用户",
+    "ru": "Пользователь",
+    "fr": "Utilisateur",
+    "de": "Benutzer"
+  },
+  "alarm.admin.history.delivery": {
+    "ko": "전달",
+    "en": "Delivery",
+    "ja": "配信",
+    "zh": "投递",
+    "ru": "Доставка",
+    "fr": "Livraison",
+    "de": "Zustellung"
+  },
+  "alarm.admin.history.processedAt": {
+    "ko": "처리 시각",
+    "en": "Processed",
+    "ja": "処理時刻",
+    "zh": "处理时间",
+    "ru": "Обработано",
+    "fr": "Traité",
+    "de": "Verarbeitet"
+  },
+  "alarm.admin.history.error": {
+    "ko": "오류",
+    "en": "Error",
+    "ja": "エラー",
+    "zh": "错误",
+    "ru": "Ошибка",
+    "fr": "Erreur",
+    "de": "Fehler"
+  },
+  "alarm.admin.history.colTitle": {
+    "ko": "제목",
+    "en": "Title",
+    "ja": "タイトル",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Titel"
+  },
+  "alarm.admin.history.colStatus": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "alarm.admin.history.colWhen": {
+    "ko": "시각",
+    "en": "When",
+    "ja": "日時",
+    "zh": "时间",
+    "ru": "Когда",
+    "fr": "Quand",
+    "de": "Wann"
+  },
+  "alarm.admin.history.read": {
+    "ko": "읽음",
+    "en": "Read",
+    "ja": "既読",
+    "zh": "已读",
+    "ru": "Прочитано",
+    "fr": "Lu",
+    "de": "Gelesen"
+  },
+  "alarm.admin.history.readYes": {
+    "ko": "읽음",
+    "en": "Read",
+    "ja": "既読",
+    "zh": "已读",
+    "ru": "Да",
+    "fr": "Lu",
+    "de": "Ja"
+  },
+  "alarm.admin.history.readNo": {
+    "ko": "안 읽음",
+    "en": "Unread",
+    "ja": "未読",
+    "zh": "未读",
+    "ru": "Нет",
+    "fr": "Non lu",
+    "de": "Ungelesen"
+  },
+  "alarm.admin.history.readNa": {
+    "ko": "없음",
+    "en": "N/A",
+    "ja": "なし",
+    "zh": "无",
+    "ru": "н/д",
+    "fr": "N/A",
+    "de": "k. A."
+  },
+  "alarm.list.unread": {
+    "ko": "읽지 않음",
+    "en": "Unread",
+    "ja": "未読",
+    "zh": "未读",
+    "ru": "Не прочитано",
+    "fr": "Non lu",
+    "de": "Ungelesen"
+  },
+  "alarm.list.deleteConfirm": {
+    "ko": "이 알림을 삭제할까요?",
+    "en": "Delete this notification?",
+    "ja": "この通知を削除しますか？",
+    "zh": "要删除此通知吗？",
+    "ru": "Удалить это уведомление?",
+    "fr": "Supprimer cette notification ?",
+    "de": "Diese Benachrichtigung löschen?"
+  }
+}

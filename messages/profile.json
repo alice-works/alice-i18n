@@ -1,0 +1,821 @@
+{
+  "profile.title": {
+    "ko": "프로필",
+    "en": "Profile",
+    "ja": "プロフィール",
+    "zh": "个人资料",
+    "ru": "Профиль",
+    "fr": "Profil",
+    "de": "Profil"
+  },
+  "profile.defaultName": {
+    "ko": "사용자",
+    "en": "User",
+    "ja": "ユーザー",
+    "zh": "用户",
+    "ru": "Пользователь",
+    "fr": "Utilisateur",
+    "de": "Benutzer"
+  },
+  "profile.tab.account": {
+    "ko": "계정",
+    "en": "Account",
+    "ja": "アカウント",
+    "zh": "账户",
+    "ru": "Аккаунт",
+    "fr": "Compte",
+    "de": "Konto"
+  },
+  "profile.tab.security": {
+    "ko": "보안",
+    "en": "Security",
+    "ja": "セキュリティ",
+    "zh": "安全",
+    "ru": "Безопасность",
+    "fr": "Sécurité",
+    "de": "Sicherheit"
+  },
+  "profile.avatar.alt": {
+    "ko": "프로필 사진",
+    "en": "Profile picture",
+    "ja": "プロフィール写真",
+    "zh": "头像",
+    "ru": "Фото профиля",
+    "fr": "Photo de profil",
+    "de": "Profilbild"
+  },
+  "profile.avatar.change": {
+    "ko": "프로필 사진 변경",
+    "en": "Change profile picture",
+    "ja": "プロフィール写真を変更",
+    "zh": "更换头像",
+    "ru": "Изменить фото профиля",
+    "fr": "Changer la photo de profil",
+    "de": "Profilbild ändern"
+  },
+  "profile.avatar.invalidType": {
+    "ko": "JPEG·PNG·WebP·GIF 이미지만 업로드할 수 있습니다.",
+    "en": "Only JPEG, PNG, WebP, and GIF images can be uploaded.",
+    "ja": "JPEG・PNG・WebP・GIF 画像のみアップロードできます。",
+    "zh": "仅可上传 JPEG、PNG、WebP、GIF 图片。",
+    "ru": "Можно загружать только изображения JPEG, PNG, WebP и GIF.",
+    "fr": "Seules les images JPEG, PNG, WebP et GIF peuvent être téléchargées.",
+    "de": "Es können nur JPEG-, PNG-, WebP- und GIF-Bilder hochgeladen werden."
+  },
+  "profile.avatar.tooLarge": {
+    "ko": "5MB 이하의 이미지만 업로드할 수 있습니다.",
+    "en": "Only images up to 5 MB can be uploaded.",
+    "ja": "5MB 以下の画像のみアップロードできます。",
+    "zh": "仅可上传 5MB 以下的图片。",
+    "ru": "Можно загружать только изображения размером до 5 МБ.",
+    "fr": "Seules les images de 5 Mo maximum peuvent être téléchargées.",
+    "de": "Es können nur Bilder bis zu 5 MB hochgeladen werden."
+  },
+  "profile.avatar.uploaded": {
+    "ko": "프로필 사진이 변경되었습니다.",
+    "en": "Your profile picture has been updated.",
+    "ja": "プロフィール写真を変更しました。",
+    "zh": "头像已更新。",
+    "ru": "Фото профиля обновлено.",
+    "fr": "Votre photo de profil a été mise à jour.",
+    "de": "Ihr Profilbild wurde aktualisiert."
+  },
+  "profile.avatar.uploadFailed": {
+    "ko": "사진 업로드에 실패했습니다.",
+    "en": "Failed to upload the picture.",
+    "ja": "写真のアップロードに失敗しました。",
+    "zh": "图片上传失败。",
+    "ru": "Не удалось загрузить фото.",
+    "fr": "Échec du téléchargement de la photo.",
+    "de": "Foto konnte nicht hochgeladen werden."
+  },
+  "profile.loginType.kakao": {
+    "ko": "카카오",
+    "en": "Kakao",
+    "ja": "カカオ",
+    "zh": "Kakao",
+    "ru": "Kakao",
+    "fr": "Kakao",
+    "de": "Kakao"
+  },
+  "profile.loginType.google": {
+    "ko": "구글",
+    "en": "Google",
+    "ja": "Google",
+    "zh": "Google",
+    "ru": "Google",
+    "fr": "Google",
+    "de": "Google"
+  },
+  "profile.loginType.naver": {
+    "ko": "네이버",
+    "en": "Naver",
+    "ja": "Naver",
+    "zh": "Naver",
+    "ru": "Naver",
+    "fr": "Naver",
+    "de": "Naver"
+  },
+  "profile.loginType.apple": {
+    "ko": "애플",
+    "en": "Apple",
+    "ja": "Apple",
+    "zh": "Apple",
+    "ru": "Apple",
+    "fr": "Apple",
+    "de": "Apple"
+  },
+  "profile.loginType.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "profile.gender.none": {
+    "ko": "선택 안 함",
+    "en": "Not selected",
+    "ja": "選択しない",
+    "zh": "不选择",
+    "ru": "Не выбрано",
+    "fr": "Non spécifié",
+    "de": "Keine Angabe"
+  },
+  "profile.gender.male": {
+    "ko": "남성",
+    "en": "Male",
+    "ja": "男性",
+    "zh": "男",
+    "ru": "Мужской",
+    "fr": "Homme",
+    "de": "Männlich"
+  },
+  "profile.gender.female": {
+    "ko": "여성",
+    "en": "Female",
+    "ja": "女性",
+    "zh": "女",
+    "ru": "Женский",
+    "fr": "Femme",
+    "de": "Weiblich"
+  },
+  "profile.gender.other": {
+    "ko": "기타",
+    "en": "Other",
+    "ja": "その他",
+    "zh": "其他",
+    "ru": "Другой",
+    "fr": "Autre",
+    "de": "Andere"
+  },
+  "profile.field.nickname": {
+    "ko": "닉네임",
+    "en": "Nickname",
+    "ja": "ニックネーム",
+    "zh": "昵称",
+    "ru": "Псевдоним",
+    "fr": "Pseudo",
+    "de": "Spitzname"
+  },
+  "profile.field.handle": {
+    "ko": "아이디",
+    "en": "Username",
+    "ja": "ユーザーID",
+    "zh": "用户名",
+    "ru": "Имя пользователя",
+    "fr": "Nom d’utilisateur",
+    "de": "Benutzername"
+  },
+  "profile.handle.invalid": {
+    "ko": "아이디는 영문 소문자, 숫자, 밑줄, 마침표로 3~30자여야 합니다.",
+    "en": "Use 3–30 lowercase letters, numbers, underscores, or dots.",
+    "ja": "3～30文字の英小文字、数字、アンダースコア、ピリオドを使用してください。",
+    "zh": "请输入3到30位小写字母、数字、下划线或点。",
+    "ru": "Используйте 3–30 строчных букв, цифр, подчёркиваний или точек.",
+    "fr": "Utilisez 3 à 30 lettres minuscules, chiffres, tirets bas ou points.",
+    "de": "Verwende 3–30 Kleinbuchstaben, Zahlen, Unterstriche oder Punkte."
+  },
+  "profile.handle.taken": {
+    "ko": "이미 사용 중인 아이디입니다.",
+    "en": "This username is already taken.",
+    "ja": "このユーザーIDは既に使用されています。",
+    "zh": "该用户名已被使用。",
+    "ru": "Это имя пользователя уже занято.",
+    "fr": "Ce nom d’utilisateur est déjà utilisé.",
+    "de": "Dieser Benutzername ist bereits vergeben."
+  },
+  "profile.handle.cooldown": {
+    "ko": "아이디는 변경 후 30일 동안 다시 변경할 수 없습니다.",
+    "en": "You can change your username again after 30 days.",
+    "ja": "ユーザーIDは変更後30日間再変更できません。",
+    "zh": "用户名更改后30天内不能再次更改。",
+    "ru": "Имя пользователя можно снова изменить через 30 дней.",
+    "fr": "Vous pourrez modifier votre nom d’utilisateur après 30 jours.",
+    "de": "Du kannst deinen Benutzernamen nach 30 Tagen erneut ändern."
+  },
+  "profile.field.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "profile.field.loginMethod": {
+    "ko": "로그인 방식",
+    "en": "Login method",
+    "ja": "ログイン方法",
+    "zh": "登录方式",
+    "ru": "Способ входа",
+    "fr": "Méthode de connexion",
+    "de": "Anmeldemethode"
+  },
+  "profile.field.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "姓名",
+    "ru": "Имя",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "profile.field.gender": {
+    "ko": "성별",
+    "en": "Gender",
+    "ja": "性別",
+    "zh": "性别",
+    "ru": "Пол",
+    "fr": "Genre",
+    "de": "Geschlecht"
+  },
+  "profile.field.birthDate": {
+    "ko": "생년월일",
+    "en": "Date of birth",
+    "ja": "生年月日",
+    "zh": "出生日期",
+    "ru": "Дата рождения",
+    "fr": "Date de naissance",
+    "de": "Geburtsdatum"
+  },
+  "profile.field.phone": {
+    "ko": "전화번호",
+    "en": "Phone number",
+    "ja": "電話番号",
+    "zh": "电话号码",
+    "ru": "Номер телефона",
+    "fr": "Numéro de téléphone",
+    "de": "Telefonnummer"
+  },
+  "profile.row.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "profile.row.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "profile.row.edit": {
+    "ko": "{label} 수정",
+    "en": "Edit {label}",
+    "ja": "{label}を編集",
+    "zh": "编辑{label}",
+    "ru": "Изменить: {label}",
+    "fr": "Modifier {label}",
+    "de": "{label} bearbeiten"
+  },
+  "profile.nickname.required": {
+    "ko": "닉네임을 입력하세요.",
+    "en": "Please enter a nickname.",
+    "ja": "ニックネームを入力してください。",
+    "zh": "请输入昵称。",
+    "ru": "Введите псевдоним.",
+    "fr": "Veuillez saisir un pseudo.",
+    "de": "Bitte geben Sie einen Spitznamen ein."
+  },
+  "profile.nickname.tooLong": {
+    "ko": "최대 30자까지 가능합니다.",
+    "en": "Up to 30 characters allowed.",
+    "ja": "最大30文字まで入力できます。",
+    "zh": "最多可输入30个字符。",
+    "ru": "Допускается не более 30 символов.",
+    "fr": "30 caractères maximum.",
+    "de": "Maximal 30 Zeichen zulässig."
+  },
+  "profile.nickname.taken": {
+    "ko": "이미 사용 중인 닉네임입니다.",
+    "en": "This nickname is already taken.",
+    "ja": "このニックネームは既に使用されています。",
+    "zh": "该昵称已被使用。",
+    "ru": "Этот псевдоним уже занят.",
+    "fr": "Ce pseudo est déjà utilisé.",
+    "de": "Dieser Spitzname ist bereits vergeben."
+  },
+  "profile.phone.placeholder": {
+    "ko": "010-0000-0000",
+    "en": "010-0000-0000",
+    "ja": "010-0000-0000",
+    "zh": "010-0000-0000",
+    "ru": "010-0000-0000",
+    "fr": "010-0000-0000",
+    "de": "010-0000-0000"
+  },
+  "profile.password.title": {
+    "ko": "비밀번호",
+    "en": "Password",
+    "ja": "パスワード",
+    "zh": "密码",
+    "ru": "Пароль",
+    "fr": "Mot de passe",
+    "de": "Passwort"
+  },
+  "profile.password.subtitle": {
+    "ko": "주기적으로 변경하면 계정이 더 안전합니다.",
+    "en": "Changing it regularly keeps your account safer.",
+    "ja": "定期的に変更するとアカウントがより安全になります。",
+    "zh": "定期更改可让账户更安全。",
+    "ru": "Регулярная смена делает ваш аккаунт безопаснее.",
+    "fr": "Le changer régulièrement rend votre compte plus sûr.",
+    "de": "Regelmäßiges Ändern macht Ihr Konto sicherer."
+  },
+  "profile.password.current": {
+    "ko": "현재 비밀번호",
+    "en": "Current password",
+    "ja": "現在のパスワード",
+    "zh": "当前密码",
+    "ru": "Текущий пароль",
+    "fr": "Mot de passe actuel",
+    "de": "Aktuelles Passwort"
+  },
+  "profile.password.new": {
+    "ko": "새 비밀번호",
+    "en": "New password",
+    "ja": "新しいパスワード",
+    "zh": "新密码",
+    "ru": "Новый пароль",
+    "fr": "Nouveau mot de passe",
+    "de": "Neues Passwort"
+  },
+  "profile.password.confirm": {
+    "ko": "새 비밀번호 확인",
+    "en": "Confirm new password",
+    "ja": "新しいパスワードの確認",
+    "zh": "确认新密码",
+    "ru": "Подтвердите новый пароль",
+    "fr": "Confirmer le nouveau mot de passe",
+    "de": "Neues Passwort bestätigen"
+  },
+  "profile.password.submit": {
+    "ko": "비밀번호 변경",
+    "en": "Change password",
+    "ja": "パスワードを変更",
+    "zh": "修改密码",
+    "ru": "Изменить пароль",
+    "fr": "Changer le mot de passe",
+    "de": "Passwort ändern"
+  },
+  "profile.password.submitting": {
+    "ko": "변경 중…",
+    "en": "Changing…",
+    "ja": "変更中…",
+    "zh": "修改中…",
+    "ru": "Изменение…",
+    "fr": "Modification…",
+    "de": "Wird geändert…"
+  },
+  "profile.password.changed": {
+    "ko": "비밀번호가 변경되었습니다.",
+    "en": "Your password has been changed.",
+    "ja": "パスワードを変更しました。",
+    "zh": "密码已修改。",
+    "ru": "Ваш пароль изменён.",
+    "fr": "Votre mot de passe a été modifié.",
+    "de": "Ihr Passwort wurde geändert."
+  },
+  "profile.password.mismatch": {
+    "ko": "새 비밀번호가 일치하지 않습니다.",
+    "en": "The new passwords do not match.",
+    "ja": "新しいパスワードが一致しません。",
+    "zh": "两次输入的新密码不一致。",
+    "ru": "Новые пароли не совпадают.",
+    "fr": "Les nouveaux mots de passe ne correspondent pas.",
+    "de": "Die neuen Passwörter stimmen nicht überein."
+  },
+  "profile.password.unavailable": {
+    "ko": "소셜 로그인 계정은 비밀번호가 없어 변경할 수 없습니다.",
+    "en": "Social login accounts have no password and cannot change it.",
+    "ja": "ソーシャルログインのアカウントはパスワードがないため変更できません。",
+    "zh": "社交登录账户没有密码，无法修改。",
+    "ru": "У аккаунтов через соцсети нет пароля, поэтому изменить его нельзя.",
+    "fr": "Les comptes de connexion sociale n'ont pas de mot de passe et ne peuvent pas le modifier.",
+    "de": "Konten mit Social Login haben kein Passwort und können es nicht ändern."
+  },
+  "profile.password.err.wrong": {
+    "ko": "현재 비밀번호가 올바르지 않습니다.",
+    "en": "The current password is incorrect.",
+    "ja": "現在のパスワードが正しくありません。",
+    "zh": "当前密码不正确。",
+    "ru": "Текущий пароль неверен.",
+    "fr": "Le mot de passe actuel est incorrect.",
+    "de": "Das aktuelle Passwort ist falsch."
+  },
+  "profile.password.err.weak": {
+    "ko": "비밀번호는 영문 대/소문자, 숫자, 특수문자를 포함해 8자 이상이어야 합니다.",
+    "en": "The password must be at least 8 characters, including uppercase and lowercase letters, numbers, and special characters.",
+    "ja": "パスワードは大文字・小文字の英字、数字、特殊文字を含む8文字以上である必要があります。",
+    "zh": "密码必须至少包含8个字符，且需含大小写字母、数字和特殊字符。",
+    "ru": "Пароль должен содержать не менее 8 символов, включая заглавные и строчные буквы, цифры и специальные символы.",
+    "fr": "Le mot de passe doit comporter au moins 8 caractères, dont des lettres majuscules et minuscules, des chiffres et des caractères spéciaux.",
+    "de": "Das Passwort muss mindestens 8 Zeichen lang sein und Groß- und Kleinbuchstaben, Zahlen sowie Sonderzeichen enthalten."
+  },
+  "profile.password.err.same": {
+    "ko": "현재 비밀번호와 다른 비밀번호로 설정하세요.",
+    "en": "Please choose a password different from the current one.",
+    "ja": "現在のパスワードとは異なるパスワードを設定してください。",
+    "zh": "请设置与当前密码不同的密码。",
+    "ru": "Выберите пароль, отличный от текущего.",
+    "fr": "Veuillez choisir un mot de passe différent de l'actuel.",
+    "de": "Bitte wählen Sie ein anderes als das aktuelle Passwort."
+  },
+  "profile.password.err.notSet": {
+    "ko": "소셜 로그인 계정은 비밀번호 변경을 사용할 수 없습니다.",
+    "en": "Social login accounts cannot change their password.",
+    "ja": "ソーシャルログインのアカウントはパスワード変更を利用できません。",
+    "zh": "社交登录账户无法修改密码。",
+    "ru": "Аккаунты через соцсети не могут изменить пароль.",
+    "fr": "Les comptes de connexion sociale ne peuvent pas changer leur mot de passe.",
+    "de": "Konten mit Social Login können ihr Passwort nicht ändern."
+  },
+  "profile.password.err.invalidCurrent": {
+    "ko": "현재 비밀번호를 입력하세요.",
+    "en": "Please enter your current password.",
+    "ja": "現在のパスワードを入力してください。",
+    "zh": "请输入当前密码。",
+    "ru": "Введите текущий пароль.",
+    "fr": "Veuillez saisir votre mot de passe actuel.",
+    "de": "Bitte geben Sie Ihr aktuelles Passwort ein."
+  },
+  "profile.twoFactor.title": {
+    "ko": "2단계 인증",
+    "en": "Two-factor authentication",
+    "ja": "2段階認証",
+    "zh": "两步验证",
+    "ru": "Двухфакторная аутентификация",
+    "fr": "Authentification à deux facteurs",
+    "de": "Zwei-Faktor-Authentifizierung"
+  },
+  "profile.twoFactor.on": {
+    "ko": "사용 중",
+    "en": "On",
+    "ja": "有効",
+    "zh": "已启用",
+    "ru": "Включено",
+    "fr": "Activée",
+    "de": "Aktiv"
+  },
+  "profile.twoFactor.off": {
+    "ko": "사용 안 함",
+    "en": "Off",
+    "ja": "無効",
+    "zh": "未启用",
+    "ru": "Выключено",
+    "fr": "Désactivée",
+    "de": "Inaktiv"
+  },
+  "profile.twoFactor.subtitle": {
+    "ko": "인증 앱 코드로 로그인을 한 번 더 보호합니다.",
+    "en": "Add an extra layer of login protection with an authenticator app code.",
+    "ja": "認証アプリのコードでログインをさらに保護します。",
+    "zh": "使用验证器应用的代码为登录再添一层保护。",
+    "ru": "Дополнительная защита входа с помощью кода из приложения-аутентификатора.",
+    "fr": "Protégez davantage votre connexion avec un code d'application d'authentification.",
+    "de": "Schützen Sie Ihre Anmeldung zusätzlich mit einem Code aus einer Authenticator-App."
+  },
+  "profile.twoFactor.preparing": {
+    "ko": "준비 중…",
+    "en": "Preparing…",
+    "ja": "準備中…",
+    "zh": "准备中…",
+    "ru": "Подготовка…",
+    "fr": "Préparation…",
+    "de": "Wird vorbereitet…"
+  },
+  "profile.twoFactor.turnOn": {
+    "ko": "켜기",
+    "en": "Turn on",
+    "ja": "オンにする",
+    "zh": "开启",
+    "ru": "Включить",
+    "fr": "Activer",
+    "de": "Aktivieren"
+  },
+  "profile.twoFactor.turnOff": {
+    "ko": "끄기",
+    "en": "Turn off",
+    "ja": "オフにする",
+    "zh": "关闭",
+    "ru": "Выключить",
+    "fr": "Désactiver",
+    "de": "Deaktivieren"
+  },
+  "profile.twoFactor.setupHint": {
+    "ko": "인증 앱(Google Authenticator 등)으로 QR을 스캔한 뒤 표시되는 6자리 코드를 입력하세요.",
+    "en": "Scan the QR code with an authenticator app (such as Google Authenticator), then enter the 6-digit code shown.",
+    "ja": "認証アプリ（Google Authenticator など）でQRコードをスキャンし、表示される6桁のコードを入力してください。",
+    "zh": "使用验证器应用（如 Google Authenticator）扫描二维码，然后输入显示的6位数字代码。",
+    "ru": "Отсканируйте QR-код приложением-аутентификатором (например, Google Authenticator) и введите показанный 6-значный код.",
+    "fr": "Scannez le code QR avec une application d'authentification (comme Google Authenticator), puis saisissez le code à 6 chiffres affiché.",
+    "de": "Scannen Sie den QR-Code mit einer Authenticator-App (z. B. Google Authenticator) und geben Sie den angezeigten 6-stelligen Code ein."
+  },
+  "profile.twoFactor.qrAlt": {
+    "ko": "2FA QR 코드",
+    "en": "2FA QR code",
+    "ja": "2FA QRコード",
+    "zh": "2FA 二维码",
+    "ru": "QR-код 2FA",
+    "fr": "Code QR 2FA",
+    "de": "2FA-QR-Code"
+  },
+  "profile.twoFactor.verifying": {
+    "ko": "확인 중…",
+    "en": "Verifying…",
+    "ja": "確認中…",
+    "zh": "验证中…",
+    "ru": "Проверка…",
+    "fr": "Vérification…",
+    "de": "Wird überprüft…"
+  },
+  "profile.twoFactor.enable": {
+    "ko": "활성화",
+    "en": "Enable",
+    "ja": "有効化",
+    "zh": "启用",
+    "ru": "Включить",
+    "fr": "Activer",
+    "de": "Aktivieren"
+  },
+  "profile.twoFactor.disableHint": {
+    "ko": "끄려면 인증 앱의 현재 6자리 코드를 입력하세요.",
+    "en": "To turn it off, enter the current 6-digit code from your authenticator app.",
+    "ja": "オフにするには、認証アプリの現在の6桁のコードを入力してください。",
+    "zh": "如需关闭，请输入验证器应用中当前的6位数字代码。",
+    "ru": "Чтобы выключить, введите текущий 6-значный код из приложения-аутентификатора.",
+    "fr": "Pour la désactiver, saisissez le code à 6 chiffres actuel de votre application d'authentification.",
+    "de": "Um sie zu deaktivieren, geben Sie den aktuellen 6-stelligen Code aus Ihrer Authenticator-App ein."
+  },
+  "profile.twoFactor.disable": {
+    "ko": "2단계 인증 끄기",
+    "en": "Turn off two-factor authentication",
+    "ja": "2段階認証をオフにする",
+    "zh": "关闭两步验证",
+    "ru": "Выключить двухфакторную аутентификацию",
+    "fr": "Désactiver l'authentification à deux facteurs",
+    "de": "Zwei-Faktor-Authentifizierung deaktivieren"
+  },
+  "profile.sessions.title": {
+    "ko": "활성 세션",
+    "en": "Active sessions",
+    "ja": "アクティブなセッション",
+    "zh": "活动会话",
+    "ru": "Активные сеансы",
+    "fr": "Sessions actives",
+    "de": "Aktive Sitzungen"
+  },
+  "profile.sessions.subtitle": {
+    "ko": "현재 계정에 로그인된 기기를 확인하고 로그아웃할 수 있습니다.",
+    "en": "Review devices currently signed in to your account and sign them out.",
+    "ja": "現在このアカウントにログインしている端末を確認し、ログアウトできます。",
+    "zh": "查看当前已登录此账户的设备并将其退出登录。",
+    "ru": "Просматривайте устройства, на которых выполнен вход в аккаунт, и завершайте сеансы.",
+    "fr": "Consultez les appareils actuellement connectés à votre compte et déconnectez-les.",
+    "de": "Überprüfen Sie derzeit angemeldete Geräte Ihres Kontos und melden Sie diese ab."
+  },
+  "profile.sessions.empty": {
+    "ko": "활성 세션이 없습니다.",
+    "en": "No active sessions.",
+    "ja": "アクティブなセッションはありません。",
+    "zh": "暂无活动会话。",
+    "ru": "Нет активных сеансов.",
+    "fr": "Aucune session active.",
+    "de": "Keine aktiven Sitzungen."
+  },
+  "profile.sessions.loadFailed": {
+    "ko": "활성 세션 목록을 불러오지 못했습니다.",
+    "en": "Failed to load active sessions.",
+    "ja": "アクティブなセッション一覧を読み込めませんでした。",
+    "zh": "无法加载活动会话列表。",
+    "ru": "Не удалось загрузить список активных сеансов.",
+    "fr": "Impossible de charger la liste des sessions actives.",
+    "de": "Aktive Sitzungen konnten nicht geladen werden."
+  },
+  "profile.sessions.current": {
+    "ko": "현재 세션",
+    "en": "Current session",
+    "ja": "現在のセッション",
+    "zh": "当前会话",
+    "ru": "Текущий сеанс",
+    "fr": "Session actuelle",
+    "de": "Aktuelle Sitzung"
+  },
+  "profile.sessions.channelWeb": {
+    "ko": "웹",
+    "en": "Web",
+    "ja": "ウェブ",
+    "zh": "网页",
+    "ru": "Веб",
+    "fr": "Web",
+    "de": "Web"
+  },
+  "profile.sessions.channelApp": {
+    "ko": "앱",
+    "en": "App",
+    "ja": "アプリ",
+    "zh": "应用",
+    "ru": "Приложение",
+    "fr": "Application",
+    "de": "App"
+  },
+  "profile.sessions.unknownDevice": {
+    "ko": "알 수 없는 기기",
+    "en": "Unknown device",
+    "ja": "不明な端末",
+    "zh": "未知设备",
+    "ru": "Неизвестное устройство",
+    "fr": "Appareil inconnu",
+    "de": "Unbekanntes Gerät"
+  },
+  "profile.sessions.lastActive": {
+    "ko": "최근 활동: {time}",
+    "en": "Last active: {time}",
+    "ja": "最終利用: {time}",
+    "zh": "最近活动：{time}",
+    "ru": "Последняя активность: {time}",
+    "fr": "Dernière activité : {time}",
+    "de": "Zuletzt aktiv: {time}"
+  },
+  "profile.sessions.revoke": {
+    "ko": "로그아웃",
+    "en": "Sign out",
+    "ja": "ログアウト",
+    "zh": "退出登录",
+    "ru": "Завершить сеанс",
+    "fr": "Déconnecter",
+    "de": "Abmelden"
+  },
+  "profile.sessions.signOutCurrent": {
+    "ko": "이 기기 로그아웃",
+    "en": "Sign out here",
+    "ja": "この端末からログアウト",
+    "zh": "退出此设备",
+    "ru": "Выйти на этом устройстве",
+    "fr": "Se déconnecter ici",
+    "de": "Hier abmelden"
+  },
+  "profile.sessions.confirmTitle": {
+    "ko": "이 기기에서 로그아웃할까요?",
+    "en": "Sign out of this device?",
+    "ja": "この端末からログアウトしますか？",
+    "zh": "确定要退出此设备吗？",
+    "ru": "Завершить сеанс на этом устройстве?",
+    "fr": "Déconnecter cet appareil ?",
+    "de": "Dieses Gerät abmelden?"
+  },
+  "profile.sessions.confirmDesc": {
+    "ko": "{device} 기기가 즉시 로그아웃되며 다시 로그인해야 합니다.",
+    "en": "{device} will be signed out immediately and will need to sign in again.",
+    "ja": "{device} は直ちにログアウトされ、再度ログインが必要になります。",
+    "zh": "{device} 将立即退出登录，之后需要重新登录。",
+    "ru": "Сеанс на устройстве {device} будет немедленно завершён, потребуется повторный вход.",
+    "fr": "{device} sera immédiatement déconnecté et devra se reconnecter.",
+    "de": "{device} wird sofort abgemeldet und muss sich erneut anmelden."
+  },
+  "profile.sessions.confirmSelfTitle": {
+    "ko": "현재 세션에서 로그아웃할까요?",
+    "en": "Sign out of your current session?",
+    "ja": "現在のセッションからログアウトしますか？",
+    "zh": "确定要退出当前会话吗？",
+    "ru": "Выйти из текущего сеанса?",
+    "fr": "Se déconnecter de la session actuelle ?",
+    "de": "Von der aktuellen Sitzung abmelden?"
+  },
+  "profile.sessions.confirmSelfDesc": {
+    "ko": "이 브라우저에서 로그아웃되고 로그인 화면으로 이동합니다.",
+    "en": "You will be signed out of this browser and redirected to the sign-in page.",
+    "ja": "このブラウザからログアウトされ、ログイン画面へ移動します。",
+    "zh": "您将在当前浏览器中退出登录，并跳转至登录页面。",
+    "ru": "Вы выйдете из аккаунта в этом браузере и перейдёте на страницу входа.",
+    "fr": "Vous serez déconnecté de ce navigateur et redirigé vers la page de connexion.",
+    "de": "Sie werden in diesem Browser abgemeldet und zur Anmeldeseite weitergeleitet."
+  },
+  "profile.sessions.revoked": {
+    "ko": "선택한 세션이 로그아웃되었습니다.",
+    "en": "The session has been signed out.",
+    "ja": "選択したセッションをログアウトしました。",
+    "zh": "所选会话已退出登录。",
+    "ru": "Выбранный сеанс завершён.",
+    "fr": "La session a été déconnectée.",
+    "de": "Die Sitzung wurde abgemeldet."
+  },
+  "profile.sessions.revokedSelf": {
+    "ko": "현재 세션에서 로그아웃되었습니다.",
+    "en": "You have been signed out.",
+    "ja": "現在のセッションからログアウトしました。",
+    "zh": "您已退出当前会话。",
+    "ru": "Вы вышли из текущего сеанса.",
+    "fr": "Vous avez été déconnecté.",
+    "de": "Sie wurden abgemeldet."
+  },
+  "profile.sessions.notFound": {
+    "ko": "이미 종료된 세션입니다.",
+    "en": "That session has already ended.",
+    "ja": "このセッションは既に終了しています。",
+    "zh": "该会话已结束。",
+    "ru": "Этот сеанс уже завершён.",
+    "fr": "Cette session est déjà terminée.",
+    "de": "Diese Sitzung wurde bereits beendet."
+  },
+  "profile.sessions.revokeFailed": {
+    "ko": "세션 로그아웃에 실패했습니다.",
+    "en": "Failed to sign out the session.",
+    "ja": "セッションのログアウトに失敗しました。",
+    "zh": "退出会话失败。",
+    "ru": "Не удалось завершить сеанс.",
+    "fr": "Échec de la déconnexion de la session.",
+    "de": "Die Sitzung konnte nicht abgemeldet werden."
+  },
+  "profile.danger.title": {
+    "ko": "위험 구역",
+    "en": "Danger zone",
+    "ja": "危険な操作",
+    "zh": "危险操作",
+    "ru": "Опасная зона",
+    "fr": "Zone de danger",
+    "de": "Gefahrenbereich"
+  },
+  "profile.danger.action": {
+    "ko": "탈퇴하기",
+    "en": "Delete",
+    "ja": "退会する",
+    "zh": "注销",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "profile.search.title": {
+    "ko": "사용자 찾기",
+    "en": "Find people",
+    "ja": "ユーザーを探す",
+    "zh": "查找用户",
+    "ru": "Поиск людей",
+    "fr": "Trouver des personnes",
+    "de": "Personen finden"
+  },
+  "profile.search.description": {
+    "ko": "@ID 또는 닉네임으로 검색하세요.",
+    "en": "Search by @ID or nickname.",
+    "ja": "@IDまたはニックネームで検索します。",
+    "zh": "按 @ID 或昵称搜索。",
+    "ru": "Ищите по @ID или никнейму.",
+    "fr": "Recherchez par @ID ou pseudo.",
+    "de": "Suche nach @ID oder Spitzname."
+  },
+  "profile.search.placeholder": {
+    "ko": "@ID 또는 닉네임",
+    "en": "@ID or nickname",
+    "ja": "@IDまたはニックネーム",
+    "zh": "@ID 或昵称",
+    "ru": "@ID или никнейм",
+    "fr": "@ID ou pseudo",
+    "de": "@ID oder Spitzname"
+  },
+  "profile.search.empty": {
+    "ko": "사용자를 찾을 수 없습니다.",
+    "en": "No users found.",
+    "ja": "ユーザーが見つかりません。",
+    "zh": "未找到用户。",
+    "ru": "Пользователи не найдены.",
+    "fr": "Aucun utilisateur trouvé.",
+    "de": "Keine Benutzer gefunden."
+  },
+  "profile.search.failed": {
+    "ko": "검색하지 못했습니다. 다시 시도해 주세요.",
+    "en": "Search failed. Please try again.",
+    "ja": "検索できませんでした。もう一度お試しください。",
+    "zh": "搜索失败，请重试。",
+    "ru": "Не удалось выполнить поиск. Попробуйте ещё раз.",
+    "fr": "La recherche a échoué. Veuillez réessayer.",
+    "de": "Suche fehlgeschlagen. Bitte erneut versuchen."
+  }
+}

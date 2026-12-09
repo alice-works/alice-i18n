@@ -1,0 +1,191 @@
+{
+  "plugin.admin.title": {
+    "ko": "플러그인 관리",
+    "en": "Plugins",
+    "ja": "プラグイン管理",
+    "zh": "插件管理",
+    "ru": "Управление плагинами",
+    "fr": "Gestion des extensions",
+    "de": "Plugin-Verwaltung"
+  },
+  "plugin.admin.subtitle": {
+    "ko": "기능 플러그인을 켜고 끕니다. 핵심 플러그인은 항상 활성입니다.",
+    "en": "Turn feature plugins on or off. Core plugins are always on.",
+    "ja": "機能プラグインをオン・オフします。コアプラグインは常に有効です。",
+    "zh": "开启或关闭功能插件。核心插件始终启用。",
+    "ru": "Включайте и отключайте функциональные плагины. Основные плагины всегда включены.",
+    "fr": "Activez ou désactivez les extensions. Les extensions principales sont toujours actives.",
+    "de": "Funktions-Plugins ein- oder ausschalten. Kern-Plugins sind immer aktiv."
+  },
+  "plugin.admin.col.deps": {
+    "ko": "의존성",
+    "en": "Depends on",
+    "ja": "依存",
+    "zh": "依赖",
+    "ru": "Зависит от",
+    "fr": "Dépend de",
+    "de": "Benötigt"
+  },
+  "plugin.admin.toggle.aria": {
+    "ko": "{name} 사용 여부",
+    "en": "Toggle {name}",
+    "ja": "{name} の切り替え",
+    "zh": "切换 {name}",
+    "ru": "Переключить {name}",
+    "fr": "Basculer {name}",
+    "de": "{name} umschalten"
+  },
+  "plugin.admin.lock.core": {
+    "ko": "핵심 플러그인은 비활성화할 수 없습니다.",
+    "en": "Core plugins cannot be disabled.",
+    "ja": "コアプラグインは無効にできません。",
+    "zh": "核心插件无法停用。",
+    "ru": "Основные плагины нельзя отключить.",
+    "fr": "Les extensions principales ne peuvent pas être désactivées.",
+    "de": "Kern-Plugins können nicht deaktiviert werden."
+  },
+  "plugin.admin.lock.dependents": {
+    "ko": "먼저 {dependents} 플러그인을 비활성화하세요.",
+    "en": "Disable {dependents} first.",
+    "ja": "先に {dependents} を無効にしてください。",
+    "zh": "请先停用 {dependents}。",
+    "ru": "Сначала отключите {dependents}.",
+    "fr": "Désactivez d'abord {dependents}.",
+    "de": "Deaktivieren Sie zuerst {dependents}."
+  },
+  "plugin.admin.lock.missingDeps": {
+    "ko": "필요한 플러그인({deps})이 비활성화되어 있습니다.",
+    "en": "Required plugin(s) {deps} are disabled.",
+    "ja": "必要なプラグイン({deps})が無効です。",
+    "zh": "所需插件（{deps}）已停用。",
+    "ru": "Необходимые плагины ({deps}) отключены.",
+    "fr": "Les extensions requises ({deps}) sont désactivées.",
+    "de": "Erforderliche Plugins ({deps}) sind deaktiviert."
+  },
+  "plugin.admin.toast.failed": {
+    "ko": "변경에 실패했습니다.",
+    "en": "Failed to update.",
+    "ja": "変更に失敗しました。",
+    "zh": "更新失败。",
+    "ru": "Не удалось обновить.",
+    "fr": "Échec de la mise à jour.",
+    "de": "Aktualisierung fehlgeschlagen."
+  },
+  "plugin.admin.empty": {
+    "ko": "표시할 플러그인이 없습니다.",
+    "en": "No plugins to show.",
+    "ja": "表示するプラグインがありません。",
+    "zh": "没有可显示的插件。",
+    "ru": "Нет плагинов для отображения.",
+    "fr": "Aucune extension à afficher.",
+    "de": "Keine Plugins vorhanden."
+  },
+  "plugin.group.system": {
+    "ko": "시스템",
+    "en": "System",
+    "ja": "システム",
+    "zh": "系统",
+    "ru": "Система",
+    "fr": "Système",
+    "de": "System"
+  },
+  "plugin.group.content": {
+    "ko": "콘텐츠",
+    "en": "Content",
+    "ja": "コンテンツ",
+    "zh": "内容",
+    "ru": "Контент",
+    "fr": "Contenu",
+    "de": "Inhalt"
+  },
+  "plugin.alarm.name": {
+    "ko": "알림",
+    "en": "Alarm",
+    "ja": "アラーム",
+    "zh": "提醒",
+    "ru": "Оповещения",
+    "fr": "Alertes",
+    "de": "Benachrichtigungen"
+  },
+  "plugin.push.name": {
+    "ko": "푸시",
+    "en": "Push",
+    "ja": "プッシュ",
+    "zh": "推送",
+    "ru": "Push",
+    "fr": "Push",
+    "de": "Push"
+  },
+  "plugin.members.name": {
+    "ko": "회원",
+    "en": "Members",
+    "ja": "メンバー",
+    "zh": "会员",
+    "ru": "Участники",
+    "fr": "Membres",
+    "de": "Mitglieder"
+  },
+  "plugin.roles.name": {
+    "ko": "권한",
+    "en": "Roles",
+    "ja": "ロール",
+    "zh": "角色",
+    "ru": "Роли",
+    "fr": "Rôles",
+    "de": "Rollen"
+  },
+  "plugin.orgs.name": {
+    "ko": "조직",
+    "en": "Organizations",
+    "ja": "組織",
+    "zh": "组织",
+    "ru": "Организации",
+    "fr": "Organisations",
+    "de": "Organisationen"
+  },
+  "plugin.monitor.name": {
+    "ko": "모니터",
+    "en": "Monitor",
+    "ja": "モニター",
+    "zh": "监控",
+    "ru": "Мониторинг",
+    "fr": "Surveillance",
+    "de": "Überwachung"
+  },
+  "plugin.settings.name": {
+    "ko": "설정",
+    "en": "Settings",
+    "ja": "設定",
+    "zh": "设置",
+    "ru": "Настройки",
+    "fr": "Paramètres",
+    "de": "Einstellungen"
+  },
+  "plugin.menu.name": {
+    "ko": "메뉴",
+    "en": "Menu",
+    "ja": "メニュー",
+    "zh": "菜单",
+    "ru": "Меню",
+    "fr": "Menu",
+    "de": "Menü"
+  },
+  "plugin.layout.name": {
+    "ko": "레이아웃",
+    "en": "Layout",
+    "ja": "レイアウト",
+    "zh": "布局",
+    "ru": "Макет",
+    "fr": "Mise en page",
+    "de": "Layout"
+  },
+  "plugin.webhook.name": {
+    "ko": "웹훅",
+    "en": "Webhook",
+    "ja": "ウェブフック",
+    "zh": "网络钩子",
+    "ru": "Вебхук",
+    "fr": "Webhook",
+    "de": "Webhook"
+  }
+}

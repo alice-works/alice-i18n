@@ -1,0 +1,38 @@
+{
+  "plugin.plugin.name": {
+    "ko": "플러그인",
+    "en": "Plugins",
+    "ja": "プラグイン",
+    "zh": "插件",
+    "ru": "Плагины",
+    "fr": "Extensions",
+    "de": "Plugins"
+  },
+  "plugin.plugin.description": {
+    "ko": "기능 플러그인을 켜고 끕니다.",
+    "en": "Turn feature plugins on and off.",
+    "ja": "機能プラグインのオン・オフを切り替えます。",
+    "zh": "开启或关闭功能插件。",
+    "ru": "Включение и отключение функциональных плагинов.",
+    "fr": "Activez ou désactivez les extensions fonctionnelles.",
+    "de": "Funktions-Plugins ein- und ausschalten."
+  },
+  "plugin.permission.manage": {
+    "ko": "플러그인 관리",
+    "en": "Manage plugins",
+    "ja": "プラグインの管理",
+    "zh": "管理插件",
+    "ru": "Управление плагинами",
+    "fr": "Gérer les extensions",
+    "de": "Plugins verwalten"
+  },
+  "plugin.admin.confirmOff": {
+    "ko": "{name} 플러그인을 끌까요? 사용자는 다시 켤 때까지 이 기능을 쓸 수 없습니다.",
+    "en": "Turn off {name}? Users cannot use this feature until it is turned back on.",
+    "ja": "{name} をオフにしますか？再びオンにするまでユーザーはこの機能を使えません。",
+    "zh": "要关闭 {name} 吗？重新开启前用户将无法使用此功能。",
+    "ru": "Отключить {name}? Пользователи не смогут пользоваться этой функцией, пока её снова не включат.",
+    "fr": "Désactiver {name} ? Les utilisateurs ne pourront plus utiliser cette fonction tant qu’elle ne sera pas réactivée.",
+    "de": "{name} deaktivieren? Nutzer können diese Funktion erst wieder verwenden, wenn sie erneut aktiviert wird."
+  }
+}

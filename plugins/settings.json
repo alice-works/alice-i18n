@@ -1,0 +1,1793 @@
+{
+  "settings.page.title": {
+    "ko": "설정",
+    "en": "Settings",
+    "ja": "設定",
+    "zh": "设置",
+    "ru": "Настройки",
+    "fr": "Paramètres",
+    "de": "Einstellungen"
+  },
+  "settings.page.description": {
+    "ko": "인증 정책, 로그인 방식, 사이트 정보를 관리합니다. SEO는 사이드바 SEO 메뉴에서 설정합니다.",
+    "en": "Manage authentication policies, login methods, and site information. SEO is under the SEO menu.",
+    "ja": "認証ポリシー、ログイン方法、サイト情報を管理します。SEOはSEOメニューで設定します。",
+    "zh": "管理认证策略、登录方式和站点信息。SEO 请在 SEO 菜单中设置。",
+    "ru": "Политики входа и информация о сайте. SEO — в меню SEO.",
+    "fr": "Politiques d'auth et infos site. Le SEO est dans le menu SEO.",
+    "de": "Auth-Richtlinien und Site-Infos. SEO im SEO-Menü."
+  },
+  "settings.button.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "settings.toast.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "settings.authPolicy.title": {
+    "ko": "인증 정책",
+    "en": "Authentication policy",
+    "ja": "認証ポリシー",
+    "zh": "认证策略",
+    "ru": "Политика аутентификации",
+    "fr": "Politique d'authentification",
+    "de": "Authentifizierungsrichtlinie"
+  },
+  "settings.authPolicy.description": {
+    "ko": "회원가입 허용 여부와 이메일 인증 정책을 설정합니다.",
+    "en": "Configure whether sign-ups are allowed and email verification policies.",
+    "ja": "会員登録の可否とメール認証ポリシーを設定します。",
+    "zh": "设置是否允许注册以及邮箱验证策略。",
+    "ru": "Настройте, разрешена ли регистрация, и политики подтверждения электронной почты.",
+    "fr": "Configurez l'autorisation des inscriptions et les politiques de vérification par e-mail.",
+    "de": "Legen Sie fest, ob Registrierungen erlaubt sind, und die Richtlinien zur E-Mail-Verifizierung."
+  },
+  "settings.authPolicy.signupEnabled.label": {
+    "ko": "회원가입 허용",
+    "en": "Allow sign-ups",
+    "ja": "会員登録を許可",
+    "zh": "允许注册",
+    "ru": "Разрешить регистрацию",
+    "fr": "Autoriser les inscriptions",
+    "de": "Registrierungen zulassen"
+  },
+  "settings.authPolicy.signupEnabled.desc": {
+    "ko": "끄면 신규 회원가입을 받지 않습니다.",
+    "en": "When off, no new sign-ups will be accepted.",
+    "ja": "オフにすると新規会員登録を受け付けません。",
+    "zh": "关闭后将不再接受新用户注册。",
+    "ru": "Если выключено, новые регистрации приниматься не будут.",
+    "fr": "Si désactivé, aucune nouvelle inscription ne sera acceptée.",
+    "de": "Wenn deaktiviert, werden keine neuen Registrierungen angenommen."
+  },
+  "settings.authPolicy.signupEmailVerify.label": {
+    "ko": "회원가입 이메일 인증",
+    "en": "Email verification on sign-up",
+    "ja": "会員登録時のメール認証",
+    "zh": "注册时邮箱验证",
+    "ru": "Подтверждение e-mail при регистрации",
+    "fr": "Vérification de l'e-mail à l'inscription",
+    "de": "E-Mail-Verifizierung bei der Registrierung"
+  },
+  "settings.authPolicy.signupEmailVerify.desc": {
+    "ko": "가입 시 이메일 인증을 요구합니다.",
+    "en": "Require email verification when signing up.",
+    "ja": "登録時にメール認証を要求します。",
+    "zh": "注册时要求进行邮箱验证。",
+    "ru": "Требовать подтверждение электронной почты при регистрации.",
+    "fr": "Exiger la vérification de l'e-mail lors de l'inscription.",
+    "de": "E-Mail-Verifizierung bei der Registrierung erfordern."
+  },
+  "settings.authPolicy.loginEmailVerify.label": {
+    "ko": "로그인 이메일 인증",
+    "en": "Email verification on login",
+    "ja": "ログイン時のメール認証",
+    "zh": "登录时邮箱验证",
+    "ru": "Подтверждение e-mail при входе",
+    "fr": "Vérification de l'e-mail à la connexion",
+    "de": "E-Mail-Verifizierung bei der Anmeldung"
+  },
+  "settings.authPolicy.loginEmailVerify.desc": {
+    "ko": "로그인할 때마다 이메일 코드 인증을 요구합니다.",
+    "en": "Require an email code verification on every login.",
+    "ja": "ログインするたびにメールコード認証を要求します。",
+    "zh": "每次登录时要求进行邮箱验证码验证。",
+    "ru": "Требовать подтверждение кодом из e-mail при каждом входе.",
+    "fr": "Exiger une vérification par code e-mail à chaque connexion.",
+    "de": "Bei jeder Anmeldung eine E-Mail-Code-Verifizierung erfordern."
+  },
+  "settings.authPolicy.allowedDomains.label": {
+    "ko": "허용 이메일 도메인",
+    "en": "Allowed email domains",
+    "ja": "許可するメールドメイン",
+    "zh": "允许的邮箱域名",
+    "ru": "Разрешённые почтовые домены",
+    "fr": "Domaines e-mail autorisés",
+    "de": "Erlaubte E-Mail-Domains"
+  },
+  "settings.authPolicy.allowedDomains.desc": {
+    "ko": "한 줄에 하나씩. 비워두면 제한 없음. 예: bemymarketer.net",
+    "en": "One per line. Empty means no restriction. e.g. bemymarketer.net",
+    "ja": "1行に1つ。空欄なら制限なし。例: bemymarketer.net",
+    "zh": "每行一个。留空表示不限制。例：bemymarketer.net",
+    "ru": "По одному в строке. Пусто — без ограничений. Напр.: bemymarketer.net",
+    "fr": "Un par ligne. Vide = aucune restriction. Ex. : bemymarketer.net",
+    "de": "Einer pro Zeile. Leer bedeutet keine Einschränkung. z. B. bemymarketer.net"
+  },
+  "settings.loginMethods.title": {
+    "ko": "로그인 방식 관리",
+    "en": "Manage login methods",
+    "ja": "ログイン方法の管理",
+    "zh": "登录方式管理",
+    "ru": "Управление способами входа",
+    "fr": "Gérer les méthodes de connexion",
+    "de": "Anmeldemethoden verwalten"
+  },
+  "settings.loginMethods.description": {
+    "ko": "로그인 페이지에 노출할 인증 방식을 선택합니다.",
+    "en": "Choose the authentication methods shown on the login page.",
+    "ja": "ログインページに表示する認証方法を選択します。",
+    "zh": "选择要在登录页面显示的认证方式。",
+    "ru": "Выберите способы аутентификации, отображаемые на странице входа.",
+    "fr": "Choisissez les méthodes d'authentification affichées sur la page de connexion.",
+    "de": "Wählen Sie die auf der Anmeldeseite angezeigten Authentifizierungsmethoden."
+  },
+  "settings.loginMethods.atLeastOne": {
+    "ko": "최소 하나의 로그인 방식을 선택해야 합니다.",
+    "en": "You must select at least one login method.",
+    "ja": "少なくとも1つのログイン方法を選択する必要があります。",
+    "zh": "必须至少选择一种登录方式。",
+    "ru": "Необходимо выбрать хотя бы один способ входа.",
+    "fr": "Vous devez sélectionner au moins une méthode de connexion.",
+    "de": "Sie müssen mindestens eine Anmeldemethode auswählen."
+  },
+  "settings.loginMethods.password": {
+    "ko": "이메일·비밀번호",
+    "en": "Email & password",
+    "ja": "メール・パスワード",
+    "zh": "邮箱和密码",
+    "ru": "E-mail и пароль",
+    "fr": "E-mail et mot de passe",
+    "de": "E-Mail & Passwort"
+  },
+  "settings.loginMethods.google": {
+    "ko": "구글",
+    "en": "Google",
+    "ja": "Google",
+    "zh": "Google",
+    "ru": "Google",
+    "fr": "Google",
+    "de": "Google"
+  },
+  "settings.loginMethods.kakao": {
+    "ko": "카카오",
+    "en": "Kakao",
+    "ja": "カカオ",
+    "zh": "Kakao",
+    "ru": "Kakao",
+    "fr": "Kakao",
+    "de": "Kakao"
+  },
+  "settings.loginMethods.naver": {
+    "ko": "네이버",
+    "en": "Naver",
+    "ja": "Naver",
+    "zh": "Naver",
+    "ru": "Naver",
+    "fr": "Naver",
+    "de": "Naver"
+  },
+  "settings.loginMethods.apple": {
+    "ko": "애플",
+    "en": "Apple",
+    "ja": "Apple",
+    "zh": "Apple",
+    "ru": "Apple",
+    "fr": "Apple",
+    "de": "Apple"
+  },
+  "settings.theme.title": {
+    "ko": "컬러 테마",
+    "en": "Color theme",
+    "ja": "カラーテーマ",
+    "zh": "配色主题",
+    "ru": "Цветовая тема",
+    "fr": "Thème de couleur",
+    "de": "Farbdesign"
+  },
+  "settings.theme.description": {
+    "ko": "사이트 색상 팔레트만 선택합니다. 사이드바/헤더 구조는 「사이트 레이아웃」에서 고릅니다.",
+    "en": "Choose color palette only. Pick sidebar/header layout under Site layout.",
+    "ja": "色パレットのみ。サイドバー/ヘッダーは「サイトレイアウト」で選択。",
+    "zh": "仅选择配色。侧边栏/顶栏结构请在「站点布局」中选择。",
+    "ru": "Только цветовая палитра. Макет шапки/сайдбара — в «Макет сайта».",
+    "fr": "Palette de couleurs uniquement. Structure en-tête/sidebar dans Mise en page.",
+    "de": "Nur Farbpalette. Kopfzeile/Sidebar unter Website-Layout."
+  },
+  "settings.home.title": {
+    "ko": "홈 위젯",
+    "en": "Home widgets",
+    "ja": "ホームウィジェット",
+    "zh": "首页组件",
+    "ru": "Виджеты главной",
+    "fr": "Widgets d'accueil",
+    "de": "Startseiten-Widgets"
+  },
+  "settings.home.description": {
+    "ko": "메인(/) 위젯을 그리드 빌더로 배치합니다. 현재 레이아웃 패키지에 묶여 저장됩니다.",
+    "en": "Place home (/) widgets on a grid builder. Saved for the current layout package.",
+    "ja": "Place home (/) widgets on a grid builder. Saved for the current layout package.",
+    "zh": "Place home (/) widgets on a grid builder. Saved for the current layout package.",
+    "ru": "Place home (/) widgets on a grid builder. Saved for the current layout package.",
+    "fr": "Place home (/) widgets on a grid builder. Saved for the current layout package.",
+    "de": "Place home (/) widgets on a grid builder. Saved for the current layout package."
+  },
+  "settings.home.theme": {
+    "ko": "현재 테마",
+    "en": "Current theme",
+    "ja": "現在のテーマ",
+    "zh": "当前主题",
+    "ru": "Текущая тема",
+    "fr": "Thème actuel",
+    "de": "Aktuelles Theme"
+  },
+  "settings.home.sourceLabel": {
+    "ko": "적용 소스",
+    "en": "Source",
+    "ja": "適用元",
+    "zh": "来源",
+    "ru": "Источник",
+    "fr": "Source",
+    "de": "Quelle"
+  },
+  "settings.home.source.custom": {
+    "ko": "커스텀(저장됨)",
+    "en": "Custom (saved)",
+    "ja": "カスタム(保存済)",
+    "zh": "自定义(已保存)",
+    "ru": "Свой (сохранён)",
+    "fr": "Personnalisé (enregistré)",
+    "de": "Benutzerdefiniert (gespeichert)"
+  },
+  "settings.home.source.theme": {
+    "ko": "테마 기본",
+    "en": "Theme default",
+    "ja": "テーマ既定",
+    "zh": "主题默认",
+    "ru": "По умолчанию темы",
+    "fr": "Défaut du thème",
+    "de": "Theme-Standard"
+  },
+  "settings.home.source.none": {
+    "ko": "없음(고정 Home)",
+    "en": "None (fixed Home)",
+    "ja": "なし(固定Home)",
+    "zh": "无(固定首页)",
+    "ru": "Нет (фиксированный Home)",
+    "fr": "Aucun (Home fixe)",
+    "de": "Keine (festes Home)"
+  },
+  "settings.home.template": {
+    "ko": "템플릿(밀도)",
+    "en": "Template (density)",
+    "ja": "テンプレート(密度)",
+    "zh": "模板(密度)",
+    "ru": "Шаблон (плотность)",
+    "fr": "Modèle (densité)",
+    "de": "Vorlage (Dichte)"
+  },
+  "settings.home.empty": {
+    "ko": "위젯이 없습니다. 아래에서 추가하세요.",
+    "en": "No widgets. Add one below.",
+    "ja": "ウィジェットがありません。下から追加してください。",
+    "zh": "暂无组件。请在下方添加。",
+    "ru": "Нет виджетов. Добавьте ниже.",
+    "fr": "Aucun widget. Ajoutez-en ci-dessous.",
+    "de": "Keine Widgets. Unten hinzufügen."
+  },
+  "settings.home.add": {
+    "ko": "위젯 추가",
+    "en": "Add widget",
+    "ja": "ウィジェット追加",
+    "zh": "添加组件",
+    "ru": "Добавить виджет",
+    "fr": "Ajouter un widget",
+    "de": "Widget hinzufügen"
+  },
+  "settings.home.reset": {
+    "ko": "테마 기본으로",
+    "en": "Reset to theme",
+    "ja": "テーマ既定に戻す",
+    "zh": "重置为主题默认",
+    "ru": "Сбросить к теме",
+    "fr": "Réinitialiser au thème",
+    "de": "Auf Theme zurücksetzen"
+  },
+  "settings.home.resetConfirm": {
+    "ko": "커스텀 홈 배치를 지우고 테마 기본값으로 되돌릴까요?",
+    "en": "Clear custom home layout and restore the theme default?",
+    "ja": "カスタム配置を削除してテーマ既定に戻しますか？",
+    "zh": "清除自定义首页布局并恢复主题默认？",
+    "ru": "Удалить свой макет и вернуть макет темы?",
+    "fr": "Effacer la disposition personnalisée et restaurer le thème ?",
+    "de": "Benutzerdefiniertes Layout löschen und Theme-Standard wiederherstellen?"
+  },
+  "settings.home.moveUp": {
+    "ko": "위로",
+    "en": "Move up",
+    "ja": "上へ",
+    "zh": "上移",
+    "ru": "Вверх",
+    "fr": "Monter",
+    "de": "Nach oben"
+  },
+  "settings.home.moveDown": {
+    "ko": "아래로",
+    "en": "Move down",
+    "ja": "下へ",
+    "zh": "下移",
+    "ru": "Вниз",
+    "fr": "Descendre",
+    "de": "Nach unten"
+  },
+  "settings.home.remove": {
+    "ko": "삭제",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Entfernen"
+  },
+  "settings.home.invalidJson": {
+    "ko": "config JSON 형식이 올바르지 않습니다.",
+    "en": "Invalid config JSON.",
+    "ja": "config の JSON 形式が正しくありません。",
+    "zh": "config JSON 格式无效。",
+    "ru": "Некорректный JSON в config.",
+    "fr": "JSON config invalide.",
+    "de": "Ungültiges config-JSON."
+  },
+  "settings.site.title": {
+    "ko": "사이트 정보 설정",
+    "en": "Site information settings",
+    "ja": "サイト情報の設定",
+    "zh": "站点信息设置",
+    "ru": "Настройки информации о сайте",
+    "fr": "Paramètres des informations du site",
+    "de": "Website-Informationseinstellungen"
+  },
+  "settings.site.name.label": {
+    "ko": "사이트명 (헤더·사이드바·브라우저 탭)",
+    "en": "Site name (header, sidebar, browser tab)",
+    "ja": "サイト名（ヘッダー・サイドバー・ブラウザタブ）",
+    "zh": "站点名称（顶栏、侧栏、浏览器标签）",
+    "ru": "Название сайта (шапка, сайдбар, вкладка)",
+    "fr": "Nom du site (en-tête, sidebar, onglet)",
+    "de": "Site-Name (Header, Sidebar, Browser-Tab)"
+  },
+  "settings.site.name.placeholder": {
+    "ko": "예: 프로젝트",
+    "en": "e.g. Project",
+    "ja": "例: プロジェクト",
+    "zh": "例如：项目",
+    "ru": "напр. Проект",
+    "fr": "ex. Projet",
+    "de": "z. B. Projekt"
+  },
+  "settings.site.captchaSiteKey.label": {
+    "ko": "Cloudflare Turnstile 사이트 키",
+    "en": "Cloudflare Turnstile site key",
+    "ja": "Cloudflare Turnstile サイトキー",
+    "zh": "Cloudflare Turnstile 站点密钥",
+    "ru": "Ключ сайта Cloudflare Turnstile",
+    "fr": "Clé de site Cloudflare Turnstile",
+    "de": "Cloudflare Turnstile Site Key"
+  },
+  "settings.site.captchaSiteKey.hint": {
+    "ko": "봇으로 의심되면 Turnstile 캡차를 띄웁니다. 비우면 환경변수 NEXT_PUBLIC_TURNSTILE_SITE_KEY를 쓰고, 둘 다 없으면 캡차를 건너뜁니다. 비밀키는 TURNSTILE_SECRET_KEY env만 사용합니다.",
+    "en": "Shows a Turnstile challenge for suspected bots. If empty, NEXT_PUBLIC_TURNSTILE_SITE_KEY is used; if both are empty the overlay is skipped. The secret stays in TURNSTILE_SECRET_KEY.",
+    "ja": "ボットと判定された場合に Turnstile を表示します。空なら NEXT_PUBLIC_TURNSTILE_SITE_KEY を使い、どちらも空ならスキップします。シークレットは TURNSTILE_SECRET_KEY のみです。",
+    "zh": "疑似机器人时显示 Turnstile。留空则使用 NEXT_PUBLIC_TURNSTILE_SITE_KEY；都为空则跳过。密钥只放在 TURNSTILE_SECRET_KEY。",
+    "ru": "Показывает Turnstile для подозрительных ботов. Пустое значение берёт NEXT_PUBLIC_TURNSTILE_SITE_KEY; если оба пусты — пропуск. Секрет только в TURNSTILE_SECRET_KEY.",
+    "fr": "Affiche Turnstile pour les bots suspects. Vide = NEXT_PUBLIC_TURNSTILE_SITE_KEY ; les deux vides = ignoré. Le secret reste dans TURNSTILE_SECRET_KEY.",
+    "de": "Zeigt Turnstile bei verdächtigen Bots. Leer = NEXT_PUBLIC_TURNSTILE_SITE_KEY; beide leer = überspringen. Secret nur in TURNSTILE_SECRET_KEY."
+  },
+  "settings.site.captchaSiteKey.placeholder": {
+    "ko": "0x4AAAAA…",
+    "en": "0x4AAAAA…",
+    "ja": "0x4AAAAA…",
+    "zh": "0x4AAAAA…",
+    "ru": "0x4AAAAA…",
+    "fr": "0x4AAAAA…",
+    "de": "0x4AAAAA…"
+  },
+  "settings.site.company.intro": {
+    "ko": "아래는 푸터에 표기되는 회사 정보입니다.",
+    "en": "The following is the company information shown in the footer.",
+    "ja": "以下はフッターに表示される会社情報です。",
+    "zh": "以下是显示在页脚的公司信息。",
+    "ru": "Ниже приведена информация о компании, отображаемая в футере.",
+    "fr": "Voici les informations sur l'entreprise affichées dans le pied de page.",
+    "de": "Nachfolgend die im Footer angezeigten Unternehmensinformationen."
+  },
+  "settings.site.company.name": {
+    "ko": "회사명",
+    "en": "Company name",
+    "ja": "会社名",
+    "zh": "公司名称",
+    "ru": "Название компании",
+    "fr": "Nom de l'entreprise",
+    "de": "Firmenname"
+  },
+  "settings.site.company.name.placeholder": {
+    "ko": "예: (주)회사명",
+    "en": "e.g. Acme Co., Ltd.",
+    "ja": "例: (株)会社名",
+    "zh": "例如：某某有限公司",
+    "ru": "напр. ООО «Компания»",
+    "fr": "ex. Société SA",
+    "de": "z. B. Muster GmbH"
+  },
+  "settings.site.company.brand": {
+    "ko": "브랜드",
+    "en": "Brand",
+    "ja": "ブランド",
+    "zh": "品牌",
+    "ru": "Бренд",
+    "fr": "Marque",
+    "de": "Marke"
+  },
+  "settings.site.company.businessNumber": {
+    "ko": "사업자등록번호",
+    "en": "Business registration number",
+    "ja": "事業者登録番号",
+    "zh": "营业执照号码",
+    "ru": "Регистрационный номер предприятия",
+    "fr": "Numéro d'enregistrement de l'entreprise",
+    "de": "Handelsregisternummer"
+  },
+  "settings.site.company.telecommunicationNumber": {
+    "ko": "통신판매업번호",
+    "en": "Mail-order business number",
+    "ja": "通信販売業番号",
+    "zh": "网络销售业许可证号",
+    "ru": "Номер лицензии на дистанционную торговлю",
+    "fr": "Numéro de vente à distance",
+    "de": "Versandhandelsnummer"
+  },
+  "settings.site.company.ceo": {
+    "ko": "대표자",
+    "en": "Representative",
+    "ja": "代表者",
+    "zh": "法定代表人",
+    "ru": "Руководитель",
+    "fr": "Représentant",
+    "de": "Vertreter"
+  },
+  "settings.site.company.address": {
+    "ko": "주소",
+    "en": "Address",
+    "ja": "住所",
+    "zh": "地址",
+    "ru": "Адрес",
+    "fr": "Adresse",
+    "de": "Adresse"
+  },
+  "settings.site.company.phone": {
+    "ko": "대표전화",
+    "en": "Main phone",
+    "ja": "代表電話",
+    "zh": "总机电话",
+    "ru": "Основной телефон",
+    "fr": "Téléphone principal",
+    "de": "Haupttelefon"
+  },
+  "settings.site.company.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "settings.site.company.hostingProvider": {
+    "ko": "호스팅 제공자",
+    "en": "Hosting provider",
+    "ja": "ホスティング提供者",
+    "zh": "托管服务提供商",
+    "ru": "Хостинг-провайдер",
+    "fr": "Hébergeur",
+    "de": "Hosting-Anbieter"
+  },
+  "settings.site.legal.intro": {
+    "ko": "약관·개인정보처리방침 템플릿 변수 (본문은 고정, 값만 편집)",
+    "en": "Terms & privacy policy template variables (the body is fixed; edit only the values)",
+    "ja": "利用規約・プライバシーポリシーのテンプレート変数（本文は固定、値のみ編集）",
+    "zh": "条款与隐私政策模板变量（正文固定，仅可编辑取值）",
+    "ru": "Переменные шаблона условий и политики конфиденциальности (текст фиксирован; изменяются только значения)",
+    "fr": "Variables du modèle des conditions et de la politique de confidentialité (le corps est fixe ; modifiez uniquement les valeurs)",
+    "de": "Vorlagenvariablen für AGB und Datenschutzerklärung (der Text ist fest; nur die Werte bearbeiten)"
+  },
+  "settings.site.legal.serviceCode": {
+    "ko": "서비스 코드",
+    "en": "Service code",
+    "ja": "サービスコード",
+    "zh": "服务代码",
+    "ru": "Код сервиса",
+    "fr": "Code de service",
+    "de": "Dienstcode"
+  },
+  "settings.site.legal.serviceCode.placeholder": {
+    "ko": "예: RUVI",
+    "en": "e.g. RUVI",
+    "ja": "例: RUVI",
+    "zh": "例如：RUVI",
+    "ru": "напр. RUVI",
+    "fr": "ex. RUVI",
+    "de": "z. B. RUVI"
+  },
+  "settings.site.legal.officerName": {
+    "ko": "개인정보 보호책임자 성명",
+    "en": "Data protection officer name",
+    "ja": "個人情報保護責任者の氏名",
+    "zh": "个人信息保护负责人姓名",
+    "ru": "ФИО ответственного за защиту данных",
+    "fr": "Nom du délégué à la protection des données",
+    "de": "Name des Datenschutzbeauftragten"
+  },
+  "settings.site.legal.officerDept": {
+    "ko": "담당 부서",
+    "en": "Department",
+    "ja": "担当部署",
+    "zh": "负责部门",
+    "ru": "Отдел",
+    "fr": "Département",
+    "de": "Abteilung"
+  },
+  "settings.site.legal.officerDept.placeholder": {
+    "ko": "예: 보안운영팀",
+    "en": "e.g. Security Operations Team",
+    "ja": "例: セキュリティ運用チーム",
+    "zh": "例如：安全运营团队",
+    "ru": "напр. Отдел безопасности",
+    "fr": "ex. Équipe des opérations de sécurité",
+    "de": "z. B. Sicherheitsteam"
+  },
+  "settings.site.legal.officerEmail": {
+    "ko": "책임자 이메일",
+    "en": "Officer email",
+    "ja": "責任者のメール",
+    "zh": "负责人邮箱",
+    "ru": "Электронная почта ответственного",
+    "fr": "E-mail du responsable",
+    "de": "E-Mail des Beauftragten"
+  },
+  "settings.site.legal.effectiveDate": {
+    "ko": "시행일",
+    "en": "Effective date",
+    "ja": "施行日",
+    "zh": "生效日期",
+    "ru": "Дата вступления в силу",
+    "fr": "Date d'entrée en vigueur",
+    "de": "Datum des Inkrafttretens"
+  },
+  "settings.site.legal.effectiveDate.placeholder": {
+    "ko": "예: 2026년 01월 15일",
+    "en": "e.g. January 15, 2026",
+    "ja": "例: 2026年01月15日",
+    "zh": "例如：2026年01月15日",
+    "ru": "напр. 15 января 2026 г.",
+    "fr": "ex. 15 janvier 2026",
+    "de": "z. B. 15. Januar 2026"
+  },
+  "settings.seo.master.title": {
+    "ko": "SEO 설정",
+    "en": "SEO settings",
+    "ja": "SEO設定",
+    "zh": "SEO设置",
+    "ru": "Настройки SEO",
+    "fr": "Paramètres SEO",
+    "de": "SEO-Einstellungen"
+  },
+  "settings.seo.master.description": {
+    "ko": "메타태그·Open Graph·robots·사이트맵·RSS·IndexNow·구조화 데이터를 CMS로 관리합니다.",
+    "en": "Manage metatags, Open Graph, robots, sitemap, RSS, IndexNow, and structured data.",
+    "ja": "メタタグ、Open Graph、robots、サイトマップ、RSS、IndexNow、構造化データを管理します。",
+    "zh": "管理元标签、Open Graph、robots、站点地图、RSS、IndexNow 和结构化数据。",
+    "ru": "Управляйте метатегами, Open Graph, robots, sitemap, RSS, IndexNow и структурированными данными.",
+    "fr": "Gérez les méta-balises, Open Graph, robots, sitemap, RSS, IndexNow et les données structurées.",
+    "de": "Verwalten Sie Metatags, Open Graph, robots, Sitemap, RSS, IndexNow und strukturierte Daten."
+  },
+  "settings.seo.enabled": {
+    "ko": "SEO 사용",
+    "en": "Enable SEO",
+    "ja": "SEOを使用",
+    "zh": "启用 SEO",
+    "ru": "Включить SEO",
+    "fr": "Activer le SEO",
+    "de": "SEO aktivieren"
+  },
+  "settings.seo.basic.title": {
+    "ko": "기본 설정 · 사이트 소유 확인",
+    "en": "Basics · Site verification",
+    "ja": "基本設定・サイト所有権確認",
+    "zh": "基本设置 · 网站所有权验证",
+    "ru": "Основное · Подтверждение сайта",
+    "fr": "Bases · Vérification du site",
+    "de": "Basis · Site-Verifizierung"
+  },
+  "settings.seo.basic.siteUrl": {
+    "ko": "사이트 URL",
+    "en": "Site URL",
+    "ja": "サイトURL",
+    "zh": "网站 URL",
+    "ru": "URL сайта",
+    "fr": "URL du site",
+    "de": "Site-URL"
+  },
+  "settings.seo.basic.siteUrlHint": {
+    "ko": "비우면 NEXT_PUBLIC_URL을 사용합니다. 예: https://example.com",
+    "en": "Leave empty to use NEXT_PUBLIC_URL. e.g. https://example.com",
+    "ja": "空なら NEXT_PUBLIC_URL を使用。例: https://example.com",
+    "zh": "留空则使用 NEXT_PUBLIC_URL。例如 https://example.com",
+    "ru": "Пусто = NEXT_PUBLIC_URL. напр. https://example.com",
+    "fr": "Vide = NEXT_PUBLIC_URL. ex. https://example.com",
+    "de": "Leer = NEXT_PUBLIC_URL. z. B. https://example.com"
+  },
+  "settings.seo.basic.siteLogo": {
+    "ko": "사이트 로고",
+    "en": "Site logo",
+    "ja": "サイトロゴ",
+    "zh": "网站 Logo",
+    "ru": "Логотип",
+    "fr": "Logo du site",
+    "de": "Site-Logo"
+  },
+  "settings.seo.basic.siteLogoHint": {
+    "ko": "URL 입력 또는 업로드. R2 고정 경로: {project}/brand/logo.webp (재업로드 시 덮어씀).",
+    "en": "Paste a URL or upload. Fixed R2 key: {project}/brand/logo.webp (overwrites).",
+    "ja": "URL入力またはアップロード。固定キー: {project}/brand/logo.webp（上書き）。",
+    "zh": "粘贴 URL 或上传。固定路径 {project}/brand/logo.webp（会覆盖）。",
+    "ru": "URL или загрузка. Ключ: {project}/brand/logo.webp (перезапись).",
+    "fr": "URL ou envoi. Clé fixe : {project}/brand/logo.webp (écrase).",
+    "de": "URL oder Upload. Fester Key: {project}/brand/logo.webp (überschreibt)."
+  },
+  "settings.seo.meta.ogImage": {
+    "ko": "OG Image",
+    "en": "OG Image",
+    "ja": "OG Image",
+    "zh": "OG 图片",
+    "ru": "OG Image",
+    "fr": "Image OG",
+    "de": "OG-Bild"
+  },
+  "settings.seo.meta.ogImageHint": {
+    "ko": "URL 입력 또는 업로드. 저장 경로: {project}/og-image/og-{uuid}.webp",
+    "en": "Paste a URL or upload. Path: {project}/og-image/og-{uuid}.webp",
+    "ja": "URL入力またはアップロード。パス: {project}/og-image/og-{uuid}.webp",
+    "zh": "粘贴 URL 或上传。路径: {project}/og-image/og-{uuid}.webp",
+    "ru": "URL или загрузка. Путь: {project}/og-image/og-{uuid}.webp",
+    "fr": "URL ou envoi. Chemin : {project}/og-image/og-{uuid}.webp",
+    "de": "URL oder Upload. Pfad: {project}/og-image/og-{uuid}.webp"
+  },
+  "settings.upload.pick": {
+    "ko": "업로드",
+    "en": "Upload",
+    "ja": "アップロード",
+    "zh": "上传",
+    "ru": "Загрузить",
+    "fr": "Envoyer",
+    "de": "Hochladen"
+  },
+  "settings.upload.uploading": {
+    "ko": "올리는 중…",
+    "en": "Uploading…",
+    "ja": "アップロード中…",
+    "zh": "上传中…",
+    "ru": "Загрузка…",
+    "fr": "Envoi…",
+    "de": "Lädt…"
+  },
+  "settings.upload.ok": {
+    "ko": "이미지를 올렸습니다. 저장을 눌러 반영하세요.",
+    "en": "Image uploaded. Click Save to apply.",
+    "ja": "画像をアップロードしました。保存してください。",
+    "zh": "图片已上传，请点击保存。",
+    "ru": "Изображение загружено. Нажмите «Сохранить».",
+    "fr": "Image envoyée. Cliquez sur Enregistrer.",
+    "de": "Bild hochgeladen. Speichern klicken."
+  },
+  "settings.upload.failed": {
+    "ko": "업로드에 실패했습니다.",
+    "en": "Upload failed.",
+    "ja": "アップロードに失敗しました。",
+    "zh": "上传失败。",
+    "ru": "Ошибка загрузки.",
+    "fr": "Échec de l'envoi.",
+    "de": "Upload fehlgeschlagen."
+  },
+  "settings.upload.invalidType": {
+    "ko": "PNG, JPEG, WebP만 올릴 수 있습니다.",
+    "en": "Only PNG, JPEG, or WebP is allowed.",
+    "ja": "PNG・JPEG・WebPのみ。",
+    "zh": "仅支持 PNG、JPEG、WebP。",
+    "ru": "Только PNG, JPEG или WebP.",
+    "fr": "PNG, JPEG ou WebP uniquement.",
+    "de": "Nur PNG, JPEG oder WebP."
+  },
+  "settings.upload.tooLarge": {
+    "ko": "파일이 너무 큽니다.",
+    "en": "File is too large.",
+    "ja": "ファイルが大きすぎます。",
+    "zh": "文件过大。",
+    "ru": "Файл слишком большой.",
+    "fr": "Fichier trop volumineux.",
+    "de": "Datei zu groß."
+  },
+  "settings.seo.basic.phone": {
+    "ko": "회사 연락처",
+    "en": "Phone",
+    "ja": "連絡先電話",
+    "zh": "联系电话",
+    "ru": "Телефон",
+    "fr": "Téléphone",
+    "de": "Telefon"
+  },
+  "settings.seo.basic.google": {
+    "ko": "구글 사이트 소유 확인",
+    "en": "Google site verification",
+    "ja": "Googleサイト確認",
+    "zh": "Google 站点验证",
+    "ru": "Подтверждение Google",
+    "fr": "Vérification Google",
+    "de": "Google-Verifizierung"
+  },
+  "settings.seo.basic.googleHint": {
+    "ko": "Search Console content 값만 입력 (meta content=…)",
+    "en": "Only the content value from Search Console meta tag",
+    "ja": "Search Console の content 値のみ",
+    "zh": "仅填写 Search Console meta content 值",
+    "ru": "Только значение content из meta",
+    "fr": "Uniquement la valeur content du meta",
+    "de": "Nur content-Wert aus dem Meta-Tag"
+  },
+  "settings.seo.basic.naver": {
+    "ko": "네이버 사이트 소유 확인",
+    "en": "Naver site verification",
+    "ja": "Naverサイト確認",
+    "zh": "Naver 站点验证",
+    "ru": "Подтверждение Naver",
+    "fr": "Vérification Naver",
+    "de": "Naver-Verifizierung"
+  },
+  "settings.seo.basic.naverHint": {
+    "ko": "네이버 웹마스터 tools naver-site-verification content 값",
+    "en": "naver-site-verification content value",
+    "ja": "naver-site-verification の content 値",
+    "zh": "naver-site-verification content 值",
+    "ru": "Значение naver-site-verification",
+    "fr": "Valeur naver-site-verification",
+    "de": "naver-site-verification content-Wert"
+  },
+  "settings.seo.basic.bing": {
+    "ko": "빙 사이트 소유 확인",
+    "en": "Bing site verification",
+    "ja": "Bingサイト確認",
+    "zh": "Bing 站点验证",
+    "ru": "Подтверждение Bing",
+    "fr": "Vérification Bing",
+    "de": "Bing-Verifizierung"
+  },
+  "settings.seo.basic.bingHint": {
+    "ko": "Bing Webmaster msvalidate.01 값",
+    "en": "Bing Webmaster msvalidate.01 value",
+    "ja": "Bing Webmaster msvalidate.01 値",
+    "zh": "Bing Webmaster msvalidate.01 值",
+    "ru": "Значение msvalidate.01",
+    "fr": "Valeur msvalidate.01",
+    "de": "msvalidate.01-Wert"
+  },
+  "settings.seo.meta.title": {
+    "ko": "메인 페이지 Metatag",
+    "en": "Main page metatags",
+    "ja": "メインページ Metatag",
+    "zh": "主页 Metatag",
+    "ru": "Метатеги главной",
+    "fr": "Métatags page d'accueil",
+    "de": "Metatags Startseite"
+  },
+  "settings.seo.meta.titleTemplate": {
+    "ko": "Title 템플릿",
+    "en": "Title template",
+    "ja": "Title テンプレート",
+    "zh": "Title 模板",
+    "ru": "Шаблон title",
+    "fr": "Modèle de titre",
+    "de": "Title-Vorlage"
+  },
+  "settings.seo.meta.titleTemplateHint": {
+    "ko": "%s 가 페이지 제목으로 치환됩니다. 예: %s | 사이트명",
+    "en": "%s is replaced by the page title. e.g. %s | Site",
+    "ja": "%s がページタイトルに置換されます",
+    "zh": "%s 会被替换为页面标题",
+    "ru": "%s заменяется заголовком страницы",
+    "fr": "%s est remplacé par le titre de page",
+    "de": "%s wird durch Seitentitel ersetzt"
+  },
+  "settings.seo.og.title": {
+    "ko": "Open Graph (Facebook 등)",
+    "en": "Open Graph (Facebook etc.)",
+    "ja": "Open Graph (Facebook など)",
+    "zh": "Open Graph（Facebook 等）",
+    "ru": "Open Graph (Facebook и др.)",
+    "fr": "Open Graph (Facebook etc.)",
+    "de": "Open Graph (Facebook usw.)"
+  },
+  "settings.seo.social.title": {
+    "ko": "구글 소셜 프로필",
+    "en": "Social profiles",
+    "ja": "ソーシャルプロフィール",
+    "zh": "社交资料",
+    "ru": "Соцсети",
+    "fr": "Profils sociaux",
+    "de": "Social-Profile"
+  },
+  "settings.seo.naver.title": {
+    "ko": "네이버 채널",
+    "en": "Naver channels",
+    "ja": "Naver チャンネル",
+    "zh": "Naver 频道",
+    "ru": "Каналы Naver",
+    "fr": "Canaux Naver",
+    "de": "Naver-Kanäle"
+  },
+  "settings.seo.robots.title": {
+    "ko": "Robots.txt",
+    "en": "Robots.txt",
+    "ja": "Robots.txt",
+    "zh": "Robots.txt",
+    "ru": "Robots.txt",
+    "fr": "Robots.txt",
+    "de": "Robots.txt"
+  },
+  "settings.seo.robots.disallow": {
+    "ko": "Disallow 경로 (한 줄에 하나)",
+    "en": "Disallow paths (one per line)",
+    "ja": "Disallow パス（1行に1つ）",
+    "zh": "Disallow 路径（每行一个）",
+    "ru": "Disallow (по одному в строке)",
+    "fr": "Chemins Disallow (un par ligne)",
+    "de": "Disallow-Pfade (einer pro Zeile)"
+  },
+  "settings.seo.robots.disallowHint": {
+    "ko": "예: /api/ · /admin/",
+    "en": "e.g. /api/ · /admin/",
+    "ja": "例: /api/ · /admin/",
+    "zh": "例如 /api/ · /admin/",
+    "ru": "напр. /api/ · /admin/",
+    "fr": "ex. /api/ · /admin/",
+    "de": "z. B. /api/ · /admin/"
+  },
+  "settings.seo.robots.extra": {
+    "ko": "추가 robots 규칙 (자유 텍스트)",
+    "en": "Extra robots rules (free text)",
+    "ja": "追加 robots ルール",
+    "zh": "额外 robots 规则",
+    "ru": "Доп. правила robots",
+    "fr": "Règles robots supplémentaires",
+    "de": "Zusätzliche robots-Regeln"
+  },
+  "settings.seo.sitemap.title": {
+    "ko": "Sitemap 설정",
+    "en": "Sitemap settings",
+    "ja": "Sitemap 設定",
+    "zh": "Sitemap 设置",
+    "ru": "Настройки Sitemap",
+    "fr": "Paramètres Sitemap",
+    "de": "Sitemap-Einstellungen"
+  },
+  "settings.seo.sitemap.enabled": {
+    "ko": "Sitemap 사용",
+    "en": "Enable sitemap",
+    "ja": "Sitemap を使用",
+    "zh": "启用 Sitemap",
+    "ru": "Включить sitemap",
+    "fr": "Activer le sitemap",
+    "de": "Sitemap aktivieren"
+  },
+  "settings.seo.sitemap.includeBoards": {
+    "ko": "게시판 목록 포함",
+    "en": "Include board lists",
+    "ja": "掲示板一覧を含む",
+    "zh": "包含论坛列表",
+    "ru": "Включать доски",
+    "fr": "Inclure les forums",
+    "de": "Board-Listen einbeziehen"
+  },
+  "settings.seo.sitemap.includePosts": {
+    "ko": "게시글 포함",
+    "en": "Include posts",
+    "ja": "投稿を含む",
+    "zh": "包含帖子",
+    "ru": "Включать посты",
+    "fr": "Inclure les articles",
+    "de": "Beiträge einbeziehen"
+  },
+  "settings.seo.sitemap.postLimit": {
+    "ko": "게시글 최대 개수",
+    "en": "Max posts",
+    "ja": "投稿上限",
+    "zh": "帖子上限",
+    "ru": "Макс. постов",
+    "fr": "Max articles",
+    "de": "Max. Beiträge"
+  },
+  "settings.seo.sitemap.paths": {
+    "ko": "정적·수동 URL",
+    "en": "Static / manual URLs",
+    "ja": "静的・手動 URL",
+    "zh": "静态/手动 URL",
+    "ru": "Статические URL",
+    "fr": "URL statiques",
+    "de": "Statische URLs"
+  },
+  "settings.seo.rss.title": {
+    "ko": "RSS / Feed",
+    "en": "RSS / Feed",
+    "ja": "RSS / Feed",
+    "zh": "RSS / Feed",
+    "ru": "RSS / Feed",
+    "fr": "RSS / Feed",
+    "de": "RSS / Feed"
+  },
+  "settings.seo.rss.enabled": {
+    "ko": "RSS 사용 (/rss.xml)",
+    "en": "Enable RSS (/rss.xml)",
+    "ja": "RSS を使用 (/rss.xml)",
+    "zh": "启用 RSS (/rss.xml)",
+    "ru": "Включить RSS (/rss.xml)",
+    "fr": "Activer RSS (/rss.xml)",
+    "de": "RSS aktivieren (/rss.xml)"
+  },
+  "settings.seo.rss.feedTitle": {
+    "ko": "Feed 제목",
+    "en": "Feed title",
+    "ja": "Feed タイトル",
+    "zh": "Feed 标题",
+    "ru": "Заголовок ленты",
+    "fr": "Titre du flux",
+    "de": "Feed-Titel"
+  },
+  "settings.seo.rss.feedType": {
+    "ko": "Feed 형식",
+    "en": "Feed type",
+    "ja": "Feed 形式",
+    "zh": "Feed 类型",
+    "ru": "Тип ленты",
+    "fr": "Type de flux",
+    "de": "Feed-Typ"
+  },
+  "settings.seo.rss.maxItems": {
+    "ko": "최대 항목 수",
+    "en": "Max items",
+    "ja": "最大件数",
+    "zh": "最大条目数",
+    "ru": "Макс. записей",
+    "fr": "Nombre max",
+    "de": "Max. Einträge"
+  },
+  "settings.seo.rss.boardSlugs": {
+    "ko": "게시판 slug (쉼표 구분, 비우면 전체)",
+    "en": "Board slugs (comma-separated, empty = all)",
+    "ja": "掲示板 slug（カンマ区切り、空=全部）",
+    "zh": "论坛 slug（逗号分隔，空=全部）",
+    "ru": "Slug досок (через запятую)",
+    "fr": "Slugs forums (virgules)",
+    "de": "Board-Slugs (Komma)"
+  },
+  "settings.seo.rss.boardSlugsHint": {
+    "ko": "예: notice,update",
+    "en": "e.g. notice,update",
+    "ja": "例: notice,update",
+    "zh": "例如 notice,update",
+    "ru": "напр. notice,update",
+    "fr": "ex. notice,update",
+    "de": "z. B. notice,update"
+  },
+  "settings.seo.rss.description": {
+    "ko": "Feed 설명",
+    "en": "Feed description",
+    "ja": "Feed 説明",
+    "zh": "Feed 描述",
+    "ru": "Описание ленты",
+    "fr": "Description du flux",
+    "de": "Feed-Beschreibung"
+  },
+  "settings.seo.indexnow.title": {
+    "ko": "IndexNow 프로토콜",
+    "en": "IndexNow protocol",
+    "ja": "IndexNow プロトコル",
+    "zh": "IndexNow 协议",
+    "ru": "Протокол IndexNow",
+    "fr": "Protocole IndexNow",
+    "de": "IndexNow-Protokoll"
+  },
+  "settings.seo.indexnow.description": {
+    "ko": "Bing 등 검색엔진에 URL 변경을 즉시 알립니다. 키 파일: /indexnow/{key}.txt",
+    "en": "Notify search engines of URL changes immediately. Key file: /indexnow/{key}.txt",
+    "ja": "URL変更を検索エンジンに即通知。キー: /indexnow/{key}.txt",
+    "zh": "立即通知搜索引擎 URL 变更。密钥文件：/indexnow/{key}.txt",
+    "ru": "Мгновенное уведомление поисковиков. Ключ: /indexnow/{key}.txt",
+    "fr": "Notifier les moteurs immédiatement. Clé: /indexnow/{key}.txt",
+    "de": "Suchmaschinen sofort benachrichtigen. Schlüssel: /indexnow/{key}.txt"
+  },
+  "settings.seo.indexnow.enabled": {
+    "ko": "IndexNow 사용",
+    "en": "Enable IndexNow",
+    "ja": "IndexNow を使用",
+    "zh": "启用 IndexNow",
+    "ru": "Включить IndexNow",
+    "fr": "Activer IndexNow",
+    "de": "IndexNow aktivieren"
+  },
+  "settings.seo.indexnow.key": {
+    "ko": "API 키",
+    "en": "API key",
+    "ja": "APIキー",
+    "zh": "API 密钥",
+    "ru": "API-ключ",
+    "fr": "Clé API",
+    "de": "API-Schlüssel"
+  },
+  "settings.seo.indexnow.rotate": {
+    "ko": "키 재발급",
+    "en": "Rotate key",
+    "ja": "キー再発行",
+    "zh": "重新生成密钥",
+    "ru": "Сменить ключ",
+    "fr": "Régénérer la clé",
+    "de": "Schlüssel erneuern"
+  },
+  "settings.seo.structured.title": {
+    "ko": "구조화된 데이터 (JSON-LD)",
+    "en": "Structured data (JSON-LD)",
+    "ja": "構造化データ (JSON-LD)",
+    "zh": "结构化数据 (JSON-LD)",
+    "ru": "Структурированные данные (JSON-LD)",
+    "fr": "Données structurées (JSON-LD)",
+    "de": "Strukturierte Daten (JSON-LD)"
+  },
+  "settings.seo.structured.orgName": {
+    "ko": "조직명",
+    "en": "Organization name",
+    "ja": "組織名",
+    "zh": "组织名称",
+    "ru": "Название организации",
+    "fr": "Nom de l'organisation",
+    "de": "Organisationsname"
+  },
+  "settings.seo.structured.orgLogo": {
+    "ko": "조직 로고 URL",
+    "en": "Organization logo URL",
+    "ja": "組織ロゴURL",
+    "zh": "组织 Logo URL",
+    "ru": "URL логотипа организации",
+    "fr": "URL logo organisation",
+    "de": "Organisations-Logo-URL"
+  },
+  "settings.seo.structured.orgEmail": {
+    "ko": "조직 이메일",
+    "en": "Organization email",
+    "ja": "組織メール",
+    "zh": "组织邮箱",
+    "ru": "Email организации",
+    "fr": "E-mail organisation",
+    "de": "Organisations-E-Mail"
+  },
+  "settings.seo.structured.orgAddress": {
+    "ko": "조직 주소",
+    "en": "Organization address",
+    "ja": "組織住所",
+    "zh": "组织地址",
+    "ru": "Адрес организации",
+    "fr": "Adresse organisation",
+    "de": "Organisationsadresse"
+  },
+  "settings.seo.pages.title": {
+    "ko": "일반 페이지 SEO",
+    "en": "Page SEO overrides",
+    "ja": "一般ページ SEO",
+    "zh": "普通页面 SEO",
+    "ru": "SEO страниц",
+    "fr": "SEO des pages",
+    "de": "Seiten-SEO"
+  },
+  "settings.seo.pages.description": {
+    "ko": "경로별 제목·키워드·설명·OG·noindex를 지정합니다. 예: / · /legal · /support",
+    "en": "Per-path title, keywords, description, OG, noindex. e.g. / · /legal · /support",
+    "ja": "パスごとに title・keywords・description・OG・noindex",
+    "zh": "按路径设置标题、关键词、描述、OG、noindex",
+    "ru": "Title/keywords/description/OG/noindex по путям",
+    "fr": "Title/keywords/description/OG/noindex par chemin",
+    "de": "Title/keywords/description/OG/noindex pro Pfad"
+  },
+  "settings.seo.pages.entry": {
+    "ko": "페이지",
+    "en": "Page",
+    "ja": "ページ",
+    "zh": "页面",
+    "ru": "Страница",
+    "fr": "Page",
+    "de": "Seite"
+  },
+  "settings.seo.add": {
+    "ko": "추가",
+    "en": "Add",
+    "ja": "追加",
+    "zh": "添加",
+    "ru": "Добавить",
+    "fr": "Ajouter",
+    "de": "Hinzufügen"
+  },
+  "settings.seo.remove": {
+    "ko": "삭제",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Entfernen"
+  },
+  "settings.seo.pageLead": {
+    "ko": "검색 노출·공유 카드·robots/sitemap/RSS를 한곳에서 관리합니다. 탭별로 나눠 편집하세요.",
+    "en": "Manage search visibility, share cards, robots/sitemap/RSS in one place. Edit by tab.",
+    "ja": "検索露出・シェアカード・robots/sitemap/RSSを一括管理。タブで編集します。",
+    "zh": "在一处管理搜索曝光、分享卡片、robots/sitemap/RSS。按标签编辑。",
+    "ru": "Поиск, карточки шаринга, robots/sitemap/RSS — по вкладкам.",
+    "fr": "Visibilité, cartes de partage, robots/sitemap/RSS — par onglet.",
+    "de": "Sichtbarkeit, Share-Cards, robots/sitemap/RSS — per Tab."
+  },
+  "settings.seo.tab.basic": {
+    "ko": "기본",
+    "en": "Basic",
+    "ja": "基本",
+    "zh": "基本",
+    "ru": "Базовое",
+    "fr": "Base",
+    "de": "Basis"
+  },
+  "settings.seo.tab.meta": {
+    "ko": "메타·OG",
+    "en": "Meta & OG",
+    "ja": "メタ・OG",
+    "zh": "元数据·OG",
+    "ru": "Meta & OG",
+    "fr": "Meta & OG",
+    "de": "Meta & OG"
+  },
+  "settings.seo.tab.social": {
+    "ko": "소셜",
+    "en": "Social",
+    "ja": "ソーシャル",
+    "zh": "社交",
+    "ru": "Соцсети",
+    "fr": "Social",
+    "de": "Social"
+  },
+  "settings.seo.tab.robots": {
+    "ko": "Robots",
+    "en": "Robots",
+    "ja": "Robots",
+    "zh": "Robots",
+    "ru": "Robots",
+    "fr": "Robots",
+    "de": "Robots"
+  },
+  "settings.seo.tab.feeds": {
+    "ko": "Sitemap·RSS",
+    "en": "Sitemap & RSS",
+    "ja": "Sitemap・RSS",
+    "zh": "Sitemap·RSS",
+    "ru": "Sitemap и RSS",
+    "fr": "Sitemap & RSS",
+    "de": "Sitemap & RSS"
+  },
+  "settings.seo.tab.schema": {
+    "ko": "구조화",
+    "en": "Schema",
+    "ja": "構造化",
+    "zh": "结构化",
+    "ru": "Schema",
+    "fr": "Schema",
+    "de": "Schema"
+  },
+  "settings.seo.tab.pages": {
+    "ko": "페이지",
+    "en": "Pages",
+    "ja": "ページ",
+    "zh": "页面",
+    "ru": "Страницы",
+    "fr": "Pages",
+    "de": "Seiten"
+  },
+  "settings.seo.basic.intro": {
+    "ko": "사이트 URL·로고와 검색엔진 소유 확인 코드를 입력합니다.",
+    "en": "Set site URL, logo, and search-engine verification codes.",
+    "ja": "サイトURL・ロゴと検索エンジン確認コードを入力します。",
+    "zh": "设置网站 URL、Logo 与搜索引擎验证码。",
+    "ru": "URL, логотип и коды подтверждения.",
+    "fr": "URL, logo et codes de vérification.",
+    "de": "URL, Logo und Verifizierungscodes."
+  },
+  "settings.seo.basic.verifyTitle": {
+    "ko": "사이트 소유 확인",
+    "en": "Site ownership verification",
+    "ja": "サイト所有権の確認",
+    "zh": "网站所有权验证",
+    "ru": "Подтверждение сайта",
+    "fr": "Vérification du site",
+    "de": "Site-Verifizierung"
+  },
+  "settings.seo.meta.intro": {
+    "ko": "기본 문서 제목·설명과 Open Graph(공유 미리보기)를 설정합니다.",
+    "en": "Default document title/description and Open Graph share previews.",
+    "ja": "デフォルトのタイトル・説明と Open Graph を設定します。",
+    "zh": "设置默认标题/描述与 Open Graph 分享预览。",
+    "ru": "Title/description и Open Graph.",
+    "fr": "Title/description et Open Graph.",
+    "de": "Title/Description und Open Graph."
+  },
+  "settings.seo.social.intro": {
+    "ko": "sameAs(구조화 데이터)에 쓰이는 소셜 프로필 URL입니다.",
+    "en": "Social profile URLs used for structured data sameAs.",
+    "ja": "構造化データの sameAs に使う SNS URL です。",
+    "zh": "用于结构化数据 sameAs 的社交资料 URL。",
+    "ru": "URL профилей для sameAs.",
+    "fr": "URL de profils pour sameAs.",
+    "de": "Profil-URLs für sameAs."
+  },
+  "settings.seo.naver.intro": {
+    "ko": "네이버 채널·스토어 등 연동 URL입니다.",
+    "en": "Naver channel and store URLs.",
+    "ja": "Naver チャンネル・ストア URL。",
+    "zh": "Naver 频道与店铺 URL。",
+    "ru": "URL каналов Naver.",
+    "fr": "URL des canaux Naver.",
+    "de": "Naver-Kanal-URLs."
+  },
+  "settings.seo.robots.intro": {
+    "ko": "크롤러 허용 여부와 Disallow 경로를 관리합니다. 저장 후 /robots.txt 에 반영됩니다.",
+    "en": "Control crawl allow/disallow. Applied to /robots.txt after save.",
+    "ja": "クロール許可と Disallow。保存後 /robots.txt に反映。",
+    "zh": "控制爬虫允许/禁止。保存后写入 /robots.txt。",
+    "ru": "Разрешения для краулеров → /robots.txt.",
+    "fr": "Autorisations crawler → /robots.txt.",
+    "de": "Crawl-Regeln → /robots.txt."
+  },
+  "settings.seo.robots.indexDesc": {
+    "ko": "검색 결과에 사이트 페이지를 노출합니다.",
+    "en": "Allow pages to appear in search results.",
+    "ja": "検索結果への掲載を許可します。",
+    "zh": "允许页面出现在搜索结果中。",
+    "ru": "Показ в поиске.",
+    "fr": "Apparition dans les résultats.",
+    "de": "In Suchergebnissen anzeigen."
+  },
+  "settings.seo.robots.followDesc": {
+    "ko": "페이지 내 링크를 따라가도록 허용합니다.",
+    "en": "Allow crawlers to follow links on pages.",
+    "ja": "ページ内リンクの追跡を許可します。",
+    "zh": "允许爬虫跟随页面链接。",
+    "ru": "Следовать по ссылкам.",
+    "fr": "Suivre les liens.",
+    "de": "Links folgen."
+  },
+  "settings.seo.robots.extraHint": {
+    "ko": "Disallow: /path 형식 줄은 robots 규칙에 합쳐집니다.",
+    "en": "Lines like Disallow: /path are merged into robots rules.",
+    "ja": "Disallow: /path 形式の行をルールにマージします。",
+    "zh": "Disallow: /path 行会合并进 robots 规则。",
+    "ru": "Строки Disallow: /path добавляются в правила.",
+    "fr": "Les lignes Disallow: /path sont fusionnées.",
+    "de": "Zeilen Disallow: /path werden übernommen."
+  },
+  "settings.seo.structured.intro": {
+    "ko": "JSON-LD Organization / WebSite 노드와 조직 정보를 설정합니다.",
+    "en": "JSON-LD Organization / WebSite nodes and org details.",
+    "ja": "JSON-LD の Organization / WebSite と組織情報。",
+    "zh": "JSON-LD Organization / WebSite 与组织信息。",
+    "ru": "JSON-LD Organization / WebSite.",
+    "fr": "JSON-LD Organization / WebSite.",
+    "de": "JSON-LD Organization / WebSite."
+  },
+  "settings.seo.link.htmlSitemap": {
+    "ko": "HTML 사이트맵",
+    "en": "HTML sitemap",
+    "ja": "HTMLサイトマップ",
+    "zh": "HTML 站点地图",
+    "ru": "HTML-карта",
+    "fr": "Plan HTML",
+    "de": "HTML-Sitemap"
+  },
+  "settings.seo.toast.saved": {
+    "ko": "SEO 설정을 저장했습니다.",
+    "en": "SEO settings saved.",
+    "ja": "SEO設定を保存しました。",
+    "zh": "已保存 SEO 设置。",
+    "ru": "Настройки SEO сохранены.",
+    "fr": "Paramètres SEO enregistrés.",
+    "de": "SEO-Einstellungen gespeichert."
+  },
+  "settings.seo.toast.keyRotated": {
+    "ko": "IndexNow 키를 재발급했습니다.",
+    "en": "IndexNow key rotated.",
+    "ja": "IndexNowキーを再発行しました。",
+    "zh": "已重新生成 IndexNow 密钥。",
+    "ru": "Ключ IndexNow обновлён.",
+    "fr": "Clé IndexNow régénérée.",
+    "de": "IndexNow-Schlüssel erneuert."
+  },
+  "settings.seo.toast.invalidSiteUrl": {
+    "ko": "사이트 URL은 https:// 로 시작하는 절대 주소여야 합니다.",
+    "en": "Site URL must be an absolute address starting with https://.",
+    "ja": "サイトURLは https:// で始まる絶対アドレスである必要があります。",
+    "zh": "站点 URL 必须是以 https:// 开头的绝对地址。",
+    "ru": "URL сайта должен быть абсолютным адресом, начинающимся с https://.",
+    "fr": "L'URL du site doit être une adresse absolue commençant par https://.",
+    "de": "Die Website-URL muss eine absolute Adresse sein, die mit https:// beginnt."
+  },
+  "settings.seo.status.on": {
+    "ko": "SEO 사용 중 — 저장 시 즉시 반영됩니다.",
+    "en": "SEO enabled — changes apply on save.",
+    "ja": "SEO有効 — 保存で反映されます。",
+    "zh": "SEO 已启用 — 保存后生效。",
+    "ru": "SEO включён — сохраните для применения.",
+    "fr": "SEO activé — enregistrez pour appliquer.",
+    "de": "SEO aktiv — Speichern übernimmt Änderungen."
+  },
+  "settings.seo.status.off": {
+    "ko": "SEO 꺼짐 — 검색 노출이 제한될 수 있습니다.",
+    "en": "SEO off — search visibility may be limited.",
+    "ja": "SEOオフ — 検索露出が制限される場合があります。",
+    "zh": "SEO 关闭 — 搜索可见性可能受限。",
+    "ru": "SEO выкл. — видимость может быть ограничена.",
+    "fr": "SEO off — visibilité limitée possible.",
+    "de": "SEO aus — Sichtbarkeit evtl. eingeschränkt."
+  },
+  "settings.seo.saving": {
+    "ko": "저장 중…",
+    "en": "Saving…",
+    "ja": "保存中…",
+    "zh": "保存中…",
+    "ru": "Сохранение…",
+    "fr": "Enregistrement…",
+    "de": "Speichern…"
+  },
+  "settings.seo.empty": {
+    "ko": "항목이 없습니다. 추가 버튼을 눌러 등록하세요.",
+    "en": "No items. Use Add to create one.",
+    "ja": "項目がありません。追加してください。",
+    "zh": "暂无项目。点击添加。",
+    "ru": "Пусто. Нажмите «Добавить».",
+    "fr": "Vide. Cliquez sur Ajouter.",
+    "de": "Leer. Mit Hinzufügen anlegen."
+  },
+  "settings.chrome.title": {
+    "ko": "사이트 레이아웃",
+    "en": "Site layout",
+    "ja": "サイトレイアウト",
+    "zh": "站点布局",
+    "ru": "Макет сайта",
+    "fr": "Mise en page",
+    "de": "Website-Layout"
+  },
+  "settings.chrome.description": {
+    "ko": "사이드바·헤더 등 화면 구조와 기본 홈 배치 패키지를 선택합니다. 색상과 별개입니다.",
+    "en": "Choose shell structure (sidebar/header) and default home package. Separate from colors.",
+    "ja": "サイドバー/ヘッダーなど構造とホーム初期配置。色とは別です。",
+    "zh": "选择侧边栏/顶栏等结构与首页默认布局，与配色无关。",
+    "ru": "Структура (сайдбар/шапка) и пакет главной. Отдельно от цвета.",
+    "fr": "Structure (sidebar/en-tête) et pack d'accueil. Séparé des couleurs.",
+    "de": "Struktur (Sidebar/Header) und Start-Paket. Getrennt von Farben."
+  },
+  "settings.home.chrome": {
+    "ko": "레이아웃",
+    "en": "Layout",
+    "ja": "レイアウト",
+    "zh": "布局",
+    "ru": "Макет",
+    "fr": "Mise en page",
+    "de": "Layout"
+  },
+  "settings.home.template.portal": {
+    "ko": "포털 (여유)",
+    "en": "Portal (airy)",
+    "ja": "ポータル(ゆったり)",
+    "zh": "门户(宽松)",
+    "ru": "Портал (просто)",
+    "fr": "Portail (aéré)",
+    "de": "Portal (luftig)"
+  },
+  "settings.home.template.hub": {
+    "ko": "허브 (밀집)",
+    "en": "Hub (dense)",
+    "ja": "ハブ(高密度)",
+    "zh": "中心(紧凑)",
+    "ru": "Хаб (плотно)",
+    "fr": "Hub (dense)",
+    "de": "Hub (dicht)"
+  },
+  "settings.home.template.simple": {
+    "ko": "심플",
+    "en": "Simple",
+    "ja": "シンプル",
+    "zh": "简洁",
+    "ru": "Простой",
+    "fr": "Simple",
+    "de": "Einfach"
+  },
+  "settings.home.zone.full": {
+    "ko": "전체 너비",
+    "en": "Full width",
+    "ja": "全幅",
+    "zh": "全宽",
+    "ru": "На всю ширину",
+    "fr": "Pleine largeur",
+    "de": "Volle Breite"
+  },
+  "settings.home.zone.main": {
+    "ko": "본문",
+    "en": "Main",
+    "ja": "メイン",
+    "zh": "主栏",
+    "ru": "Основная",
+    "fr": "Principal",
+    "de": "Haupt"
+  },
+  "settings.home.zone.side": {
+    "ko": "사이드",
+    "en": "Side",
+    "ja": "サイド",
+    "zh": "侧栏",
+    "ru": "Боковая",
+    "fr": "Latéral",
+    "de": "Seite"
+  },
+  "settings.home.visibility.all": {
+    "ko": "모두",
+    "en": "Everyone",
+    "ja": "全員",
+    "zh": "所有人",
+    "ru": "Все",
+    "fr": "Tous",
+    "de": "Alle"
+  },
+  "settings.home.visibility.guest": {
+    "ko": "비로그인만",
+    "en": "Guests only",
+    "ja": "未ログインのみ",
+    "zh": "仅游客",
+    "ru": "Только гости",
+    "fr": "Invités seulement",
+    "de": "Nur Gäste"
+  },
+  "settings.home.visibility.member": {
+    "ko": "로그인만",
+    "en": "Members only",
+    "ja": "ログインのみ",
+    "zh": "仅会员",
+    "ru": "Только участники",
+    "fr": "Membres seulement",
+    "de": "Nur Mitglieder"
+  },
+  "settings.home.widget.site.hero": {
+    "ko": "히어로 배너",
+    "en": "Hero banner",
+    "ja": "ヒーロー",
+    "zh": "主横幅",
+    "ru": "Герой",
+    "fr": "Bannière héro",
+    "de": "Hero-Banner"
+  },
+  "settings.home.widget.site.slider": {
+    "ko": "이미지 슬라이더",
+    "en": "Image slider",
+    "ja": "画像スライダー",
+    "zh": "图片轮播",
+    "ru": "Слайдер изображений",
+    "fr": "Carrousel d'images",
+    "de": "Bildslider"
+  },
+  "settings.home.widget.site.welcome": {
+    "ko": "환영 패널",
+    "en": "Welcome panel",
+    "ja": "歓迎パネル",
+    "zh": "欢迎面板",
+    "ru": "Приветствие",
+    "fr": "Panneau d'accueil",
+    "de": "Willkommen"
+  },
+  "settings.home.widget.menu.shortcuts": {
+    "ko": "메뉴 바로가기",
+    "en": "Menu shortcuts",
+    "ja": "メニューショートカット",
+    "zh": "菜单快捷",
+    "ru": "Ярлыки меню",
+    "fr": "Raccourcis menu",
+    "de": "Menü-Shortcuts"
+  },
+  "settings.home.widget.auth.login-card": {
+    "ko": "로그인 카드",
+    "en": "Login card",
+    "ja": "ログインカード",
+    "zh": "登录卡片",
+    "ru": "Карточка входа",
+    "fr": "Carte de connexion",
+    "de": "Login-Karte"
+  },
+  "settings.home.widget.board.latest": {
+    "ko": "게시판 글 목록",
+    "en": "Board posts",
+    "ja": "掲示板一覧",
+    "zh": "版块帖子",
+    "ru": "Посты доски",
+    "fr": "Messages forum",
+    "de": "Board-Beiträge"
+  },
+  "settings.home.board.order": {
+    "ko": "정렬",
+    "en": "Sort",
+    "ja": "並び順",
+    "zh": "排序",
+    "ru": "Сортировка",
+    "fr": "Tri",
+    "de": "Sortierung"
+  },
+  "settings.home.board.orderLatest": {
+    "ko": "최신글",
+    "en": "Latest",
+    "ja": "最新",
+    "zh": "最新",
+    "ru": "Новые",
+    "fr": "Récents",
+    "de": "Neueste"
+  },
+  "settings.home.board.orderPopular": {
+    "ko": "인기글",
+    "en": "Popular",
+    "ja": "人気",
+    "zh": "热门",
+    "ru": "Популярные",
+    "fr": "Populaires",
+    "de": "Beliebt"
+  },
+  "settings.home.board.board": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "版块",
+    "ru": "Доска",
+    "fr": "Forum",
+    "de": "Board"
+  },
+  "settings.home.board.allBoards": {
+    "ko": "전체 게시판",
+    "en": "All boards",
+    "ja": "全掲示板",
+    "zh": "全部版块",
+    "ru": "Все доски",
+    "fr": "Tous les forums",
+    "de": "Alle Boards"
+  },
+  "settings.home.board.limit": {
+    "ko": "표시 개수",
+    "en": "Count",
+    "ja": "件数",
+    "zh": "显示数量",
+    "ru": "Количество",
+    "fr": "Nombre",
+    "de": "Anzahl"
+  },
+  "settings.home.board.title": {
+    "ko": "제목 (기본 언어)",
+    "en": "Title (default language)",
+    "ja": "タイトル(既定言語)",
+    "zh": "标题(默认语言)",
+    "ru": "Заголовок (осн. язык)",
+    "fr": "Titre (langue par défaut)",
+    "de": "Titel (Standardsprache)"
+  },
+  "settings.home.board.titlePlaceholder": {
+    "ko": "비우면 자동 제목",
+    "en": "Leave empty for automatic title",
+    "ja": "空なら自動",
+    "zh": "留空则自动标题",
+    "ru": "Пусто = авто",
+    "fr": "Vide = auto",
+    "de": "Leer = auto"
+  },
+  "settings.home.field.title": {
+    "ko": "제목 (기본 언어)",
+    "en": "Title (default language)",
+    "ja": "タイトル(既定言語)",
+    "zh": "标题(默认语言)",
+    "ru": "Заголовок (осн. язык)",
+    "fr": "Titre (langue par défaut)",
+    "de": "Titel (Standardsprache)"
+  },
+  "settings.home.field.subtitle": {
+    "ko": "부제 (기본 언어)",
+    "en": "Subtitle (default language)",
+    "ja": "サブタイトル(既定言語)",
+    "zh": "副标题(默认语言)",
+    "ru": "Подзаголовок",
+    "fr": "Sous-titre",
+    "de": "Untertitel"
+  },
+  "settings.home.field.subtitlePlaceholder": {
+    "ko": "선택 사항",
+    "en": "Optional",
+    "ja": "任意",
+    "zh": "可选",
+    "ru": "Необязательно",
+    "fr": "Facultatif",
+    "de": "Optional"
+  },
+  "settings.toast.saved": {
+    "ko": "저장되었습니다.",
+    "en": "Saved.",
+    "ja": "Saved.",
+    "zh": "Saved.",
+    "ru": "Saved.",
+    "fr": "Saved.",
+    "de": "Saved."
+  },
+  "settings.upload.invalidUrl": {
+    "ko": "http:// 또는 https:// 로 시작하는 주소를 입력하세요.",
+    "en": "Enter a URL starting with http:// or https://.",
+    "ja": "http:// または https:// で始まるURLを入力してください。",
+    "zh": "请输入以 http:// 或 https:// 开头的地址。",
+    "ru": "Введите URL, начинающийся с http:// или https://.",
+    "fr": "Saisissez une URL commençant par http:// ou https://.",
+    "de": "Geben Sie eine URL ein, die mit http:// oder https:// beginnt."
+  },
+  "settings.upload.invalidWidgetUrl": {
+    "ko": "https://… 또는 /경로만 입력하세요.",
+    "en": "Enter an https://… URL or a /path.",
+    "ja": "https://… または /パスを入力してください。",
+    "zh": "请输入 https://… 或 /路径。",
+    "ru": "Введите https://… или /путь.",
+    "fr": "Saisissez une URL https://… ou un /chemin.",
+    "de": "Geben Sie https://… oder /Pfad ein."
+  },
+  "settings.site.logoMode.label": {
+    "ko": "헤더 로고 표시",
+    "en": "Header logo display",
+    "ja": "ヘッダーロゴ表示",
+    "zh": "顶栏 Logo 显示",
+    "ru": "Логотип в шапке",
+    "fr": "Logo d'en-tête",
+    "de": "Header-Logo-Anzeige"
+  },
+  "settings.site.logoMode.hint": {
+    "ko": "헤더형 레이아웃(header / community) 상단에 표시됩니다. 로고 이미지는 아래 사이트 설정에서만 관리합니다(SEO 로고와 별개).",
+    "en": "Shown on header layouts (header / community). Logo image is managed only here in site settings (separate from SEO logo).",
+    "ja": "ヘッダー型レイアウトで表示。ロゴ画像はこのサイト設定のみ(SEOロゴとは別)。",
+    "zh": "在顶栏布局显示。Logo 仅在本站点设置中管理（与 SEO Logo 无关）。",
+    "ru": "В шапке header/community. Логотип только в настройках сайта (не SEO).",
+    "fr": "Affiché sur les layouts header. Logo géré ici uniquement (séparé du logo SEO).",
+    "de": "In Header-Layouts. Logo nur hier in Site-Einstellungen (getrennt vom SEO-Logo)."
+  },
+  "settings.site.logoMode.text": {
+    "ko": "텍스트만 (사이트명)",
+    "en": "Text only (site name)",
+    "ja": "テキストのみ（サイト名）",
+    "zh": "仅文字（站点名）",
+    "ru": "Только текст (название)",
+    "fr": "Texte seul (nom du site)",
+    "de": "Nur Text (Site-Name)"
+  },
+  "settings.site.logoMode.image": {
+    "ko": "이미지만",
+    "en": "Image only",
+    "ja": "画像のみ",
+    "zh": "仅图片",
+    "ru": "Только изображение",
+    "fr": "Image seule",
+    "de": "Nur Bild"
+  },
+  "settings.site.logoMode.both": {
+    "ko": "이미지 + 텍스트",
+    "en": "Image + text",
+    "ja": "画像 + テキスト",
+    "zh": "图片 + 文字",
+    "ru": "Изображение + текст",
+    "fr": "Image + texte",
+    "de": "Bild + Text"
+  },
+  "settings.site.logoWidth.label": {
+    "ko": "로고 너비 (px)",
+    "en": "Logo width (px)",
+    "ja": "ロゴ幅 (px)",
+    "zh": "Logo 宽度 (px)",
+    "ru": "Ширина логотипа (px)",
+    "fr": "Largeur du logo (px)",
+    "de": "Logo-Breite (px)"
+  },
+  "settings.site.logoWidth.hint": {
+    "ko": "0 = 비율 유지(auto). 최대 480. 입력 중 자동 보정 없음.",
+    "en": "0 = keep aspect ratio (auto). Max 480. No clamp while typing.",
+    "ja": "0 = 縦横比維持(auto)。最大480。入力中は補正しません。",
+    "zh": "0 = 保持比例(auto)。最大 480。输入过程中不强制修正。",
+    "ru": "0 = авто. Макс. 480.",
+    "fr": "0 = auto. Max 480.",
+    "de": "0 = Auto. Max. 480."
+  },
+  "settings.site.logoHeight.label": {
+    "ko": "로고 높이 (px)",
+    "en": "Logo height (px)",
+    "ja": "ロゴ高さ (px)",
+    "zh": "Logo 高度 (px)",
+    "ru": "Высота логотипа (px)",
+    "fr": "Hauteur du logo (px)",
+    "de": "Logo-Höhe (px)"
+  },
+  "settings.site.logoHeight.hint": {
+    "ko": "헤더 안 높이(px). 1–128, 기본 32. 입력 중 자동 보정 없음.",
+    "en": "Height in header (px). 1–128, default 32. No clamp while typing.",
+    "ja": "ヘッダー内の高さ(px)。1–128、既定32。入力中は補正しません。",
+    "zh": "顶栏内高度(px)。1–128，默认 32。输入过程中不强制修正。",
+    "ru": "Высота в шапке (px). 1–128, по умолчанию 32.",
+    "fr": "Hauteur dans l'en-tête (px). 1–128, défaut 32.",
+    "de": "Höhe im Header (px). 1–128, Standard 32."
+  },
+  "settings.site.logoUrl.label": {
+    "ko": "헤더 로고 이미지",
+    "en": "Header logo image",
+    "ja": "ヘッダーロゴ画像",
+    "zh": "顶栏 Logo 图片",
+    "ru": "Логотип шапки",
+    "fr": "Image du logo d'en-tête",
+    "de": "Header-Logo-Bild"
+  },
+  "settings.site.logoUrl.hint": {
+    "ko": "업로드 또는 URL. SEO 설정과 무관하게 헤더 전용입니다.",
+    "en": "Upload or paste URL. Header-only — independent of SEO settings.",
+    "ja": "アップロードまたはURL。SEO設定とは無関係のヘッダー専用。",
+    "zh": "上传或填写 URL。仅用于顶栏，与 SEO 无关。",
+    "ru": "Загрузка или URL. Только для шапки, не SEO.",
+    "fr": "Envoi ou URL. Réservé à l'en-tête, indépendant du SEO.",
+    "de": "Upload oder URL. Nur Header, unabhängig von SEO."
+  },
+  "settings.permission.manage": {
+    "ko": "사이트 설정 관리",
+    "en": "Manage site settings",
+    "ja": "サイト設定の管理",
+    "zh": "管理网站设置",
+    "ru": "Настройки сайта",
+    "fr": "Gérer les réglages",
+    "de": "Einstellungen verwalten"
+  },
+  "settings.seo.indexnow.rotateConfirm": {
+    "ko": "새 키가 바로 저장되고 기존 키는 더 이상 쓸 수 없습니다. 키 파일 주소도 바뀝니다.",
+    "en": "The new key is saved right away and the current key stops working. The key file URL changes too.",
+    "ja": "新しいキーはすぐに保存され、現在のキーは使えなくなります。キーファイルのURLも変わります。",
+    "zh": "新密钥会立即保存，当前密钥将失效。密钥文件地址也会改变。",
+    "ru": "Новый ключ сохраняется сразу, текущий перестаёт действовать. Адрес файла ключа тоже изменится.",
+    "fr": "La nouvelle clé est enregistrée tout de suite et la clé actuelle cesse de fonctionner. L’URL du fichier de clé change aussi.",
+    "de": "Der neue Schlüssel wird sofort gespeichert, der aktuelle funktioniert nicht mehr. Auch die URL der Schlüsseldatei ändert sich."
+  }
+}

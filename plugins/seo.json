@@ -1,0 +1,11 @@
+{
+  "seo.permission.manage": {
+    "ko": "SEO 관리",
+    "en": "Manage SEO",
+    "ja": "SEOの管理",
+    "zh": "管理SEO",
+    "ru": "Управление SEO",
+    "fr": "Gérer le SEO",
+    "de": "SEO verwalten"
+  }
+}

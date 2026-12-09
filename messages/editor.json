@@ -1,0 +1,326 @@
+{
+  "editor.placeholder": {
+    "ko": "내용을 입력하세요...",
+    "en": "Enter content...",
+    "ja": "内容を入力してください...",
+    "zh": "请输入内容...",
+    "ru": "Введите содержимое...",
+    "fr": "Saisissez le contenu...",
+    "de": "Inhalt eingeben..."
+  },
+  "editor.style": {
+    "ko": "텍스트 스타일",
+    "en": "Text style",
+    "ja": "テキストスタイル",
+    "zh": "文字样式",
+    "ru": "Стиль текста",
+    "fr": "Style de texte",
+    "de": "Textstil"
+  },
+  "editor.bold": {
+    "ko": "굵게",
+    "en": "Bold",
+    "ja": "太字",
+    "zh": "加粗",
+    "ru": "Жирный",
+    "fr": "Gras",
+    "de": "Fett"
+  },
+  "editor.italic": {
+    "ko": "기울임",
+    "en": "Italic",
+    "ja": "斜体",
+    "zh": "斜体",
+    "ru": "Курсив",
+    "fr": "Italique",
+    "de": "Kursiv"
+  },
+  "editor.underline": {
+    "ko": "밑줄",
+    "en": "Underline",
+    "ja": "下線",
+    "zh": "下划线",
+    "ru": "Подчёркнутый",
+    "fr": "Souligné",
+    "de": "Unterstrichen"
+  },
+  "editor.strike": {
+    "ko": "취소선",
+    "en": "Strikethrough",
+    "ja": "取り消し線",
+    "zh": "删除线",
+    "ru": "Зачёркнутый",
+    "fr": "Barré",
+    "de": "Durchgestrichen"
+  },
+  "editor.color": {
+    "ko": "글씨 색상",
+    "en": "Text color",
+    "ja": "文字色",
+    "zh": "文字颜色",
+    "ru": "Цвет текста",
+    "fr": "Couleur du texte",
+    "de": "Textfarbe"
+  },
+  "editor.colorReset": {
+    "ko": "색상 재설정",
+    "en": "Reset color",
+    "ja": "色をリセット",
+    "zh": "重置颜色",
+    "ru": "Сбросить цвет",
+    "fr": "Réinitialiser la couleur",
+    "de": "Farbe zurücksetzen"
+  },
+  "editor.colorCustom": {
+    "ko": "사용자 지정",
+    "en": "Custom",
+    "ja": "カスタム",
+    "zh": "自定义",
+    "ru": "Свой цвет",
+    "fr": "Personnalisé",
+    "de": "Benutzerdefiniert"
+  },
+  "editor.colorPick": {
+    "ko": "색상 선택",
+    "en": "Pick color",
+    "ja": "色を選択",
+    "zh": "选择颜色",
+    "ru": "Выбрать цвет",
+    "fr": "Choisir la couleur",
+    "de": "Farbe wählen"
+  },
+  "editor.heading": {
+    "ko": "제목",
+    "en": "Heading",
+    "ja": "見出し",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Überschrift"
+  },
+  "editor.paragraph": {
+    "ko": "본문",
+    "en": "Paragraph",
+    "ja": "本文",
+    "zh": "正文",
+    "ru": "Абзац",
+    "fr": "Paragraphe",
+    "de": "Absatz"
+  },
+  "editor.headingLevel": {
+    "ko": "제목 {level}",
+    "en": "Heading {level}",
+    "ja": "見出し {level}",
+    "zh": "标题 {level}",
+    "ru": "Заголовок {level}",
+    "fr": "Titre {level}",
+    "de": "Überschrift {level}"
+  },
+  "editor.align": {
+    "ko": "정렬",
+    "en": "Align",
+    "ja": "配置",
+    "zh": "对齐",
+    "ru": "Выравнивание",
+    "fr": "Alignement",
+    "de": "Ausrichtung"
+  },
+  "editor.alignLeft": {
+    "ko": "왼쪽 정렬",
+    "en": "Align left",
+    "ja": "左揃え",
+    "zh": "左对齐",
+    "ru": "По левому краю",
+    "fr": "Aligner à gauche",
+    "de": "Linksbündig"
+  },
+  "editor.alignCenter": {
+    "ko": "가운데 정렬",
+    "en": "Align center",
+    "ja": "中央揃え",
+    "zh": "居中对齐",
+    "ru": "По центру",
+    "fr": "Centrer",
+    "de": "Zentriert"
+  },
+  "editor.alignRight": {
+    "ko": "오른쪽 정렬",
+    "en": "Align right",
+    "ja": "右揃え",
+    "zh": "右对齐",
+    "ru": "По правому краю",
+    "fr": "Aligner à droite",
+    "de": "Rechtsbündig"
+  },
+  "editor.alignJustify": {
+    "ko": "양쪽 정렬",
+    "en": "Justify",
+    "ja": "両端揃え",
+    "zh": "两端对齐",
+    "ru": "По ширине",
+    "fr": "Justifier",
+    "de": "Blocksatz"
+  },
+  "editor.bulletList": {
+    "ko": "글머리 목록",
+    "en": "Bullet list",
+    "ja": "箇条書き",
+    "zh": "项目符号列表",
+    "ru": "Маркированный список",
+    "fr": "Liste à puces",
+    "de": "Aufzählung"
+  },
+  "editor.orderedList": {
+    "ko": "번호 목록",
+    "en": "Numbered list",
+    "ja": "番号付きリスト",
+    "zh": "编号列表",
+    "ru": "Нумерованный список",
+    "fr": "Liste numérotée",
+    "de": "Nummerierte Liste"
+  },
+  "editor.blockquote": {
+    "ko": "인용",
+    "en": "Quote",
+    "ja": "引用",
+    "zh": "引用",
+    "ru": "Цитата",
+    "fr": "Citation",
+    "de": "Zitat"
+  },
+  "editor.image": {
+    "ko": "이미지 업로드",
+    "en": "Upload image",
+    "ja": "画像アップロード",
+    "zh": "上传图片",
+    "ru": "Загрузить изображение",
+    "fr": "Téléverser une image",
+    "de": "Bild hochladen"
+  },
+  "editor.link": {
+    "ko": "링크",
+    "en": "Link",
+    "ja": "リンク",
+    "zh": "链接",
+    "ru": "Ссылка",
+    "fr": "Lien",
+    "de": "Link"
+  },
+  "editor.more": {
+    "ko": "더보기",
+    "en": "More",
+    "ja": "その他",
+    "zh": "更多",
+    "ru": "Ещё",
+    "fr": "Plus",
+    "de": "Mehr"
+  },
+  "editor.link.title": {
+    "ko": "링크 URL",
+    "en": "Link URL",
+    "ja": "リンクURL",
+    "zh": "链接网址",
+    "ru": "URL ссылки",
+    "fr": "URL du lien",
+    "de": "Link-URL"
+  },
+  "editor.link.hint": {
+    "ko": "비워두고 확인하면 링크가 해제됩니다.",
+    "en": "Leave empty and confirm to remove the link.",
+    "ja": "空欄で確認するとリンクが解除されます。",
+    "zh": "留空并确认将移除链接。",
+    "ru": "Оставьте поле пустым и подтвердите, чтобы удалить ссылку.",
+    "fr": "Laissez vide et confirmez pour retirer le lien.",
+    "de": "Leer lassen und bestätigen, um den Link zu entfernen."
+  },
+  "editor.hr": {
+    "ko": "구분선",
+    "en": "Divider",
+    "ja": "区切り線",
+    "zh": "分隔线",
+    "ru": "Разделитель",
+    "fr": "Séparateur",
+    "de": "Trennlinie"
+  },
+  "editor.sourceMode": {
+    "ko": "소스 모드",
+    "en": "Source mode",
+    "ja": "ソースモード",
+    "zh": "源码模式",
+    "ru": "Режим исходника",
+    "fr": "Mode source",
+    "de": "Quelltextmodus"
+  },
+  "editor.editorMode": {
+    "ko": "에디터 모드",
+    "en": "Editor mode",
+    "ja": "エディターモード",
+    "zh": "编辑器模式",
+    "ru": "Режим редактора",
+    "fr": "Mode éditeur",
+    "de": "Editor-Modus"
+  },
+  "editor.sourcePlaceholder": {
+    "ko": "JSON 소스를 직접 편집하세요...",
+    "en": "Edit the JSON source directly...",
+    "ja": "JSONソースを直接編集してください...",
+    "zh": "直接编辑 JSON 源码...",
+    "ru": "Редактируйте исходный JSON напрямую...",
+    "fr": "Modifiez directement la source JSON...",
+    "de": "JSON-Quelltext direkt bearbeiten..."
+  },
+  "editor.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "editor.confirm": {
+    "ko": "확인",
+    "en": "Confirm",
+    "ja": "確認",
+    "zh": "确认",
+    "ru": "Подтвердить",
+    "fr": "Confirmer",
+    "de": "Bestätigen"
+  },
+  "editor.toast.jsonError": {
+    "ko": "JSON 파싱 오류: 소스 형식을 확인하세요.",
+    "en": "JSON parse error: check the source format.",
+    "ja": "JSON解析エラー：ソース形式を確認してください。",
+    "zh": "JSON 解析错误：请检查源码格式。",
+    "ru": "Ошибка разбора JSON: проверьте формат.",
+    "fr": "Erreur d'analyse JSON : vérifiez le format.",
+    "de": "JSON-Analysefehler: Format prüfen."
+  },
+  "editor.toast.imageOnly": {
+    "ko": "이미지 파일만 업로드할 수 있습니다.",
+    "en": "Only image files can be uploaded.",
+    "ja": "画像ファイルのみアップロードできます。",
+    "zh": "只能上传图片文件。",
+    "ru": "Можно загружать только изображения.",
+    "fr": "Seuls les fichiers image peuvent être téléversés.",
+    "de": "Es können nur Bilddateien hochgeladen werden."
+  },
+  "editor.toast.tooLarge": {
+    "ko": "파일 크기는 10MB 이하여야 합니다.",
+    "en": "File size must be 10MB or less.",
+    "ja": "ファイルサイズは10MB以下にしてください。",
+    "zh": "文件大小不能超过 10MB。",
+    "ru": "Размер файла не должен превышать 10 МБ.",
+    "fr": "La taille du fichier ne doit pas dépasser 10 Mo.",
+    "de": "Die Dateigröße darf 10 MB nicht überschreiten."
+  },
+  "editor.toast.uploadFailed": {
+    "ko": "업로드에 실패했습니다.",
+    "en": "Upload failed.",
+    "ja": "アップロードに失敗しました。",
+    "zh": "上传失败。",
+    "ru": "Не удалось загрузить.",
+    "fr": "Échec du téléversement.",
+    "de": "Upload fehlgeschlagen."
+  }
+}

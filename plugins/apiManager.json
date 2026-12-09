@@ -1,0 +1,731 @@
+{
+  "apiManager.title": {
+    "ko": "API 관리",
+    "en": "API management",
+    "ja": "API管理",
+    "zh": "API 管理",
+    "ru": "Управление API",
+    "fr": "Gestion des API",
+    "de": "API-Verwaltung"
+  },
+  "apiManager.clients": {
+    "ko": "사용자",
+    "en": "Users",
+    "ja": "ユーザー",
+    "zh": "用户",
+    "ru": "Пользователи",
+    "fr": "Utilisateurs",
+    "de": "Benutzer"
+  },
+  "apiManager.keys": {
+    "ko": "API 키",
+    "en": "API keys",
+    "ja": "APIキー",
+    "zh": "API 密钥",
+    "ru": "Ключи API",
+    "fr": "Clés API",
+    "de": "API-Schlüssel"
+  },
+  "apiManager.policies": {
+    "ko": "API 정책",
+    "en": "API policies",
+    "ja": "APIポリシー",
+    "zh": "API 策略",
+    "ru": "Политики API",
+    "fr": "Règles API",
+    "de": "API-Richtlinien"
+  },
+  "apiManager.usage": {
+    "ko": "사용량",
+    "en": "Usage",
+    "ja": "使用量",
+    "zh": "用量",
+    "ru": "Использование",
+    "fr": "Utilisation",
+    "de": "Nutzung"
+  },
+  "apiManager.limitsHint": {
+    "ko": "빈 값은 추가 제한 없음. 분·초 제한은 고정 구간 기준이며 일 한도는 한국 시각 자정에 초기화됩니다.",
+    "en": "Blank means no additional limit. Fixed minute/second windows; daily quota resets at midnight KST.",
+    "ja": "空欄は追加制限なし。分・秒は固定区間、日次上限は韓国時間の午前0時にリセットされます。",
+    "zh": "留空表示无额外限制。分钟和秒采用固定窗口，每日配额于韩国时间午夜重置。",
+    "ru": "Пустое поле — без дополнительного ограничения. Фиксированные окна минут и секунд; суточная квота сбрасывается в полночь KST.",
+    "fr": "Vide : aucune limite supplémentaire. Fenêtres fixes par minute et seconde ; quota quotidien réinitialisé à minuit KST.",
+    "de": "Leer bedeutet keine zusätzliche Begrenzung. Feste Minuten- und Sekundenfenster; Tageskontingent wird um Mitternacht KST zurückgesetzt."
+  },
+  "apiManager.rpm": {
+    "ko": "분당 요청",
+    "en": "Requests per minute",
+    "ja": "毎分リクエスト数",
+    "zh": "每分钟请求数",
+    "ru": "Запросов в минуту",
+    "fr": "Requêtes par minute",
+    "de": "Anfragen pro Minute"
+  },
+  "apiManager.burst": {
+    "ko": "초당 요청",
+    "en": "Requests per second",
+    "ja": "毎秒リクエスト数",
+    "zh": "每秒请求数",
+    "ru": "Запросов в секунду",
+    "fr": "Requêtes par seconde",
+    "de": "Anfragen pro Sekunde"
+  },
+  "apiManager.daily": {
+    "ko": "일 한도",
+    "en": "Daily quota",
+    "ja": "日次上限",
+    "zh": "每日配额",
+    "ru": "Суточная квота",
+    "fr": "Quota quotidien",
+    "de": "Tageskontingent"
+  },
+  "apiManager.saveError": {
+    "ko": "저장에 실패했습니다. 입력값과 계정 상태를 확인해주세요.",
+    "en": "Could not save. Check the input and account status.",
+    "ja": "保存できませんでした。入力とアカウント状態を確認してください。",
+    "zh": "保存失败，请检查输入和账户状态。",
+    "ru": "Не удалось сохранить. Проверьте данные и состояние аккаунта.",
+    "fr": "Échec de l’enregistrement. Vérifiez les données et l’état du compte.",
+    "de": "Speichern fehlgeschlagen. Eingaben und Kontostatus prüfen."
+  },
+  "apiManager.issued": {
+    "ko": "키 발급 완료",
+    "en": "Key issued",
+    "ja": "キー発行完了",
+    "zh": "密钥已签发",
+    "ru": "Ключ создан",
+    "fr": "Clé créée",
+    "de": "Schlüssel erstellt"
+  },
+  "apiManager.once": {
+    "ko": "이 키는 지금만 표시됩니다. 안전하게 보관해주세요.",
+    "en": "This key is shown only once. Store it securely.",
+    "ja": "このキーは一度だけ表示されます。安全に保管してください。",
+    "zh": "此密钥仅显示一次，请妥善保管。",
+    "ru": "Ключ показывается только один раз. Сохраните его в безопасном месте.",
+    "fr": "Cette clé ne s’affiche qu’une fois. Conservez-la en lieu sûr.",
+    "de": "Dieser Schlüssel wird nur einmal angezeigt. Sicher aufbewahren."
+  },
+  "apiManager.secret": {
+    "ko": "발급된 API 키",
+    "en": "Issued API key",
+    "ja": "発行されたAPIキー",
+    "zh": "已签发的 API 密钥",
+    "ru": "Созданный ключ API",
+    "fr": "Clé API créée",
+    "de": "Erstellter API-Schlüssel"
+  },
+  "apiManager.close": {
+    "ko": "닫기",
+    "en": "Close",
+    "ja": "閉じる",
+    "zh": "关闭",
+    "ru": "Закрыть",
+    "fr": "Fermer",
+    "de": "Schließen"
+  },
+  "apiManager.issue": {
+    "ko": "키 발급",
+    "en": "Issue key",
+    "ja": "キーを発行",
+    "zh": "签发密钥",
+    "ru": "Создать ключ",
+    "fr": "Créer une clé",
+    "de": "Schlüssel erstellen"
+  },
+  "apiManager.edit": {
+    "ko": "편집",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Изменить",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "apiManager.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "apiManager.scopes": {
+    "ko": "허용할 API",
+    "en": "Allowed APIs",
+    "ja": "許可するAPI",
+    "zh": "允许的 API",
+    "ru": "Разрешённые API",
+    "fr": "API autorisées",
+    "de": "Erlaubte APIs"
+  },
+  "apiManager.expiresAt": {
+    "ko": "만료 일시 (한국 시각) · 비우면 만료 없음",
+    "en": "Expiry (KST) · blank for no expiry",
+    "ja": "有効期限（韓国時間）・空欄で無期限",
+    "zh": "到期时间（韩国时间）· 留空为永久",
+    "ru": "Срок (KST) · пусто — бессрочно",
+    "fr": "Expiration (KST) · vide : sans expiration",
+    "de": "Ablauf (KST) · leer: unbegrenzt"
+  },
+  "apiManager.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "apiManager.confirmRevoke": {
+    "ko": "이 키를 폐기할까요? 복원할 수 없습니다.",
+    "en": "Revoke this key? This cannot be undone.",
+    "ja": "このキーを失効しますか？元に戻せません。",
+    "zh": "撤销此密钥？此操作无法撤销。",
+    "ru": "Отозвать ключ? Это действие нельзя отменить.",
+    "fr": "Révoquer cette clé ? Cette action est irréversible.",
+    "de": "Diesen Schlüssel widerrufen? Dies kann nicht rückgängig gemacht werden."
+  },
+  "apiManager.empty": {
+    "ko": "데이터가 없습니다.",
+    "en": "No data.",
+    "ja": "データがありません。",
+    "zh": "暂无数据。",
+    "ru": "Нет данных.",
+    "fr": "Aucune donnée.",
+    "de": "Keine Daten."
+  },
+  "apiManager.keyId": {
+    "ko": "키 ID",
+    "en": "Key ID",
+    "ja": "キーID",
+    "zh": "密钥 ID",
+    "ru": "ID ключа",
+    "fr": "ID de clé",
+    "de": "Schlüssel-ID"
+  },
+  "apiManager.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "État",
+    "de": "Status"
+  },
+  "apiManager.active": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активен",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "apiManager.disabled": {
+    "ko": "비활성",
+    "en": "Disabled",
+    "ja": "無効",
+    "zh": "禁用",
+    "ru": "Отключён",
+    "fr": "Désactivé",
+    "de": "Deaktiviert"
+  },
+  "apiManager.revoked": {
+    "ko": "폐기",
+    "en": "Revoked",
+    "ja": "失効済み",
+    "zh": "已撤销",
+    "ru": "Отозван",
+    "fr": "Révoquée",
+    "de": "Widerrufen"
+  },
+  "apiManager.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "apiManager.revoke": {
+    "ko": "폐기",
+    "en": "Revoke",
+    "ja": "失効",
+    "zh": "撤销",
+    "ru": "Отозвать",
+    "fr": "Révoquer",
+    "de": "Widerrufen"
+  },
+  "apiManager.owner": {
+    "ko": "소유자",
+    "en": "Owner",
+    "ja": "所有者",
+    "zh": "所有者",
+    "ru": "Владелец",
+    "fr": "Propriétaire",
+    "de": "Inhaber"
+  },
+  "apiManager.operation": {
+    "ko": "API 액션",
+    "en": "API action",
+    "ja": "APIアクション",
+    "zh": "API 操作",
+    "ru": "Действие API",
+    "fr": "Action API",
+    "de": "API-Aktion"
+  },
+  "apiManager.add": {
+    "ko": "추가",
+    "en": "Add",
+    "ja": "追加",
+    "zh": "添加",
+    "ru": "Добавить",
+    "fr": "Ajouter",
+    "de": "Hinzufügen"
+  },
+  "apiManager.rangeError": {
+    "ko": "조회 범위를 확인해주세요. 분 집계는 24시간, 시간·일 집계는 30일까지 가능합니다.",
+    "en": "Check the range. Minute buckets support 24 hours; hour/day buckets support 30 days.",
+    "ja": "期間を確認してください。分単位は24時間、時間・日単位は30日までです。",
+    "zh": "请检查时间范围。分钟汇总最多 24 小时，小时和天汇总最多 30 天。",
+    "ru": "Проверьте период: поминутно — до 24 часов, по часам и дням — до 30 дней.",
+    "fr": "Vérifiez la période : 24 heures maximum par minute, 30 jours par heure ou jour.",
+    "de": "Zeitraum prüfen: Minutenansicht bis 24 Stunden, Stunden- und Tagesansicht bis 30 Tage."
+  },
+  "apiManager.usageHint": {
+    "ko": "이 서비스가 받은 API 요청을 집계합니다. 외부 서비스 호출 수와는 다르며, 장애 중에는 일부 기록이 누락될 수 있습니다.",
+    "en": "Counts API requests received by this service, not external service calls. Some records may be missing during outages.",
+    "ja": "このサービスが受信したAPIリクエスト数です。外部サービスの呼び出し数とは異なり、障害時は一部記録が欠落する場合があります。",
+    "zh": "统计本服务收到的 API 请求，与外部服务调用次数不同，故障期间可能缺少部分记录。",
+    "ru": "Запросы API, полученные этим сервисом. Не число внешних вызовов; при сбоях возможны пропуски.",
+    "fr": "Requêtes API reçues par ce service, pas les appels externes. Certaines données peuvent manquer lors de pannes.",
+    "de": "API-Anfragen an diesen Dienst, keine externen Aufrufe. Bei Ausfällen können Einträge fehlen."
+  },
+  "apiManager.from": {
+    "ko": "시작 (한국 시각)",
+    "en": "From (KST)",
+    "ja": "開始（韓国時間）",
+    "zh": "开始（韩国时间）",
+    "ru": "Начало (KST)",
+    "fr": "Début (KST)",
+    "de": "Von (KST)"
+  },
+  "apiManager.to": {
+    "ko": "종료 (한국 시각)",
+    "en": "To (KST)",
+    "ja": "終了（韓国時間）",
+    "zh": "结束（韩国时间）",
+    "ru": "Конец (KST)",
+    "fr": "Fin (KST)",
+    "de": "Bis (KST)"
+  },
+  "apiManager.unit": {
+    "ko": "집계 단위",
+    "en": "Bucket size",
+    "ja": "集計単位",
+    "zh": "汇总单位",
+    "ru": "Интервал",
+    "fr": "Intervalle",
+    "de": "Zeitintervall"
+  },
+  "apiManager.minute": {
+    "ko": "분",
+    "en": "Minute",
+    "ja": "分",
+    "zh": "分钟",
+    "ru": "Минута",
+    "fr": "Minute",
+    "de": "Minute"
+  },
+  "apiManager.hour": {
+    "ko": "시간",
+    "en": "Hour",
+    "ja": "時間",
+    "zh": "小时",
+    "ru": "Час",
+    "fr": "Heure",
+    "de": "Stunde"
+  },
+  "apiManager.day": {
+    "ko": "일",
+    "en": "Day",
+    "ja": "日",
+    "zh": "天",
+    "ru": "День",
+    "fr": "Jour",
+    "de": "Tag"
+  },
+  "apiManager.apply": {
+    "ko": "적용",
+    "en": "Apply",
+    "ja": "適用",
+    "zh": "应用",
+    "ru": "Применить",
+    "fr": "Appliquer",
+    "de": "Anwenden"
+  },
+  "apiManager.refresh": {
+    "ko": "새로고침",
+    "en": "Refresh",
+    "ja": "更新",
+    "zh": "刷新",
+    "ru": "Обновить",
+    "fr": "Actualiser",
+    "de": "Aktualisieren"
+  },
+  "apiManager.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Wird geladen…"
+  },
+  "apiManager.total": {
+    "ko": "전체 요청",
+    "en": "Total requests",
+    "ja": "全リクエスト",
+    "zh": "全部请求",
+    "ru": "Всего запросов",
+    "fr": "Total des requêtes",
+    "de": "Alle Anfragen"
+  },
+  "apiManager.succeeded": {
+    "ko": "성공",
+    "en": "Succeeded",
+    "ja": "成功",
+    "zh": "成功",
+    "ru": "Успешно",
+    "fr": "Réussies",
+    "de": "Erfolgreich"
+  },
+  "apiManager.failed": {
+    "ko": "실패",
+    "en": "Failed",
+    "ja": "失敗",
+    "zh": "失败",
+    "ru": "Ошибки",
+    "fr": "Échouées",
+    "de": "Fehlgeschlagen"
+  },
+  "apiManager.rejected": {
+    "ko": "차단",
+    "en": "Rejected",
+    "ja": "ブロック",
+    "zh": "已拦截",
+    "ru": "Отклонено",
+    "fr": "Rejetées",
+    "de": "Abgewiesen"
+  },
+  "apiManager.time": {
+    "ko": "시각 (KST)",
+    "en": "Time (KST)",
+    "ja": "時刻 (KST)",
+    "zh": "时间 (KST)",
+    "ru": "Время (KST)",
+    "fr": "Heure (KST)",
+    "de": "Zeit (KST)"
+  },
+  "apiManager.average": {
+    "ko": "평균 응답 (ms)",
+    "en": "Mean response (ms)",
+    "ja": "平均応答 (ms)",
+    "zh": "平均响应 (毫秒)",
+    "ru": "Средний ответ (мс)",
+    "fr": "Réponse moyenne (ms)",
+    "de": "Mittlere Antwortzeit (ms)"
+  },
+  "apiManager.account": {
+    "ko": "연결할 서비스 계정",
+    "en": "Service account",
+    "ja": "接続するサービスアカウント",
+    "zh": "关联服务账户",
+    "ru": "Сервисный аккаунт",
+    "fr": "Compte de service",
+    "de": "Dienstkonto"
+  },
+  "apiManager.accountHint": {
+    "ko": "이메일 또는 사용자 ID를 2자 이상 입력하세요",
+    "en": "Search email or user ID (at least 2 characters)",
+    "ja": "メールまたはユーザーIDを2文字以上入力",
+    "zh": "输入至少 2 个字符的邮箱或用户 ID",
+    "ru": "Поиск email или ID пользователя (от 2 символов)",
+    "fr": "E-mail ou identifiant utilisateur (2 caractères min.)",
+    "de": "E-Mail oder Benutzer-ID (mind. 2 Zeichen)"
+  },
+  "apiManager.emptyAccounts": {
+    "ko": "선택할 계정이 없습니다. 이메일·사용자 ID와 계정 상태를 확인하세요.",
+    "en": "No matching accounts. Check email, user ID and account status.",
+    "ja": "該当するアカウントがありません。メール・ユーザーIDと状態を確認してください。",
+    "zh": "没有匹配账户。请检查邮箱、用户 ID 和账户状态。",
+    "ru": "Нет подходящих аккаунтов. Проверьте email, ID и статус аккаунта.",
+    "fr": "Aucun compte correspondant. Vérifiez l’e-mail, l’identifiant et le statut du compte.",
+    "de": "Keine passenden Konten. E-Mail, Benutzer-ID und Kontostatus prüfen."
+  },
+  "apiManager.change": {
+    "ko": "변경",
+    "en": "Change",
+    "ja": "変更",
+    "zh": "更改",
+    "ru": "Изменить",
+    "fr": "Changer",
+    "de": "Ändern"
+  },
+  "apiManager.advanced": {
+    "ko": "키 전체 한도·만료 (선택)",
+    "en": "Key-wide limits and expiry (optional)",
+    "ja": "キー全体の上限・期限（任意）",
+    "zh": "密钥总限额和到期时间（可选）",
+    "ru": "Общий лимит ключа и срок (необязательно)",
+    "fr": "Limites globales de la clé et expiration (facultatif)",
+    "de": "Gesamtlimits und Ablauf des Schlüssels (optional)"
+  },
+  "apiManager.limits": {
+    "ko": "요청 한도",
+    "en": "Request limits",
+    "ja": "リクエスト上限",
+    "zh": "请求限额",
+    "ru": "Лимиты запросов",
+    "fr": "Limites de requêtes",
+    "de": "Anfragelimits"
+  },
+  "apiManager.addUser": {
+    "ko": "사용자 추가",
+    "en": "Add user",
+    "ja": "ユーザーを追加",
+    "zh": "添加用户",
+    "ru": "Добавить пользователя",
+    "fr": "Ajouter un utilisateur",
+    "de": "Benutzer hinzufügen"
+  },
+  "apiManager.back": {
+    "ko": "사용자 목록",
+    "en": "Users",
+    "ja": "ユーザー一覧",
+    "zh": "用户列表",
+    "ru": "Пользователи",
+    "fr": "Utilisateurs",
+    "de": "Benutzerliste"
+  },
+  "apiManager.remove": {
+    "ko": "제거",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "移除",
+    "ru": "Удалить",
+    "fr": "Retirer",
+    "de": "Entfernen"
+  },
+  "apiManager.scopeHint": {
+    "ko": "허용할 API를 체크하고 각각의 횟수를 입력하세요. 사용자·키 전체 한도와 공통 API 정책도 함께 적용됩니다.",
+    "en": "Check allowed APIs and set separate limits. User totals, key totals and shared API policies also apply.",
+    "ja": "許可するAPIを選び個別の上限を設定。ユーザー・キー全体の上限と共通ポリシーも適用されます。",
+    "zh": "勾选允许的 API 并分别设置限额。用户、密钥总限额及公共 API 策略仍然适用。",
+    "ru": "Выберите API и отдельные лимиты. Общие лимиты пользователя, ключа и API также действуют.",
+    "fr": "Cochez les API et définissez leurs limites. Les limites globales utilisateur, clé et API restent applicables.",
+    "de": "APIs auswählen und einzeln begrenzen. Gesamtlimits für Benutzer, Schlüssel und gemeinsame API-Regeln gelten weiterhin."
+  },
+  "apiManager.copy": {
+    "ko": "키 복사",
+    "en": "Copy key",
+    "ja": "キーをコピー",
+    "zh": "复制密钥",
+    "ru": "Копировать ключ",
+    "fr": "Copier la clé",
+    "de": "Schlüssel kopieren"
+  },
+  "apiManager.copied": {
+    "ko": "복사 완료",
+    "en": "Copied",
+    "ja": "コピー済み",
+    "zh": "已复制",
+    "ru": "Скопировано",
+    "fr": "Copiée",
+    "de": "Kopiert"
+  },
+  "apiManager.copyError": {
+    "ko": "복사하지 못했습니다. 키를 직접 선택해 복사해주세요.",
+    "en": "Could not copy. Select and copy the key manually.",
+    "ja": "コピーできません。キーを選択してコピーしてください。",
+    "zh": "无法复制，请手动选择并复制密钥。",
+    "ru": "Не удалось скопировать. Выделите и скопируйте ключ.",
+    "fr": "Copie impossible. Sélectionnez et copiez la clé.",
+    "de": "Kopieren fehlgeschlagen. Schlüssel manuell auswählen und kopieren."
+  },
+  "apiManager.period": {
+    "ko": "조회 기간",
+    "en": "Period",
+    "ja": "期間",
+    "zh": "查询时段",
+    "ru": "Период",
+    "fr": "Période",
+    "de": "Zeitraum"
+  },
+  "apiManager.period1": {
+    "ko": "최근 1시간",
+    "en": "Last hour",
+    "ja": "直近1時間",
+    "zh": "最近 1 小时",
+    "ru": "Последний час",
+    "fr": "Dernière heure",
+    "de": "Letzte Stunde"
+  },
+  "apiManager.period24": {
+    "ko": "최근 24시간",
+    "en": "Last 24 hours",
+    "ja": "直近24時間",
+    "zh": "最近 24 小时",
+    "ru": "Последние 24 часа",
+    "fr": "Dernières 24 heures",
+    "de": "Letzte 24 Stunden"
+  },
+  "apiManager.period168": {
+    "ko": "최근 7일",
+    "en": "Last 7 days",
+    "ja": "直近7日",
+    "zh": "最近 7 天",
+    "ru": "Последние 7 дней",
+    "fr": "7 derniers jours",
+    "de": "Letzte 7 Tage"
+  },
+  "apiManager.period720": {
+    "ko": "최근 30일",
+    "en": "Last 30 days",
+    "ja": "直近30日",
+    "zh": "最近 30 天",
+    "ru": "Последние 30 дней",
+    "fr": "30 derniers jours",
+    "de": "Letzte 30 Tage"
+  },
+  "apiManager.periodcustom": {
+    "ko": "기간 선택",
+    "en": "Custom range",
+    "ja": "期間を指定",
+    "zh": "自定义时段",
+    "ru": "Выбрать период",
+    "fr": "Période personnalisée",
+    "de": "Eigener Zeitraum"
+  },
+  "apiManager.autoRefresh": {
+    "ko": "15초마다 갱신 · 한국 시각",
+    "en": "Updates every 15s · KST",
+    "ja": "15秒ごと更新・韓国時間",
+    "zh": "每 15 秒刷新 · 韩国时间",
+    "ru": "Каждые 15 с · KST",
+    "fr": "Actualisation toutes les 15 s · KST",
+    "de": "Alle 15 s aktualisiert · KST"
+  },
+  "apiManager.filters": {
+    "ko": "사용자·API 필터",
+    "en": "User and API filters",
+    "ja": "ユーザー・APIフィルター",
+    "zh": "用户与 API 筛选",
+    "ru": "Фильтры пользователя и API",
+    "fr": "Filtres utilisateur et API",
+    "de": "Benutzer- und API-Filter"
+  },
+  "apiManager.allActions": {
+    "ko": "전체 API",
+    "en": "All APIs",
+    "ja": "すべてのAPI",
+    "zh": "全部 API",
+    "ru": "Все API",
+    "fr": "Toutes les API",
+    "de": "Alle APIs"
+  },
+  "apiManager.measurement": {
+    "ko": "집계 기준",
+    "en": "About these metrics",
+    "ja": "集計について",
+    "zh": "统计说明",
+    "ru": "О метриках",
+    "fr": "À propos des mesures",
+    "de": "Über diese Kennzahlen"
+  },
+  "apiManager.searchApi": {
+    "ko": "API 검색",
+    "en": "Search APIs",
+    "ja": "APIを検索",
+    "zh": "搜索 API",
+    "ru": "Поиск API",
+    "fr": "Rechercher une API",
+    "de": "APIs suchen"
+  },
+  "apiManager.noApis": {
+    "ko": "표시할 API가 없습니다. 플러그인에 선언된 API가 자동으로 표시됩니다.",
+    "en": "No APIs found. APIs declared by plugins appear automatically.",
+    "ja": "APIがありません。プラグインで宣言されたAPIが自動表示されます。",
+    "zh": "暂无 API。插件声明的 API 会自动显示。",
+    "ru": "API не найдены. Объявленные плагинами API появляются автоматически.",
+    "fr": "Aucune API. Les API déclarées par les plugins apparaissent automatiquement.",
+    "de": "Keine APIs gefunden. In Plugins deklarierte APIs erscheinen automatisch."
+  },
+  "apiManager.noExtraLimit": {
+    "ko": "추가 제한 없음",
+    "en": "No extra limit",
+    "ja": "追加制限なし",
+    "zh": "无额外限制",
+    "ru": "Без доп. лимита",
+    "fr": "Sans limite supplémentaire",
+    "de": "Kein Zusatzlimit"
+  },
+  "apiManager.selectApi": {
+    "ko": "허용할 API를 하나 이상 선택해주세요.",
+    "en": "Select at least one API.",
+    "ja": "APIを1つ以上選択してください。",
+    "zh": "请至少选择一个 API。",
+    "ru": "Выберите хотя бы один API.",
+    "fr": "Sélectionnez au moins une API.",
+    "de": "Mindestens eine API auswählen."
+  },
+  "apiManager.description": {
+    "ko": "API 설명 (선택)",
+    "en": "API description (optional)",
+    "ja": "APIの説明（任意）",
+    "zh": "API 说明（可选）",
+    "ru": "Описание API (необязательно)",
+    "fr": "Description de l’API (facultatif)",
+    "de": "API-Beschreibung (optional)"
+  },
+  "apiManager.descriptionHint": {
+    "ko": "예: 연결된 네이버 계정으로 카페 게시글 목록을 조회합니다.",
+    "en": "Example: List cafe articles using the connected Naver account.",
+    "ja": "例：接続したNaverアカウントでカフェの記事一覧を取得します。",
+    "zh": "例如：使用关联的 Naver 账户查询咖啡馆文章列表。",
+    "ru": "Например: список статей кафе через подключённый аккаунт Naver.",
+    "fr": "Exemple : lister les articles du café avec le compte Naver connecté.",
+    "de": "Beispiel: Café-Beiträge über das verbundene Naver-Konto abrufen."
+  },
+  "apiManager.catalogHint": {
+    "ko": "플러그인에서 제공하는 API입니다. 설명과 사용 한도를 관리할 수 있습니다.",
+    "en": "APIs provided by plugins. Manage their descriptions and usage limits.",
+    "ja": "プラグインが提供するAPIです。説明と利用上限を管理できます。",
+    "zh": "插件提供的 API。可管理说明和使用限额。",
+    "ru": "API плагинов. Управляйте описаниями и лимитами.",
+    "fr": "API fournies par les plugins. Gérez les descriptions et les limites.",
+    "de": "Von Plugins bereitgestellte APIs. Beschreibungen und Nutzungslimits verwalten."
+  },
+  "apiManager.codeDescription": {
+    "ko": "기본 설명 사용",
+    "en": "Use default description",
+    "ja": "標準の説明を使用",
+    "zh": "使用默认说明",
+    "ru": "Использовать описание по умолчанию",
+    "fr": "Utiliser la description par défaut",
+    "de": "Standardbeschreibung verwenden"
+  },
+  "apiManager.savedIt": {
+    "ko": "안전하게 보관했습니다",
+    "en": "I have saved it",
+    "ja": "安全に保管しました",
+    "zh": "我已妥善保存",
+    "ru": "Я сохранил ключ",
+    "fr": "Je l’ai enregistrée",
+    "de": "Ich habe ihn gespeichert"
+  }
+}

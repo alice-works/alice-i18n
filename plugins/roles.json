@@ -1,0 +1,362 @@
+{
+  "roles.list.title": {
+    "ko": "역할 관리",
+    "en": "Role management",
+    "ja": "役割管理",
+    "zh": "角色管理",
+    "ru": "Управление ролями",
+    "fr": "Gestion des rôles",
+    "de": "Rollenverwaltung"
+  },
+  "roles.list.subtitle": {
+    "ko": "역할 생성·편집·삭제, 권한 관리",
+    "en": "Create, edit, and delete roles; manage permissions",
+    "ja": "役割の作成・編集・削除、権限の管理",
+    "zh": "创建、编辑、删除角色，管理权限",
+    "ru": "Создание, редактирование и удаление ролей, управление правами",
+    "fr": "Créer, modifier et supprimer des rôles ; gérer les autorisations",
+    "de": "Rollen erstellen, bearbeiten und löschen; Berechtigungen verwalten"
+  },
+  "roles.list.panelTitle": {
+    "ko": "역할 목록",
+    "en": "Role list",
+    "ja": "役割一覧",
+    "zh": "角色列表",
+    "ru": "Список ролей",
+    "fr": "Liste des rôles",
+    "de": "Rollenliste"
+  },
+  "roles.list.searchPlaceholder": {
+    "ko": "역할명·설명 검색",
+    "en": "Search by role name or description",
+    "ja": "役割名・説明で検索",
+    "zh": "按角色名或说明搜索",
+    "ru": "Поиск по названию или описанию роли",
+    "fr": "Rechercher par nom ou description de rôle",
+    "de": "Nach Rollenname oder Beschreibung suchen"
+  },
+  "roles.list.createButton": {
+    "ko": "역할 생성",
+    "en": "Create role",
+    "ja": "役割を作成",
+    "zh": "创建角色",
+    "ru": "Создать роль",
+    "fr": "Créer un rôle",
+    "de": "Rolle erstellen"
+  },
+  "roles.list.empty": {
+    "ko": "역할이 없습니다.",
+    "en": "No roles.",
+    "ja": "役割がありません。",
+    "zh": "暂无角色。",
+    "ru": "Нет ролей.",
+    "fr": "Aucun rôle.",
+    "de": "Keine Rollen."
+  },
+  "roles.filter.statusPlaceholder": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "roles.active": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активна",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "roles.inactive": {
+    "ko": "비활성",
+    "en": "Inactive",
+    "ja": "無効",
+    "zh": "停用",
+    "ru": "Неактивна",
+    "fr": "Inactif",
+    "de": "Inaktiv"
+  },
+  "roles.col.name": {
+    "ko": "역할명",
+    "en": "Role name",
+    "ja": "役割名",
+    "zh": "角色名",
+    "ru": "Название роли",
+    "fr": "Nom du rôle",
+    "de": "Rollenname"
+  },
+  "roles.col.description": {
+    "ko": "설명",
+    "en": "Description",
+    "ja": "説明",
+    "zh": "说明",
+    "ru": "Описание",
+    "fr": "Description",
+    "de": "Beschreibung"
+  },
+  "roles.col.permissions": {
+    "ko": "권한",
+    "en": "Permissions",
+    "ja": "権限",
+    "zh": "权限",
+    "ru": "Права",
+    "fr": "Autorisations",
+    "de": "Berechtigungen"
+  },
+  "roles.col.userCount": {
+    "ko": "사용자 수",
+    "en": "User count",
+    "ja": "ユーザー数",
+    "zh": "用户数",
+    "ru": "Число пользователей",
+    "fr": "Nombre d'utilisateurs",
+    "de": "Benutzeranzahl"
+  },
+  "roles.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "roles.col.createdAt": {
+    "ko": "생성일",
+    "en": "Created",
+    "ja": "作成日",
+    "zh": "创建日期",
+    "ru": "Дата создания",
+    "fr": "Date de création",
+    "de": "Erstellungsdatum"
+  },
+  "roles.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "roles.action.edit": {
+    "ko": "편집",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Редактировать",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "roles.action.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "roles.confirmDelete": {
+    "ko": "\"{name}\" 역할을 삭제할까요?",
+    "en": "Delete the \"{name}\" role?",
+    "ja": "「{name}」役割を削除しますか？",
+    "zh": "要删除“{name}”角色吗？",
+    "ru": "Удалить роль «{name}»?",
+    "fr": "Supprimer le rôle « {name} » ?",
+    "de": "Rolle „{name}“ löschen?"
+  },
+  "roles.err.nameTaken": {
+    "ko": "이미 존재하는 역할명입니다.",
+    "en": "This role name already exists.",
+    "ja": "既に存在する役割名です。",
+    "zh": "该角色名已存在。",
+    "ru": "Роль с таким названием уже существует.",
+    "fr": "Ce nom de rôle existe déjà.",
+    "de": "Dieser Rollenname existiert bereits."
+  },
+  "roles.err.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "roles.err.adminLocked": {
+    "ko": "admin 역할은 삭제할 수 없습니다.",
+    "en": "The admin role cannot be deleted.",
+    "ja": "admin 役割は削除できません。",
+    "zh": "无法删除 admin 角色。",
+    "ru": "Роль admin нельзя удалить.",
+    "fr": "Le rôle admin ne peut pas être supprimé.",
+    "de": "Die Rolle „admin“ kann nicht gelöscht werden."
+  },
+  "roles.err.hasUsers": {
+    "ko": "사용자가 보유 중인 역할은 삭제할 수 없습니다.",
+    "en": "A role that is assigned to users cannot be deleted.",
+    "ja": "ユーザーが保有している役割は削除できません。",
+    "zh": "已分配给用户的角色无法删除。",
+    "ru": "Роль, назначенную пользователям, нельзя удалить.",
+    "fr": "Un rôle attribué à des utilisateurs ne peut pas être supprimé.",
+    "de": "Eine Rolle, die Benutzern zugewiesen ist, kann nicht gelöscht werden."
+  },
+  "roles.err.deleteFailed": {
+    "ko": "삭제에 실패했습니다.",
+    "en": "Failed to delete.",
+    "ja": "削除に失敗しました。",
+    "zh": "删除失败。",
+    "ru": "Не удалось удалить.",
+    "fr": "Échec de la suppression.",
+    "de": "Löschen fehlgeschlagen."
+  },
+  "roles.form.createTitle": {
+    "ko": "역할 생성",
+    "en": "Create role",
+    "ja": "役割の作成",
+    "zh": "创建角色",
+    "ru": "Создание роли",
+    "fr": "Créer un rôle",
+    "de": "Rolle erstellen"
+  },
+  "roles.form.editTitle": {
+    "ko": "역할 편집 — {name}",
+    "en": "Edit role — {name}",
+    "ja": "役割の編集 — {name}",
+    "zh": "编辑角色 — {name}",
+    "ru": "Редактирование роли — {name}",
+    "fr": "Modifier le rôle — {name}",
+    "de": "Rolle bearbeiten — {name}"
+  },
+  "roles.form.nameLabel": {
+    "ko": "역할명",
+    "en": "Role name",
+    "ja": "役割名",
+    "zh": "角色名",
+    "ru": "Название роли",
+    "fr": "Nom du rôle",
+    "de": "Rollenname"
+  },
+  "roles.form.namePlaceholder": {
+    "ko": "예: manager",
+    "en": "e.g. manager",
+    "ja": "例: manager",
+    "zh": "例如：manager",
+    "ru": "напр. manager",
+    "fr": "ex. : manager",
+    "de": "z. B. manager"
+  },
+  "roles.form.nameHint": {
+    "ko": "권한 식별용 슬러그(영문). 화면 표시명은 아래 다국어에서 설정합니다.",
+    "en": "Permission slug (English). Set display names in i18n below.",
+    "ja": "権限用スラッグ(英字)。表示名は下の多言語で設定。",
+    "zh": "权限标识(英文)。显示名在下方多语言中设置。",
+    "ru": "Слаг для прав (англ.). Отображаемые имена — в i18n ниже.",
+    "fr": "Slug de permission (anglais). Noms affichés dans l'i18n ci-dessous.",
+    "de": "Berechtigungs-Slug (EN). Anzeigenamen unten unter i18n."
+  },
+  "roles.form.descriptionLabel": {
+    "ko": "설명",
+    "en": "Description",
+    "ja": "説明",
+    "zh": "说明",
+    "ru": "Описание",
+    "fr": "Description",
+    "de": "Beschreibung"
+  },
+  "roles.form.permissionsAll": {
+    "ko": "어드민은 모든 권한을 가집니다.",
+    "en": "Admin has every permission.",
+    "ja": "管理者はすべての権限を持ちます。",
+    "zh": "管理员拥有全部权限。",
+    "ru": "У администратора есть все права.",
+    "fr": "L'admin a toutes les autorisations.",
+    "de": "Admin hat alle Berechtigungen."
+  },
+  "roles.form.permissionsEmpty": {
+    "ko": "등록된 권한이 없습니다.",
+    "en": "No permissions are registered.",
+    "ja": "登録された権限はありません。",
+    "zh": "没有已注册的权限。",
+    "ru": "Нет зарегистрированных прав.",
+    "fr": "Aucune autorisation enregistrée.",
+    "de": "Keine Berechtigungen registriert."
+  },
+  "roles.form.permissionsLabel": {
+    "ko": "권한",
+    "en": "Permissions",
+    "ja": "権限",
+    "zh": "权限",
+    "ru": "Права",
+    "fr": "Autorisations",
+    "de": "Berechtigungen"
+  },
+  "roles.form.activeLabel": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активна",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "roles.form.create": {
+    "ko": "생성",
+    "en": "Create",
+    "ja": "作成",
+    "zh": "创建",
+    "ru": "Создать",
+    "fr": "Créer",
+    "de": "Erstellen"
+  },
+  "roles.form.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "roles.form.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "roles.err.invalidPermission": {
+    "ko": "등록되지 않은 권한이 포함되어 있습니다.",
+    "en": "This includes an unknown permission.",
+    "ja": "未登録の権限が含まれています。",
+    "zh": "包含未注册的权限。",
+    "ru": "Указано неизвестное разрешение.",
+    "fr": "Une permission inconnue est incluse.",
+    "de": "Enthält eine unbekannte Berechtigung."
+  },
+  "roles.permission.adminAccess": {
+    "ko": "관리자 페이지 접근",
+    "en": "Access admin pages",
+    "ja": "管理ページへのアクセス",
+    "zh": "访问管理页面",
+    "ru": "Доступ к админ-панели",
+    "fr": "Accéder à l'administration",
+    "de": "Zugriff auf Admin-Seiten"
+  },
+  "roles.permission.manage": {
+    "ko": "등급 관리",
+    "en": "Manage roles",
+    "ja": "等級の管理",
+    "zh": "管理等级",
+    "ru": "Управление ролями",
+    "fr": "Gérer les rôles",
+    "de": "Rollen verwalten"
+  }
+}

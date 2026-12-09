@@ -1,0 +1,371 @@
+{
+  "common.language": {
+    "ko": "언어",
+    "en": "Language",
+    "ja": "言語",
+    "zh": "语言",
+    "ru": "Язык",
+    "fr": "Langue",
+    "de": "Sprache"
+  },
+  "common.theme": {
+    "ko": "테마",
+    "en": "Theme",
+    "ja": "テーマ",
+    "zh": "主题",
+    "ru": "Тема",
+    "fr": "Thème",
+    "de": "Thema"
+  },
+  "common.confirm": {
+    "ko": "확인",
+    "en": "Confirm",
+    "ja": "確認",
+    "zh": "确认",
+    "ru": "Подтвердить",
+    "fr": "Confirmer",
+    "de": "Bestätigen"
+  },
+  "common.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "common.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Wird geladen…"
+  },
+  "common.close": {
+    "ko": "닫기",
+    "en": "Close",
+    "ja": "閉じる",
+    "zh": "关闭",
+    "ru": "Закрыть",
+    "fr": "Fermer",
+    "de": "Schließen"
+  },
+  "common.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "common.retry": {
+    "ko": "다시 시도",
+    "en": "Retry",
+    "ja": "再試行",
+    "zh": "重试",
+    "ru": "Повторить",
+    "fr": "Réessayer",
+    "de": "Erneut versuchen"
+  },
+  "common.loadFailed": {
+    "ko": "불러오지 못했습니다.",
+    "en": "Failed to load.",
+    "ja": "読み込めませんでした。",
+    "zh": "加载失败。",
+    "ru": "Не удалось загрузить.",
+    "fr": "Échec du chargement.",
+    "de": "Laden fehlgeschlagen."
+  },
+  "common.saved": {
+    "ko": "저장했습니다.",
+    "en": "Saved.",
+    "ja": "保存しました。",
+    "zh": "已保存。",
+    "ru": "Сохранено.",
+    "fr": "Enregistré.",
+    "de": "Gespeichert."
+  },
+  "common.more": {
+    "ko": "더보기",
+    "en": "More",
+    "ja": "その他",
+    "zh": "更多",
+    "ru": "Ещё",
+    "fr": "Plus",
+    "de": "Mehr"
+  },
+  "common.unsaved": {
+    "ko": "저장하지 않은 변경 사항이 있습니다. 이 페이지를 떠날까요?",
+    "en": "You have unsaved changes. Leave this page?",
+    "ja": "保存されていない変更があります。このページを離れますか？",
+    "zh": "有未保存的更改。要离开此页面吗？",
+    "ru": "Есть несохранённые изменения. Покинуть страницу?",
+    "fr": "Vous avez des modifications non enregistrées. Quitter cette page ?",
+    "de": "Es gibt ungespeicherte Änderungen. Seite verlassen?"
+  },
+  "common.cannotUndo": {
+    "ko": "이 작업은 되돌릴 수 없습니다.",
+    "en": "This cannot be undone.",
+    "ja": "この操作は元に戻せません。",
+    "zh": "此操作无法撤销。",
+    "ru": "Это действие нельзя отменить.",
+    "fr": "Cette action est irréversible.",
+    "de": "Dies kann nicht rückgängig gemacht werden."
+  },
+  "common.sidebar": {
+    "ko": "사이드바",
+    "en": "Sidebar",
+    "ja": "サイドバー",
+    "zh": "侧边栏",
+    "ru": "Боковая панель",
+    "fr": "Barre latérale",
+    "de": "Seitenleiste"
+  },
+  "common.sidebarOpen": {
+    "ko": "사이드바 열기",
+    "en": "Open sidebar",
+    "ja": "サイドバーを開く",
+    "zh": "打开侧边栏",
+    "ru": "Открыть боковую панель",
+    "fr": "Ouvrir la barre latérale",
+    "de": "Seitenleiste öffnen"
+  },
+  "common.sidebarClose": {
+    "ko": "사이드바 닫기",
+    "en": "Close sidebar",
+    "ja": "サイドバーを閉じる",
+    "zh": "关闭侧边栏",
+    "ru": "Закрыть боковую панель",
+    "fr": "Fermer la barre latérale",
+    "de": "Seitenleiste schließen"
+  },
+  "common.primaryNav": {
+    "ko": "주 메뉴",
+    "en": "Main navigation",
+    "ja": "メインナビゲーション",
+    "zh": "主导航",
+    "ru": "Основная навигация",
+    "fr": "Navigation principale",
+    "de": "Hauptnavigation"
+  },
+  "captcha.title": {
+    "ko": "보안 확인",
+    "en": "Security check",
+    "ja": "セキュリティ確認",
+    "zh": "安全验证",
+    "ru": "Проверка безопасности",
+    "fr": "Vérification de sécurité",
+    "de": "Sicherheitsprüfung"
+  },
+  "captcha.done": {
+    "ko": "인증 완료",
+    "en": "Verified",
+    "ja": "認証完了",
+    "zh": "验证完成",
+    "ru": "Проверено",
+    "fr": "Vérifié",
+    "de": "Bestätigt"
+  },
+  "captcha.body": {
+    "ko": "인증을 클릭하면 퀴즈가 시작됩니다.",
+    "en": "Click verify to start the challenge.",
+    "ja": "認証をクリックするとクイズが始まります。",
+    "zh": "点击验证后开始测验。",
+    "ru": "Нажмите «Проверить», чтобы начать.",
+    "fr": "Cliquez pour lancer le défi.",
+    "de": "Klicken Sie auf Prüfen, um zu starten."
+  },
+  "captcha.body.done": {
+    "ko": "잠시 후 자동으로 닫힙니다.",
+    "en": "This will close automatically.",
+    "ja": "しばらくすると自動で閉じます。",
+    "zh": "即将自动关闭。",
+    "ru": "Окно закроется автоматически.",
+    "fr": "Cette fenêtre se fermera automatiquement.",
+    "de": "Dieses Fenster schließt sich automatisch."
+  },
+  "captcha.start": {
+    "ko": "인증 시작하기",
+    "en": "Start verification",
+    "ja": "認証を開始",
+    "zh": "开始验证",
+    "ru": "Начать проверку",
+    "fr": "Commencer",
+    "de": "Prüfung starten"
+  },
+  "theme.system": {
+    "ko": "시스템",
+    "en": "System",
+    "ja": "システム",
+    "zh": "系统",
+    "ru": "Система",
+    "fr": "Système",
+    "de": "System"
+  },
+  "theme.dark": {
+    "ko": "다크",
+    "en": "Dark",
+    "ja": "ダーク",
+    "zh": "深色",
+    "ru": "Тёмная",
+    "fr": "Sombre",
+    "de": "Dunkel"
+  },
+  "theme.light": {
+    "ko": "라이트",
+    "en": "Light",
+    "ja": "ライト",
+    "zh": "浅色",
+    "ru": "Светлая",
+    "fr": "Clair",
+    "de": "Hell"
+  },
+  "theme.preset.default.name": {
+    "ko": "사이드바 + 레일",
+    "en": "Sidebar + rail",
+    "ja": "サイドバー + レール",
+    "zh": "侧边栏 + 轨",
+    "ru": "Сайдбар + рельс",
+    "fr": "Sidebar + rail",
+    "de": "Sidebar + Rail"
+  },
+  "theme.preset.default.desc": {
+    "ko": "사이드바",
+    "en": "Sidebar",
+    "ja": "サイドバー",
+    "zh": "侧边栏",
+    "ru": "Сайдбар",
+    "fr": "Sidebar",
+    "de": "Sidebar"
+  },
+  "theme.preset.brown.name": {
+    "ko": "브라운",
+    "en": "Brown",
+    "ja": "ブラウン",
+    "zh": "棕色",
+    "ru": "Коричневый",
+    "fr": "Marron",
+    "de": "Braun"
+  },
+  "theme.preset.brown.desc": {
+    "ko": "따뜻한 갈색 계열 강조 팔레트",
+    "en": "Warm brown accent palette",
+    "ja": "温かみのあるブラウン系アクセントパレット",
+    "zh": "温暖的棕色系强调调色板",
+    "ru": "Тёплая коричневая акцентная палитра",
+    "fr": "Palette d'accent brun chaud",
+    "de": "Warme braune Akzentpalette"
+  },
+  "theme.preset.ocean-blue.name": {
+    "ko": "오션 블루",
+    "en": "Ocean Blue",
+    "ja": "オーシャンブルー",
+    "zh": "海洋蓝",
+    "ru": "Океанский синий",
+    "fr": "Bleu océan",
+    "de": "Ozeanblau"
+  },
+  "theme.preset.ocean-blue.desc": {
+    "ko": "청록 계열 강조 팔레트",
+    "en": "Teal accent palette",
+    "ja": "ティール系アクセントパレット",
+    "zh": "青色系强调调色板",
+    "ru": "Бирюзовая акцентная палитра",
+    "fr": "Palette d'accent turquoise",
+    "de": "Türkise Akzentpalette"
+  },
+  "theme.preset.pink.name": {
+    "ko": "핑크",
+    "en": "Pink",
+    "ja": "ピンク",
+    "zh": "粉色",
+    "ru": "Розовый",
+    "fr": "Rose",
+    "de": "Pink"
+  },
+  "theme.preset.pink.desc": {
+    "ko": "분홍 계열 강조 팔레트",
+    "en": "Pink accent palette",
+    "ja": "ピンク系アクセントパレット",
+    "zh": "粉色系强调调色板",
+    "ru": "Розовая акцентная палитра",
+    "fr": "Palette d'accent rose",
+    "de": "Rosa Akzentpalette"
+  },
+  "theme.preset.sakura.name": {
+    "ko": "연한핑크",
+    "en": "Light Pink",
+    "ja": "薄ピンク",
+    "zh": "浅粉",
+    "ru": "Светло-розовый",
+    "fr": "Rose clair",
+    "de": "Hellrosa"
+  },
+  "theme.preset.sakura.desc": {
+    "ko": "벚꽃 계열 연분홍 강조 팔레트",
+    "en": "Cherry-blossom light-pink accent palette",
+    "ja": "桜系の淡いピンクのアクセントパレット",
+    "zh": "樱花系浅粉强调调色板",
+    "ru": "Нежно-розовая акцентная палитра в стиле сакуры",
+    "fr": "Palette d'accent rose pâle façon cerisier",
+    "de": "Zartrosa Akzentpalette im Kirschblüten-Stil"
+  },
+  "theme.preset.wine.name": {
+    "ko": "와인",
+    "en": "Wine",
+    "ja": "ワイン",
+    "zh": "酒红",
+    "ru": "Винный",
+    "fr": "Bordeaux",
+    "de": "Weinrot"
+  },
+  "theme.preset.wine.desc": {
+    "ko": "깊은 버건디 계열 강조 팔레트",
+    "en": "Deep burgundy accent palette",
+    "ja": "深いバーガンディ系アクセントパレット",
+    "zh": "深勃艮第红强调调色板",
+    "ru": "Глубокая бордовая акцентная палитра",
+    "fr": "Palette d'accent bordeaux profond",
+    "de": "Tiefe Burgunder-Akzentpalette"
+  },
+  "theme.preset.header.name": {
+    "ko": "포탈",
+    "en": "Portal",
+    "ja": "ポータル",
+    "zh": "门户",
+    "ru": "Портал",
+    "fr": "Portail",
+    "de": "Portal"
+  },
+  "theme.preset.header.desc": {
+    "ko": "상단 헤더 메뉴 + 포털형 메인",
+    "en": "Top header nav + portal home",
+    "ja": "上部ヘッダーナビ + ポータルホーム",
+    "zh": "顶部导航 + 门户首页",
+    "ru": "Верхнее меню + портальная главная",
+    "fr": "Navigation haut de page + accueil portail",
+    "de": "Obere Navigation + Portal-Startseite"
+  },
+  "theme.preset.community.name": {
+    "ko": "커뮤니티",
+    "en": "Community",
+    "ja": "コミュニティ",
+    "zh": "社区",
+    "ru": "Сообщество",
+    "fr": "Communauté",
+    "de": "Community"
+  },
+  "theme.preset.community.desc": {
+    "ko": "헤더 + 디시형 종합 메인(다수 최신글 블록)",
+    "en": "Header + dense multi-board home",
+    "ja": "ヘッダー + 多掲示板まとめホーム",
+    "zh": "顶栏 + 多版块综合首页",
+    "ru": "Шапка + плотная главная с несколькими досками",
+    "fr": "En-tête + accueil dense multi-forums",
+    "de": "Header + dichte Multi-Board-Startseite"
+  }
+}

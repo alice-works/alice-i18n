@@ -1,0 +1,1145 @@
+{
+  "members.list.title": {
+    "ko": "회원 관리",
+    "en": "Member management",
+    "ja": "会員管理",
+    "zh": "会员管理",
+    "ru": "Управление участниками",
+    "fr": "Gestion des membres",
+    "de": "Mitgliederverwaltung"
+  },
+  "members.list.subtitle": {
+    "ko": "상태·역할을 검색하고 변경합니다",
+    "en": "Search and change status and roles",
+    "ja": "ステータスと役割を検索・変更します",
+    "zh": "搜索并更改状态和角色",
+    "ru": "Поиск и изменение статуса и ролей",
+    "fr": "Recherchez et modifiez le statut et les rôles",
+    "de": "Status und Rollen suchen und ändern"
+  },
+  "members.list.panelTitle": {
+    "ko": "회원 목록",
+    "en": "Member list",
+    "ja": "会員一覧",
+    "zh": "会员列表",
+    "ru": "Список участников",
+    "fr": "Liste des membres",
+    "de": "Mitgliederliste"
+  },
+  "members.list.searchPlaceholder": {
+    "ko": "이메일 또는 닉네임 검색",
+    "en": "Search by email or nickname",
+    "ja": "メールまたはニックネームで検索",
+    "zh": "按邮箱或昵称搜索",
+    "ru": "Поиск по email или нику",
+    "fr": "Rechercher par e-mail ou pseudo",
+    "de": "Nach E-Mail oder Spitzname suchen"
+  },
+  "members.list.empty": {
+    "ko": "회원이 없습니다.",
+    "en": "No members.",
+    "ja": "会員がいません。",
+    "zh": "暂无会员。",
+    "ru": "Нет участников.",
+    "fr": "Aucun membre.",
+    "de": "Keine Mitglieder."
+  },
+  "members.list.exportFailed": {
+    "ko": "내보내기에 실패했습니다.",
+    "en": "Export failed.",
+    "ja": "エクスポートに失敗しました。",
+    "zh": "导出失败。",
+    "ru": "Не удалось выполнить экспорт.",
+    "fr": "Échec de l'exportation.",
+    "de": "Export fehlgeschlagen."
+  },
+  "members.filter.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "members.filter.source": {
+    "ko": "가입 경로",
+    "en": "Signup method",
+    "ja": "登録経路",
+    "zh": "注册方式",
+    "ru": "Способ регистрации",
+    "fr": "Méthode d'inscription",
+    "de": "Registrierungsart"
+  },
+  "members.add.button": {
+    "ko": "유저 추가",
+    "en": "Add user",
+    "ja": "ユーザー追加",
+    "zh": "添加用户",
+    "ru": "Добавить пользователя",
+    "fr": "Ajouter un utilisateur",
+    "de": "Benutzer hinzufügen"
+  },
+  "members.add.modalTitle": {
+    "ko": "유저 추가",
+    "en": "Add user",
+    "ja": "ユーザー追加",
+    "zh": "添加用户",
+    "ru": "Добавить пользователя",
+    "fr": "Ajouter un utilisateur",
+    "de": "Benutzer hinzufügen"
+  },
+  "members.add.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "members.add.submit": {
+    "ko": "추가",
+    "en": "Add",
+    "ja": "追加",
+    "zh": "添加",
+    "ru": "Добавить",
+    "fr": "Ajouter",
+    "de": "Hinzufügen"
+  },
+  "members.add.emailLabel": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "members.add.tempPasswordLabel": {
+    "ko": "임시 비밀번호 (8자 이상, 영문 대/소문자·숫자·특수문자 포함)",
+    "en": "Temporary password (8+ characters, including uppercase/lowercase letters, numbers, and special characters)",
+    "ja": "仮パスワード（8文字以上、大文字・小文字の英字・数字・特殊文字を含む）",
+    "zh": "临时密码（至少8个字符，含大小写字母、数字和特殊字符）",
+    "ru": "Временный пароль (не менее 8 символов, включая заглавные/строчные буквы, цифры и специальные символы)",
+    "fr": "Mot de passe temporaire (8 caractères min., avec majuscules/minuscules, chiffres et caractères spéciaux)",
+    "de": "Temporäres Passwort (mind. 8 Zeichen, mit Groß-/Kleinbuchstaben, Zahlen und Sonderzeichen)"
+  },
+  "members.add.passwordInvalid": {
+    "ko": "비밀번호는 영문 대/소문자, 숫자, 특수문자(@$!%*?&)를 포함해야 합니다.",
+    "en": "The password must include uppercase and lowercase letters, numbers, and special characters (@$!%*?&).",
+    "ja": "パスワードには大文字・小文字の英字、数字、特殊文字（@$!%*?&）を含める必要があります。",
+    "zh": "密码必须包含大小写字母、数字和特殊字符（@$!%*?&）。",
+    "ru": "Пароль должен содержать заглавные и строчные буквы, цифры и специальные символы (@$!%*?&).",
+    "fr": "Le mot de passe doit contenir des lettres majuscules et minuscules, des chiffres et des caractères spéciaux (@$!%*?&).",
+    "de": "Das Passwort muss Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen (@$!%*?&) enthalten."
+  },
+  "members.add.nameLabel": {
+    "ko": "이름 (선택)",
+    "en": "Name (optional)",
+    "ja": "名前（任意）",
+    "zh": "姓名（可选）",
+    "ru": "Имя (необязательно)",
+    "fr": "Nom (facultatif)",
+    "de": "Name (optional)"
+  },
+  "members.add.namePlaceholder": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "姓名",
+    "ru": "Имя",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "members.add.statusLabel": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "members.add.roleLabel": {
+    "ko": "역할",
+    "en": "Role",
+    "ja": "役割",
+    "zh": "角色",
+    "ru": "Роль",
+    "fr": "Rôle",
+    "de": "Rolle"
+  },
+  "members.add.rolePlaceholder": {
+    "ko": "역할 선택",
+    "en": "Select a role",
+    "ja": "役割を選択",
+    "zh": "选择角色",
+    "ru": "Выберите роль",
+    "fr": "Sélectionner un rôle",
+    "de": "Rolle auswählen"
+  },
+  "members.add.orgLabel": {
+    "ko": "소속 (선택)",
+    "en": "Organization (optional)",
+    "ja": "所属（任意）",
+    "zh": "所属（可选）",
+    "ru": "Организация (необязательно)",
+    "fr": "Organisation (facultatif)",
+    "de": "Zugehörigkeit (optional)"
+  },
+  "members.add.orgUnassigned": {
+    "ko": "무소속",
+    "en": "Unassigned",
+    "ja": "所属なし",
+    "zh": "无所属",
+    "ru": "Без организации",
+    "fr": "Sans affectation",
+    "de": "Ohne Zuordnung"
+  },
+  "members.add.orgAutoAssigned": {
+    "ko": "소속은 본인 총판으로 자동 지정됩니다.",
+    "en": "The organization is automatically set to your own distributor.",
+    "ja": "所属はご自身の代理店に自動で設定されます。",
+    "zh": "所属将自动设置为您的分销商。",
+    "ru": "Организация автоматически назначается вашему дистрибьютору.",
+    "fr": "L'organisation est automatiquement définie sur votre distributeur.",
+    "de": "Die Zugehörigkeit wird automatisch Ihrem Distributor zugewiesen."
+  },
+  "members.add.errEmailTaken": {
+    "ko": "이미 사용 중인 이메일입니다.",
+    "en": "This email is already in use.",
+    "ja": "このメールアドレスは既に使用されています。",
+    "zh": "该邮箱已被使用。",
+    "ru": "Этот email уже используется.",
+    "fr": "Cette adresse e-mail est déjà utilisée.",
+    "de": "Diese E-Mail-Adresse wird bereits verwendet."
+  },
+  "members.add.errInvalidRole": {
+    "ko": "유효하지 않은 역할입니다.",
+    "en": "Invalid role.",
+    "ja": "無効な役割です。",
+    "zh": "无效的角色。",
+    "ru": "Недопустимая роль.",
+    "fr": "Rôle non valide.",
+    "de": "Ungültige Rolle."
+  },
+  "members.add.errRoleForbidden": {
+    "ko": "해당 등급은 부여할 수 없습니다.",
+    "en": "This level cannot be granted.",
+    "ja": "この等級は付与できません。",
+    "zh": "无法授予该等级。",
+    "ru": "Этот уровень нельзя назначить.",
+    "fr": "Ce niveau ne peut pas être attribué.",
+    "de": "Diese Stufe kann nicht vergeben werden."
+  },
+  "members.add.errNoOrg": {
+    "ko": "소속 총판이 지정되지 않았습니다.",
+    "en": "No distributor has been assigned.",
+    "ja": "所属代理店が指定されていません。",
+    "zh": "未指定所属分销商。",
+    "ru": "Дистрибьютор не назначен.",
+    "fr": "Aucun distributeur n'a été attribué.",
+    "de": "Kein Distributor zugewiesen."
+  },
+  "members.add.errCreateFailed": {
+    "ko": "유저 추가에 실패했습니다.",
+    "en": "Failed to add user.",
+    "ja": "ユーザーの追加に失敗しました。",
+    "zh": "添加用户失败。",
+    "ru": "Не удалось добавить пользователя.",
+    "fr": "Échec de l'ajout de l'utilisateur.",
+    "de": "Benutzer konnte nicht hinzugefügt werden."
+  },
+  "members.col.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "members.col.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "姓名",
+    "ru": "Имя",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "members.col.nickname": {
+    "ko": "닉네임",
+    "en": "Nickname",
+    "ja": "ニックネーム",
+    "zh": "昵称",
+    "ru": "Никнейм",
+    "fr": "Pseudo",
+    "de": "Spitzname"
+  },
+  "members.col.org": {
+    "ko": "소속",
+    "en": "Organization",
+    "ja": "所属",
+    "zh": "所属",
+    "ru": "Организация",
+    "fr": "Organisation",
+    "de": "Zugehörigkeit"
+  },
+  "members.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "members.col.source": {
+    "ko": "가입 경로",
+    "en": "Signup method",
+    "ja": "登録経路",
+    "zh": "注册方式",
+    "ru": "Способ регистрации",
+    "fr": "Méthode d'inscription",
+    "de": "Registrierungsart"
+  },
+  "members.col.roles": {
+    "ko": "역할",
+    "en": "Roles",
+    "ja": "役割",
+    "zh": "角色",
+    "ru": "Роли",
+    "fr": "Rôles",
+    "de": "Rollen"
+  },
+  "members.col.createdAt": {
+    "ko": "가입일",
+    "en": "Joined",
+    "ja": "登録日",
+    "zh": "注册日期",
+    "ru": "Дата регистрации",
+    "fr": "Date d'inscription",
+    "de": "Beitrittsdatum"
+  },
+  "members.col.lastLogin": {
+    "ko": "최근 로그인",
+    "en": "Last login",
+    "ja": "最終ログイン",
+    "zh": "最近登录",
+    "ru": "Последний вход",
+    "fr": "Dernière connexion",
+    "de": "Letzte Anmeldung"
+  },
+  "members.source.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "members.detail.title": {
+    "ko": "회원 상세",
+    "en": "Member details",
+    "ja": "会員詳細",
+    "zh": "会员详情",
+    "ru": "Данные участника",
+    "fr": "Détails du membre",
+    "de": "Mitgliederdetails"
+  },
+  "members.detail.backToList": {
+    "ko": "목록",
+    "en": "List",
+    "ja": "一覧",
+    "zh": "列表",
+    "ru": "Список",
+    "fr": "Liste",
+    "de": "Liste"
+  },
+  "members.detail.basicInfo": {
+    "ko": "기본 정보",
+    "en": "Basic information",
+    "ja": "基本情報",
+    "zh": "基本信息",
+    "ru": "Основная информация",
+    "fr": "Informations de base",
+    "de": "Grundinformationen"
+  },
+  "members.detail.email": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "members.detail.nickname": {
+    "ko": "닉네임",
+    "en": "Nickname",
+    "ja": "ニックネーム",
+    "zh": "昵称",
+    "ru": "Никнейм",
+    "fr": "Pseudo",
+    "de": "Spitzname"
+  },
+  "members.detail.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "姓名",
+    "ru": "Имя",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "members.detail.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "members.detail.source": {
+    "ko": "가입 경로",
+    "en": "Signup method",
+    "ja": "登録経路",
+    "zh": "注册方式",
+    "ru": "Способ регистрации",
+    "fr": "Méthode d'inscription",
+    "de": "Registrierungsart"
+  },
+  "members.detail.sourceEmail": {
+    "ko": "이메일",
+    "en": "Email",
+    "ja": "メール",
+    "zh": "邮箱",
+    "ru": "Электронная почта",
+    "fr": "E-mail",
+    "de": "E-Mail"
+  },
+  "members.detail.roles": {
+    "ko": "역할",
+    "en": "Roles",
+    "ja": "役割",
+    "zh": "角色",
+    "ru": "Роли",
+    "fr": "Rôles",
+    "de": "Rollen"
+  },
+  "members.detail.points": {
+    "ko": "포인트",
+    "en": "Points",
+    "ja": "ポイント",
+    "zh": "积分",
+    "ru": "Баллы",
+    "fr": "Points",
+    "de": "Punkte"
+  },
+  "members.detail.joinedAt": {
+    "ko": "가입일",
+    "en": "Joined",
+    "ja": "登録日",
+    "zh": "注册日期",
+    "ru": "Дата регистрации",
+    "fr": "Date d'inscription",
+    "de": "Beitrittsdatum"
+  },
+  "members.detail.lastLogin": {
+    "ko": "최근 로그인",
+    "en": "Last login",
+    "ja": "最終ログイン",
+    "zh": "最近登录",
+    "ru": "Последний вход",
+    "fr": "Dernière connexion",
+    "de": "Letzte Anmeldung"
+  },
+  "members.detail.activeSessions": {
+    "ko": "활성 세션",
+    "en": "Active sessions",
+    "ja": "アクティブセッション",
+    "zh": "活动会话",
+    "ru": "Активные сессии",
+    "fr": "Sessions actives",
+    "de": "Aktive Sitzungen"
+  },
+  "members.detail.loginHistory": {
+    "ko": "로그인 히스토리",
+    "en": "Login history",
+    "ja": "ログイン履歴",
+    "zh": "登录历史",
+    "ru": "История входов",
+    "fr": "Historique de connexion",
+    "de": "Anmeldeverlauf"
+  },
+  "members.detail.requestHistory": {
+    "ko": "요청 이력",
+    "en": "Request history",
+    "ja": "リクエスト履歴",
+    "zh": "请求历史",
+    "ru": "История запросов",
+    "fr": "Historique des requêtes",
+    "de": "Anfrageverlauf"
+  },
+  "members.selfDisabled": {
+    "ko": "자신의 계정에는 적용할 수 없습니다.",
+    "en": "This cannot be applied to your own account.",
+    "ja": "自分のアカウントには適用できません。",
+    "zh": "无法应用于您自己的账户。",
+    "ru": "Нельзя применить к собственному аккаунту.",
+    "fr": "Ne peut pas être appliqué à votre propre compte.",
+    "de": "Kann nicht auf das eigene Konto angewendet werden."
+  },
+  "members.apply": {
+    "ko": "적용",
+    "en": "Apply",
+    "ja": "適用",
+    "zh": "应用",
+    "ru": "Применить",
+    "fr": "Appliquer",
+    "de": "Anwenden"
+  },
+  "members.status.panelTitle": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "members.status.label": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "members.status.updateFailed": {
+    "ko": "상태 변경에 실패했습니다.",
+    "en": "Failed to change status.",
+    "ja": "ステータスの変更に失敗しました。",
+    "zh": "状态修改失败。",
+    "ru": "Не удалось изменить статус.",
+    "fr": "Échec de la modification du statut.",
+    "de": "Statusänderung fehlgeschlagen."
+  },
+  "members.password.panelTitle": {
+    "ko": "비밀번호 재설정",
+    "en": "Reset password",
+    "ja": "パスワードの再設定",
+    "zh": "重置密码",
+    "ru": "Сброс пароля",
+    "fr": "Réinitialiser le mot de passe",
+    "de": "Passwort zurücksetzen"
+  },
+  "members.password.newLabel": {
+    "ko": "새 비밀번호",
+    "en": "New password",
+    "ja": "新しいパスワード",
+    "zh": "新密码",
+    "ru": "Новый пароль",
+    "fr": "Nouveau mot de passe",
+    "de": "Neues Passwort"
+  },
+  "members.password.placeholder": {
+    "ko": "예: Temp1234!",
+    "en": "e.g. Temp1234!",
+    "ja": "例: Temp1234!",
+    "zh": "例如：Temp1234!",
+    "ru": "напр. Temp1234!",
+    "fr": "ex. : Temp1234!",
+    "de": "z. B. Temp1234!"
+  },
+  "members.password.changeButton": {
+    "ko": "변경",
+    "en": "Change",
+    "ja": "変更",
+    "zh": "修改",
+    "ru": "Изменить",
+    "fr": "Modifier",
+    "de": "Ändern"
+  },
+  "members.password.rule": {
+    "ko": "영문 대/소문자, 숫자, 특수문자(@$!%*?&)를 포함해 8자 이상이어야 합니다.",
+    "en": "Must be at least 8 characters, including uppercase and lowercase letters, numbers, and special characters (@$!%*?&).",
+    "ja": "大文字・小文字の英字、数字、特殊文字（@$!%*?&）を含む8文字以上で入力してください。",
+    "zh": "必须至少包含8个字符，且需含大小写字母、数字和特殊字符（@$!%*?&）。",
+    "ru": "Не менее 8 символов, включая заглавные и строчные буквы, цифры и специальные символы (@$!%*?&).",
+    "fr": "Doit comporter au moins 8 caractères, dont des lettres majuscules et minuscules, des chiffres et des caractères spéciaux (@$!%*?&).",
+    "de": "Muss mindestens 8 Zeichen lang sein und Groß- und Kleinbuchstaben, Zahlen sowie Sonderzeichen (@$!%*?&) enthalten."
+  },
+  "members.password.hint": {
+    "ko": "변경 즉시 새 비밀번호로 로그인할 수 있습니다.",
+    "en": "You can log in with the new password immediately after changing it.",
+    "ja": "変更後すぐに新しいパスワードでログインできます。",
+    "zh": "修改后可立即使用新密码登录。",
+    "ru": "Сразу после изменения можно войти с новым паролем.",
+    "fr": "Vous pourrez vous connecter avec le nouveau mot de passe immédiatement après le changement.",
+    "de": "Nach der Änderung können Sie sich sofort mit dem neuen Passwort anmelden."
+  },
+  "members.password.changed": {
+    "ko": "비밀번호가 변경되었습니다.",
+    "en": "The password has been changed.",
+    "ja": "パスワードが変更されました。",
+    "zh": "密码已修改。",
+    "ru": "Пароль изменён.",
+    "fr": "Le mot de passe a été modifié.",
+    "de": "Das Passwort wurde geändert."
+  },
+  "members.password.changeFailed": {
+    "ko": "비밀번호 변경에 실패했습니다.",
+    "en": "Failed to change password.",
+    "ja": "パスワードの変更に失敗しました。",
+    "zh": "密码修改失败。",
+    "ru": "Не удалось изменить пароль.",
+    "fr": "Échec de la modification du mot de passe.",
+    "de": "Passwortänderung fehlgeschlagen."
+  },
+  "members.org.panelTitle": {
+    "ko": "소속(총판)",
+    "en": "Organization (distributor)",
+    "ja": "所属（代理店）",
+    "zh": "所属（分销商）",
+    "ru": "Организация (дистрибьютор)",
+    "fr": "Organisation (distributeur)",
+    "de": "Zugehörigkeit (Distributor)"
+  },
+  "members.org.label": {
+    "ko": "총판",
+    "en": "Distributor",
+    "ja": "代理店",
+    "zh": "分销商",
+    "ru": "Дистрибьютор",
+    "fr": "Distributeur",
+    "de": "Distributor"
+  },
+  "members.org.unassigned": {
+    "ko": "무소속",
+    "en": "Unassigned",
+    "ja": "所属なし",
+    "zh": "无所属",
+    "ru": "Без организации",
+    "fr": "Sans affectation",
+    "de": "Ohne Zuordnung"
+  },
+  "members.org.updateFailed": {
+    "ko": "소속 변경에 실패했습니다.",
+    "en": "Failed to change organization.",
+    "ja": "所属の変更に失敗しました。",
+    "zh": "所属修改失败。",
+    "ru": "Не удалось изменить организацию.",
+    "fr": "Échec de la modification de l'organisation.",
+    "de": "Änderung der Zugehörigkeit fehlgeschlagen."
+  },
+  "members.role.panelTitle": {
+    "ko": "역할",
+    "en": "Roles",
+    "ja": "役割",
+    "zh": "角色",
+    "ru": "Роли",
+    "fr": "Rôles",
+    "de": "Rollen"
+  },
+  "members.role.loading": {
+    "ko": "역할 불러오는 중…",
+    "en": "Loading roles…",
+    "ja": "役割を読み込み中…",
+    "zh": "正在加载角色…",
+    "ru": "Загрузка ролей…",
+    "fr": "Chargement des rôles…",
+    "de": "Rollen werden geladen…"
+  },
+  "members.role.clickToRevoke": {
+    "ko": "클릭하면 회수",
+    "en": "Click to revoke",
+    "ja": "クリックで解除",
+    "zh": "点击撤销",
+    "ru": "Нажмите, чтобы отозвать",
+    "fr": "Cliquer pour retirer",
+    "de": "Zum Entziehen klicken"
+  },
+  "members.role.clickToGrant": {
+    "ko": "클릭하면 부여",
+    "en": "Click to grant",
+    "ja": "クリックで付与",
+    "zh": "点击授予",
+    "ru": "Нажмите, чтобы назначить",
+    "fr": "Cliquer pour attribuer",
+    "de": "Zum Vergeben klicken"
+  },
+  "members.role.updateFailed": {
+    "ko": "역할 변경에 실패했습니다.",
+    "en": "Failed to change role.",
+    "ja": "役割の変更に失敗しました。",
+    "zh": "角色修改失败。",
+    "ru": "Не удалось изменить роль.",
+    "fr": "Échec de la modification du rôle.",
+    "de": "Rollenänderung fehlgeschlagen."
+  },
+  "members.point.panelTitle": {
+    "ko": "포인트 가감",
+    "en": "Adjust points",
+    "ja": "ポイント増減",
+    "zh": "积分增减",
+    "ru": "Изменение баллов",
+    "fr": "Ajuster les points",
+    "de": "Punkte anpassen"
+  },
+  "members.point.amountPlaceholder": {
+    "ko": "증감(음수=차감)",
+    "en": "Change (negative = deduct)",
+    "ja": "増減（マイナス＝減算）",
+    "zh": "增减（负数＝扣减）",
+    "ru": "Изменение (отрицательное = списание)",
+    "fr": "Variation (négatif = déduction)",
+    "de": "Änderung (negativ = Abzug)"
+  },
+  "members.point.memoPlaceholder": {
+    "ko": "메모(선택)",
+    "en": "Memo (optional)",
+    "ja": "メモ（任意）",
+    "zh": "备注（可选）",
+    "ru": "Заметка (необязательно)",
+    "fr": "Note (facultatif)",
+    "de": "Notiz (optional)"
+  },
+  "members.point.grantFailed": {
+    "ko": "포인트 가감에 실패했습니다.",
+    "en": "Failed to adjust points.",
+    "ja": "ポイントの増減に失敗しました。",
+    "zh": "积分增减失败。",
+    "ru": "Не удалось изменить баллы.",
+    "fr": "Échec de l'ajustement des points.",
+    "de": "Punkteanpassung fehlgeschlagen."
+  },
+  "members.notes.panelTitle": {
+    "ko": "관리자 메모",
+    "en": "Admin notes",
+    "ja": "管理者メモ",
+    "zh": "管理员备注",
+    "ru": "Заметки администратора",
+    "fr": "Notes de l'administrateur",
+    "de": "Admin-Notizen"
+  },
+  "members.notes.placeholder": {
+    "ko": "회원에 대한 메모를 남기세요.",
+    "en": "Leave a note about this member.",
+    "ja": "会員についてのメモを残してください。",
+    "zh": "为该会员留下备注。",
+    "ru": "Оставьте заметку об участнике.",
+    "fr": "Laissez une note sur ce membre.",
+    "de": "Hinterlassen Sie eine Notiz zu diesem Mitglied."
+  },
+  "members.notes.add": {
+    "ko": "메모 저장",
+    "en": "Save note",
+    "ja": "メモを保存",
+    "zh": "保存备注",
+    "ru": "Сохранить заметку",
+    "fr": "Enregistrer la note",
+    "de": "Notiz speichern"
+  },
+  "members.notes.empty": {
+    "ko": "등록된 메모가 없습니다.",
+    "en": "No notes yet.",
+    "ja": "登録されたメモはありません。",
+    "zh": "暂无备注。",
+    "ru": "Заметок пока нет.",
+    "fr": "Aucune note pour le moment.",
+    "de": "Noch keine Notizen."
+  },
+  "members.notes.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "members.notes.saveFailed": {
+    "ko": "메모 저장에 실패했습니다.",
+    "en": "Failed to save note.",
+    "ja": "メモの保存に失敗しました。",
+    "zh": "备注保存失败。",
+    "ru": "Не удалось сохранить заметку.",
+    "fr": "Échec de l'enregistrement de la note.",
+    "de": "Notiz konnte nicht gespeichert werden."
+  },
+  "members.notes.confirmDelete": {
+    "ko": "이 메모를 삭제할까요?",
+    "en": "Delete this note?",
+    "ja": "このメモを削除しますか？",
+    "zh": "要删除此备注吗？",
+    "ru": "Удалить эту заметку?",
+    "fr": "Supprimer cette note ?",
+    "de": "Diese Notiz löschen?"
+  },
+  "members.notes.deleteFailed": {
+    "ko": "메모 삭제에 실패했습니다.",
+    "en": "Failed to delete note.",
+    "ja": "メモの削除に失敗しました。",
+    "zh": "备注删除失败。",
+    "ru": "Не удалось удалить заметку.",
+    "fr": "Échec de la suppression de la note.",
+    "de": "Notiz konnte nicht gelöscht werden."
+  },
+  "members.sessions.self": {
+    "ko": "자신의 세션은 종료할 수 없습니다.",
+    "en": "You cannot end your own session.",
+    "ja": "自分のセッションは終了できません。",
+    "zh": "无法终止您自己的会话。",
+    "ru": "Нельзя завершить собственную сессию.",
+    "fr": "Vous ne pouvez pas mettre fin à votre propre session.",
+    "de": "Sie können Ihre eigene Sitzung nicht beenden."
+  },
+  "members.sessions.confirmRevoke": {
+    "ko": "해당 세션을 강제 종료할까요?",
+    "en": "Force-terminate this session?",
+    "ja": "このセッションを強制終了しますか？",
+    "zh": "要强制终止此会话吗？",
+    "ru": "Принудительно завершить эту сессию?",
+    "fr": "Forcer la fermeture de cette session ?",
+    "de": "Diese Sitzung zwangsweise beenden?"
+  },
+  "members.sessions.revokeFailed": {
+    "ko": "세션 종료에 실패했습니다.",
+    "en": "Failed to end session.",
+    "ja": "セッションの終了に失敗しました。",
+    "zh": "会话终止失败。",
+    "ru": "Не удалось завершить сессию.",
+    "fr": "Échec de la fermeture de la session.",
+    "de": "Sitzung konnte nicht beendet werden."
+  },
+  "members.sessions.empty": {
+    "ko": "활성 세션이 없습니다",
+    "en": "No active sessions",
+    "ja": "アクティブなセッションはありません",
+    "zh": "没有活动会话",
+    "ru": "Нет активных сессий",
+    "fr": "Aucune session active",
+    "de": "Keine aktiven Sitzungen"
+  },
+  "members.sessions.colCreated": {
+    "ko": "생성",
+    "en": "Created",
+    "ja": "作成",
+    "zh": "创建",
+    "ru": "Создано",
+    "fr": "Créée",
+    "de": "Erstellt"
+  },
+  "members.sessions.colLastActivity": {
+    "ko": "마지막 활동",
+    "en": "Last activity",
+    "ja": "最終アクティビティ",
+    "zh": "最后活动",
+    "ru": "Последняя активность",
+    "fr": "Dernière activité",
+    "de": "Letzte Aktivität"
+  },
+  "members.sessions.colExpires": {
+    "ko": "만료",
+    "en": "Expires",
+    "ja": "有効期限",
+    "zh": "过期",
+    "ru": "Истекает",
+    "fr": "Expire",
+    "de": "Läuft ab"
+  },
+  "members.sessions.colLogin": {
+    "ko": "로그인",
+    "en": "Login",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Вход",
+    "fr": "Connexion",
+    "de": "Anmeldung"
+  },
+  "members.sessions.colStatus": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "members.sessions.colDevice": {
+    "ko": "기기",
+    "en": "Device",
+    "ja": "デバイス",
+    "zh": "设备",
+    "ru": "Устройство",
+    "fr": "Appareil",
+    "de": "Gerät"
+  },
+  "members.sessions.end": {
+    "ko": "종료",
+    "en": "End",
+    "ja": "終了",
+    "zh": "终止",
+    "ru": "Завершить",
+    "fr": "Terminer",
+    "de": "Beenden"
+  },
+  "members.logins.empty": {
+    "ko": "로그인 기록이 없습니다",
+    "en": "No login history",
+    "ja": "ログイン履歴はありません",
+    "zh": "没有登录记录",
+    "ru": "Нет истории входов",
+    "fr": "Aucun historique de connexion",
+    "de": "Kein Anmeldeverlauf"
+  },
+  "members.logins.colTime": {
+    "ko": "시각",
+    "en": "Time",
+    "ja": "時刻",
+    "zh": "时间",
+    "ru": "Время",
+    "fr": "Heure",
+    "de": "Zeit"
+  },
+  "members.logins.colType": {
+    "ko": "유형",
+    "en": "Type",
+    "ja": "種類",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "members.logins.colResult": {
+    "ko": "결과",
+    "en": "Result",
+    "ja": "結果",
+    "zh": "结果",
+    "ru": "Результат",
+    "fr": "Résultat",
+    "de": "Ergebnis"
+  },
+  "members.logins.success": {
+    "ko": "성공",
+    "en": "Success",
+    "ja": "成功",
+    "zh": "成功",
+    "ru": "Успех",
+    "fr": "Réussite",
+    "de": "Erfolg"
+  },
+  "members.logins.failure": {
+    "ko": "실패",
+    "en": "Failure",
+    "ja": "失敗",
+    "zh": "失败",
+    "ru": "Неудача",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "members.logins.colDevice": {
+    "ko": "기기",
+    "en": "Device",
+    "ja": "デバイス",
+    "zh": "设备",
+    "ru": "Устройство",
+    "fr": "Appareil",
+    "de": "Gerät"
+  },
+  "members.requests.empty": {
+    "ko": "요청 이력이 없습니다",
+    "en": "No request history",
+    "ja": "リクエスト履歴はありません",
+    "zh": "没有请求历史",
+    "ru": "Нет истории запросов",
+    "fr": "Aucun historique de requêtes",
+    "de": "Kein Anfrageverlauf"
+  },
+  "members.requests.colTime": {
+    "ko": "시각",
+    "en": "Time",
+    "ja": "時刻",
+    "zh": "时间",
+    "ru": "Время",
+    "fr": "Heure",
+    "de": "Zeit"
+  },
+  "members.requests.colMethod": {
+    "ko": "메서드",
+    "en": "Method",
+    "ja": "メソッド",
+    "zh": "方法",
+    "ru": "Метод",
+    "fr": "Méthode",
+    "de": "Methode"
+  },
+  "members.requests.colPath": {
+    "ko": "경로",
+    "en": "Path",
+    "ja": "パス",
+    "zh": "路径",
+    "ru": "Путь",
+    "fr": "Chemin",
+    "de": "Pfad"
+  },
+  "members.requests.colStatus": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "members.requests.colResponse": {
+    "ko": "응답(ms)",
+    "en": "Response (ms)",
+    "ja": "応答（ms）",
+    "zh": "响应（ms）",
+    "ru": "Ответ (мс)",
+    "fr": "Réponse (ms)",
+    "de": "Antwort (ms)"
+  },
+  "members.notes.saved": {
+    "ko": "메모를 저장했습니다.",
+    "en": "Note saved.",
+    "ja": "メモを保存しました。",
+    "zh": "备注已保存。",
+    "ru": "Заметка сохранена.",
+    "fr": "Note enregistrée.",
+    "de": "Notiz gespeichert."
+  },
+  "members.notes.loadFailed": {
+    "ko": "메모를 불러오지 못했습니다. 페이지를 새로고침해 주세요.",
+    "en": "Could not load notes. Please refresh the page.",
+    "ja": "メモを読み込めませんでした。ページを更新してください。",
+    "zh": "无法加载备注。请刷新页面。",
+    "ru": "Не удалось загрузить заметки. Обновите страницу.",
+    "fr": "Impossible de charger les notes. Actualisez la page.",
+    "de": "Notizen konnten nicht geladen werden. Bitte laden Sie die Seite neu."
+  },
+  "members.err.lastAdmin": {
+    "ko": "마지막 관리자 계정은 변경할 수 없습니다.",
+    "en": "The last administrator cannot be changed.",
+    "ja": "最後の管理者は変更できません。",
+    "zh": "无法更改最后一位管理员。",
+    "ru": "Нельзя изменить последнего администратора.",
+    "fr": "Le dernier administrateur ne peut pas être modifié.",
+    "de": "Der letzte Administrator kann nicht geändert werden."
+  },
+  "members.permission.view": {
+    "ko": "회원 조회",
+    "en": "View members",
+    "ja": "会員の閲覧",
+    "zh": "查看会员",
+    "ru": "Просмотр участников",
+    "fr": "Voir les membres",
+    "de": "Mitglieder ansehen"
+  },
+  "members.permission.create": {
+    "ko": "회원 생성",
+    "en": "Create members",
+    "ja": "会員の作成",
+    "zh": "创建会员",
+    "ru": "Создание участников",
+    "fr": "Créer des membres",
+    "de": "Mitglieder erstellen"
+  },
+  "members.permission.status": {
+    "ko": "회원 상태 변경",
+    "en": "Change member status",
+    "ja": "会員ステータスの変更",
+    "zh": "更改会员状态",
+    "ru": "Изменение статуса",
+    "fr": "Modifier le statut",
+    "de": "Status ändern"
+  },
+  "members.permission.password": {
+    "ko": "회원 비밀번호 변경",
+    "en": "Change member passwords",
+    "ja": "会員パスワードの変更",
+    "zh": "更改会员密码",
+    "ru": "Смена паролей",
+    "fr": "Modifier les mots de passe",
+    "de": "Passwörter ändern"
+  },
+  "members.permission.org": {
+    "ko": "회원 소속 변경",
+    "en": "Change member organization",
+    "ja": "会員の所属変更",
+    "zh": "更改会员组织",
+    "ru": "Смена организации",
+    "fr": "Modifier l'organisation",
+    "de": "Organisation ändern"
+  },
+  "members.permission.role": {
+    "ko": "회원 등급 변경",
+    "en": "Change member roles",
+    "ja": "会員の等級変更",
+    "zh": "更改会员等级",
+    "ru": "Смена ролей",
+    "fr": "Modifier les rôles",
+    "de": "Rollen ändern"
+  },
+  "members.permission.sessions": {
+    "ko": "회원 세션 관리",
+    "en": "Manage member sessions",
+    "ja": "会員セッションの管理",
+    "zh": "管理会员会话",
+    "ru": "Управление сессиями",
+    "fr": "Gérer les sessions",
+    "de": "Sitzungen verwalten"
+  },
+  "members.permission.activity": {
+    "ko": "회원 활동 조회",
+    "en": "View member activity",
+    "ja": "会員アクティビティの閲覧",
+    "zh": "查看会员活动",
+    "ru": "Просмотр активности",
+    "fr": "Voir l'activité",
+    "de": "Aktivität ansehen"
+  },
+  "members.permission.point": {
+    "ko": "회원 포인트 지급",
+    "en": "Grant member points",
+    "ja": "会員ポイントの付与",
+    "zh": "发放会员积分",
+    "ru": "Начисление баллов",
+    "fr": "Attribuer des points",
+    "de": "Punkte vergeben"
+  },
+  "members.permission.notes": {
+    "ko": "회원 메모 관리",
+    "en": "Manage member notes",
+    "ja": "会員メモの管理",
+    "zh": "管理会员备注",
+    "ru": "Управление заметками",
+    "fr": "Gérer les notes",
+    "de": "Notizen verwalten"
+  },
+  "members.permission.all": {
+    "ko": "전체 조직 회원 범위",
+    "en": "Access all organizations",
+    "ja": "全組織の会員範囲",
+    "zh": "全部组织范围",
+    "ru": "Все организации",
+    "fr": "Toutes les organisations",
+    "de": "Alle Organisationen"
+  },
+  "members.status.confirm": {
+    "ko": "이 회원의 상태를 “{status}”(으)로 변경할까요?",
+    "en": "Change this member’s status to “{status}”?",
+    "ja": "この会員のステータスを「{status}」に変更しますか？",
+    "zh": "要将该会员的状态更改为“{status}”吗？",
+    "ru": "Изменить статус участника на «{status}»?",
+    "fr": "Changer le statut de ce membre en « {status} » ?",
+    "de": "Status dieses Mitglieds auf „{status}“ ändern?"
+  }
+}

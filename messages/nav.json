@@ -1,0 +1,344 @@
+{
+  "nav.group.users": {
+    "ko": "유저관리",
+    "en": "Users",
+    "ja": "ユーザー",
+    "zh": "用户",
+    "ru": "Пользователи",
+    "fr": "Utilisateurs",
+    "de": "Benutzer"
+  },
+  "nav.group.content": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "论坛",
+    "ru": "Доска",
+    "fr": "Forum",
+    "de": "Forum"
+  },
+  "nav.board": {
+    "ko": "게시판 관리",
+    "en": "Board Admin",
+    "ja": "掲示板管理",
+    "zh": "论坛管理",
+    "ru": "Управление доской",
+    "fr": "Admin forum",
+    "de": "Forum-Admin"
+  },
+  "nav.group.monitoring": {
+    "ko": "모니터링",
+    "en": "Monitoring",
+    "ja": "モニタリング",
+    "zh": "监控",
+    "ru": "Мониторинг",
+    "fr": "Surveillance",
+    "de": "Überwachung"
+  },
+  "nav.group.dashboard": {
+    "ko": "대시보드",
+    "en": "Dashboard",
+    "ja": "ダッシュボード",
+    "zh": "仪表板",
+    "ru": "Панель",
+    "fr": "Tableau de bord",
+    "de": "Dashboard"
+  },
+  "nav.group.settings": {
+    "ko": "설정",
+    "en": "Settings",
+    "ja": "設定",
+    "zh": "设置",
+    "ru": "Настройки",
+    "fr": "Paramètres",
+    "de": "Einstellungen"
+  },
+  "nav.group.admin": {
+    "ko": "관리",
+    "en": "Admin",
+    "ja": "管理",
+    "zh": "管理",
+    "ru": "Админ",
+    "fr": "Admin",
+    "de": "Verwaltung"
+  },
+  "nav.group.main": {
+    "ko": "메뉴",
+    "en": "Menu",
+    "ja": "メニュー",
+    "zh": "菜单",
+    "ru": "Меню",
+    "fr": "Menu",
+    "de": "Menü"
+  },
+  "nav.members": {
+    "ko": "회원 관리",
+    "en": "Members",
+    "ja": "会員管理",
+    "zh": "会员管理",
+    "ru": "Участники",
+    "fr": "Membres",
+    "de": "Mitglieder"
+  },
+  "nav.orgs": {
+    "ko": "총판 관리",
+    "en": "Distributors",
+    "ja": "代理店管理",
+    "zh": "分销商管理",
+    "ru": "Дистрибьюторы",
+    "fr": "Distributeurs",
+    "de": "Händler"
+  },
+  "nav.roles": {
+    "ko": "역할 관리",
+    "en": "Roles",
+    "ja": "役割管理",
+    "zh": "角色管理",
+    "ru": "Роли",
+    "fr": "Rôles",
+    "de": "Rollen"
+  },
+  "nav.layout": {
+    "ko": "레이아웃/위젯",
+    "en": "Layout & widgets",
+    "ja": "レイアウト/ウィジェット",
+    "zh": "布局/小部件",
+    "ru": "Макет и виджеты",
+    "fr": "Mise en page et widgets",
+    "de": "Layout & Widgets"
+  },
+  "nav.menu": {
+    "ko": "메뉴 관리",
+    "en": "Menus",
+    "ja": "メニュー管理",
+    "zh": "菜单管理",
+    "ru": "Меню",
+    "fr": "Menus",
+    "de": "Menüs"
+  },
+  "nav.settings": {
+    "ko": "설정",
+    "en": "Settings",
+    "ja": "設定",
+    "zh": "设置",
+    "ru": "Настройки",
+    "fr": "Paramètres",
+    "de": "Einstellungen"
+  },
+  "nav.seo": {
+    "ko": "SEO",
+    "en": "SEO",
+    "ja": "SEO",
+    "zh": "SEO",
+    "ru": "SEO",
+    "fr": "SEO",
+    "de": "SEO"
+  },
+  "nav.legal": {
+    "ko": "약관·개인정보",
+    "en": "Legal policies",
+    "ja": "規約・プライバシー",
+    "zh": "条款与隐私",
+    "ru": "Правовые документы",
+    "fr": "Mentions légales",
+    "de": "Rechtliches"
+  },
+  "nav.plugin": {
+    "ko": "플러그인",
+    "en": "Plugins",
+    "ja": "プラグイン",
+    "zh": "插件",
+    "ru": "Плагины",
+    "fr": "Extensions",
+    "de": "Plugins"
+  },
+  "nav.overview": {
+    "ko": "개요",
+    "en": "Overview",
+    "ja": "概要",
+    "zh": "概览",
+    "ru": "Обзор",
+    "fr": "Aperçu",
+    "de": "Übersicht"
+  },
+  "nav.server": {
+    "ko": "서버 상태",
+    "en": "Server status",
+    "ja": "サーバー状態",
+    "zh": "服务器状态",
+    "ru": "Сервер",
+    "fr": "État du serveur",
+    "de": "Serverstatus"
+  },
+  "nav.redis": {
+    "ko": "Redis",
+    "en": "Redis",
+    "ja": "Redis",
+    "zh": "Redis",
+    "ru": "Redis",
+    "fr": "Redis",
+    "de": "Redis"
+  },
+  "nav.jobs": {
+    "ko": "Job 모니터링",
+    "en": "Job monitoring",
+    "ja": "ジョブ監視",
+    "zh": "任务监控",
+    "ru": "Мониторинг задач",
+    "fr": "Surveillance des tâches",
+    "de": "Job-Überwachung"
+  },
+  "nav.schedules": {
+    "ko": "스케줄러",
+    "en": "Scheduler",
+    "ja": "スケジューラー",
+    "zh": "调度器",
+    "ru": "Планировщик",
+    "fr": "Planificateur",
+    "de": "Planer"
+  },
+  "nav.telegram": {
+    "ko": "텔레그램",
+    "en": "Telegram",
+    "ja": "テレグラム",
+    "zh": "Telegram",
+    "ru": "Telegram",
+    "fr": "Telegram",
+    "de": "Telegram"
+  },
+  "nav.sessions": {
+    "ko": "활성 세션",
+    "en": "Active sessions",
+    "ja": "アクティブセッション",
+    "zh": "活跃会话",
+    "ru": "Активные сессии",
+    "fr": "Sessions actives",
+    "de": "Aktive Sitzungen"
+  },
+  "nav.login": {
+    "ko": "로그인 이력",
+    "en": "Login history",
+    "ja": "ログイン履歴",
+    "zh": "登录记录",
+    "ru": "История входов",
+    "fr": "Historique de connexion",
+    "de": "Anmeldeverlauf"
+  },
+  "nav.adminLog": {
+    "ko": "관리자 이력",
+    "en": "Admin history",
+    "ja": "管理者履歴",
+    "zh": "管理员记录",
+    "ru": "История админа",
+    "fr": "Historique admin",
+    "de": "Admin-Verlauf"
+  },
+  "nav.request": {
+    "ko": "요청 이력",
+    "en": "Request history",
+    "ja": "リクエスト履歴",
+    "zh": "请求记录",
+    "ru": "История запросов",
+    "fr": "Historique des requêtes",
+    "de": "Anfrageverlauf"
+  },
+  "nav.points": {
+    "ko": "포인트 이력",
+    "en": "Point history",
+    "ja": "ポイント履歴",
+    "zh": "积分记录",
+    "ru": "История баллов",
+    "fr": "Historique des points",
+    "de": "Punkteverlauf"
+  },
+  "nav.emptyMenu": {
+    "ko": "표시할 메뉴가 없습니다.",
+    "en": "No menu to display.",
+    "ja": "表示するメニューがありません。",
+    "zh": "没有可显示的菜单。",
+    "ru": "Нет меню для отображения.",
+    "fr": "Aucun menu à afficher.",
+    "de": "Kein Menü zum Anzeigen."
+  },
+  "nav.emptySubmenu": {
+    "ko": "하위 메뉴 없음",
+    "en": "No submenu",
+    "ja": "サブメニューなし",
+    "zh": "无子菜单",
+    "ru": "Нет подменю",
+    "fr": "Aucun sous-menu",
+    "de": "Kein Untermenü"
+  },
+  "nav.action.login": {
+    "ko": "로그인",
+    "en": "Log in",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Войти",
+    "fr": "Connexion",
+    "de": "Anmelden"
+  },
+  "nav.action.logout": {
+    "ko": "로그아웃",
+    "en": "Log out",
+    "ja": "ログアウト",
+    "zh": "退出",
+    "ru": "Выйти",
+    "fr": "Déconnexion",
+    "de": "Abmelden"
+  },
+  "nav.action.home": {
+    "ko": "홈",
+    "en": "Home",
+    "ja": "ホーム",
+    "zh": "首页",
+    "ru": "Главная",
+    "fr": "Accueil",
+    "de": "Startseite"
+  },
+  "nav.action.admin": {
+    "ko": "관리자",
+    "en": "Admin",
+    "ja": "管理者",
+    "zh": "管理员",
+    "ru": "Администратор",
+    "fr": "Admin",
+    "de": "Admin"
+  },
+  "nav.action.account": {
+    "ko": "계정",
+    "en": "Account",
+    "ja": "アカウント",
+    "zh": "账户",
+    "ru": "Аккаунт",
+    "fr": "Compte",
+    "de": "Konto"
+  },
+  "nav.action.register": {
+    "ko": "회원가입",
+    "en": "Sign up",
+    "ja": "会員登録",
+    "zh": "注册",
+    "ru": "Регистрация",
+    "fr": "S'inscrire",
+    "de": "Registrieren"
+  },
+  "nav.menu.open": {
+    "ko": "메뉴 열기",
+    "en": "Open menu",
+    "ja": "メニューを開く",
+    "zh": "打开菜单",
+    "ru": "Открыть меню",
+    "fr": "Ouvrir le menu",
+    "de": "Menü öffnen"
+  },
+  "nav.menu.close": {
+    "ko": "메뉴 닫기",
+    "en": "Close menu",
+    "ja": "メニューを閉じる",
+    "zh": "关闭菜单",
+    "ru": "Закрыть меню",
+    "fr": "Fermer le menu",
+    "de": "Menü schließen"
+  }
+}

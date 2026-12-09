@@ -1,0 +1,20 @@
+{
+  "monitor.permission.view": {
+    "ko": "로그·세션 조회",
+    "en": "View logs and sessions",
+    "ja": "ログ・セッションの閲覧",
+    "zh": "查看日志和会话",
+    "ru": "Просмотр логов",
+    "fr": "Voir les journaux",
+    "de": "Protokolle ansehen"
+  },
+  "monitor.permission.ops": {
+    "ko": "서버·작업 운영",
+    "en": "Operate server and jobs",
+    "ja": "サーバー・ジョブの運用",
+    "zh": "运维服务器和任务",
+    "ru": "Управление сервером",
+    "fr": "Gérer le serveur",
+    "de": "Server betreiben"
+  }
+}

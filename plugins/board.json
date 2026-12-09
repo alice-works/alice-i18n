@@ -1,0 +1,3629 @@
+{
+  "plugin.board.name": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "论坛",
+    "ru": "Доска",
+    "fr": "Forum",
+    "de": "Forum"
+  },
+  "board.public.menu.group": {
+    "ko": "커뮤니티",
+    "en": "Community",
+    "ja": "コミュニティ",
+    "zh": "社区",
+    "ru": "Сообщество",
+    "fr": "Communauté",
+    "de": "Community"
+  },
+  "board.public.menu.board": {
+    "ko": "전체",
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tout",
+    "de": "Alle"
+  },
+  "board.public.meta.indexTitle": {
+    "ko": "전체 게시판",
+    "en": "All Boards",
+    "ja": "すべての掲示板",
+    "zh": "全部论坛",
+    "ru": "Все доски",
+    "fr": "Tous les forums",
+    "de": "Alle Foren"
+  },
+  "board.public.meta.indexDescription": {
+    "ko": "다양한 주제로 자유롭게 이야기를 나누는 커뮤니티 게시판입니다.",
+    "en": "A community board for open discussion on a wide range of topics.",
+    "ja": "さまざまなテーマについて自由に語り合えるコミュニティ掲示板です。",
+    "zh": "自由讨论各类话题的社区论坛。",
+    "ru": "Форум сообщества для свободного обсуждения самых разных тем.",
+    "fr": "Un forum communautaire pour échanger librement sur de nombreux sujets.",
+    "de": "Ein Community-Forum für den offenen Austausch zu vielen Themen."
+  },
+  "board.public.index.title": {
+    "ko": "전체",
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tout",
+    "de": "Alle"
+  },
+  "board.public.index.empty": {
+    "ko": "게시판이 없습니다.",
+    "en": "No boards yet.",
+    "ja": "掲示板がありません。",
+    "zh": "暂无板块。",
+    "ru": "Пока нет досок.",
+    "fr": "Aucun forum pour le moment.",
+    "de": "Noch keine Foren."
+  },
+  "board.public.list.empty": {
+    "ko": "게시글이 없습니다.",
+    "en": "No posts yet.",
+    "ja": "投稿がありません。",
+    "zh": "暂无帖子。",
+    "ru": "Пока нет записей.",
+    "fr": "Aucun message pour le moment.",
+    "de": "Noch keine Beiträge."
+  },
+  "board.public.list.write": {
+    "ko": "글쓰기",
+    "en": "Write",
+    "ja": "投稿",
+    "zh": "写帖",
+    "ru": "Написать",
+    "fr": "Écrire",
+    "de": "Schreiben"
+  },
+  "board.public.list.loadMore": {
+    "ko": "더 보기",
+    "en": "Load more",
+    "ja": "もっと見る",
+    "zh": "加载更多",
+    "ru": "Показать ещё",
+    "fr": "Voir plus",
+    "de": "Mehr laden"
+  },
+  "board.public.list.sort.latest": {
+    "ko": "최신순",
+    "en": "Latest",
+    "ja": "新着順",
+    "zh": "最新",
+    "ru": "Новые",
+    "fr": "Récents",
+    "de": "Neueste"
+  },
+  "board.public.list.sort.popular": {
+    "ko": "인기순",
+    "en": "Popular",
+    "ja": "人気順",
+    "zh": "热门",
+    "ru": "Популярные",
+    "fr": "Populaires",
+    "de": "Beliebt"
+  },
+  "board.public.list.sort.oldest": {
+    "ko": "오래된순",
+    "en": "Oldest",
+    "ja": "古い順",
+    "zh": "最早",
+    "ru": "Старые",
+    "fr": "Anciens",
+    "de": "Älteste"
+  },
+  "board.public.category.all": {
+    "ko": "전체",
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Toutes",
+    "de": "Alle"
+  },
+  "board.public.post.back": {
+    "ko": "목록으로",
+    "en": "Back to list",
+    "ja": "一覧へ戻る",
+    "zh": "返回列表",
+    "ru": "К списку",
+    "fr": "Retour à la liste",
+    "de": "Zurück zur Liste"
+  },
+  "board.public.post.secretBadge": {
+    "ko": "비밀글",
+    "en": "Secret",
+    "ja": "秘密",
+    "zh": "私密",
+    "ru": "Секретно",
+    "fr": "Secret",
+    "de": "Geheim"
+  },
+  "board.public.post.attachments": {
+    "ko": "첨부파일",
+    "en": "Attachments",
+    "ja": "添付ファイル",
+    "zh": "附件",
+    "ru": "Вложения",
+    "fr": "Pièces jointes",
+    "de": "Anhänge"
+  },
+  "board.public.post.views": {
+    "ko": "조회",
+    "en": "Views",
+    "ja": "閲覧",
+    "zh": "浏览",
+    "ru": "Просмотры",
+    "fr": "Vues",
+    "de": "Aufrufe"
+  },
+  "board.public.post.comments": {
+    "ko": "댓글",
+    "en": "Comments",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комментарии",
+    "fr": "Commentaires",
+    "de": "Kommentare"
+  },
+  "board.public.post.edit": {
+    "ko": "수정",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Изменить",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "board.public.post.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "board.public.post.deleteConfirm": {
+    "ko": "이 글을 삭제하시겠습니까?",
+    "en": "Delete this post?",
+    "ja": "この投稿を削除しますか？",
+    "zh": "删除这篇帖子吗？",
+    "ru": "Удалить эту запись?",
+    "fr": "Supprimer ce message ?",
+    "de": "Diesen Beitrag löschen?"
+  },
+  "board.public.post.share": {
+    "ko": "공유",
+    "en": "Share",
+    "ja": "共有",
+    "zh": "分享",
+    "ru": "Поделиться",
+    "fr": "Partager",
+    "de": "Teilen"
+  },
+  "board.public.post.copied": {
+    "ko": "링크가 복사되었습니다.",
+    "en": "Link copied.",
+    "ja": "リンクをコピーしました。",
+    "zh": "链接已复制。",
+    "ru": "Ссылка скопирована.",
+    "fr": "Lien copié.",
+    "de": "Link kopiert."
+  },
+  "board.public.post.report": {
+    "ko": "신고",
+    "en": "Report",
+    "ja": "通報",
+    "zh": "举报",
+    "ru": "Пожаловаться",
+    "fr": "Signaler",
+    "de": "Melden"
+  },
+  "board.public.post.block": {
+    "ko": "차단",
+    "en": "Block",
+    "ja": "ブロック",
+    "zh": "屏蔽",
+    "ru": "Заблокировать",
+    "fr": "Bloquer",
+    "de": "Blockieren"
+  },
+  "board.public.write.title": {
+    "ko": "글쓰기",
+    "en": "Write a post",
+    "ja": "投稿を作成",
+    "zh": "发帖",
+    "ru": "Новая запись",
+    "fr": "Nouveau message",
+    "de": "Beitrag schreiben"
+  },
+  "board.public.write.titlePlaceholder": {
+    "ko": "제목을 입력하세요",
+    "en": "Enter a title",
+    "ja": "タイトルを入力してください",
+    "zh": "请输入标题",
+    "ru": "Введите заголовок",
+    "fr": "Saisissez un titre",
+    "de": "Titel eingeben"
+  },
+  "board.public.write.secret": {
+    "ko": "비밀글로 작성",
+    "en": "Post as secret",
+    "ja": "秘密投稿にする",
+    "zh": "设为私密",
+    "ru": "Сделать секретным",
+    "fr": "Publier en secret",
+    "de": "Als geheim veröffentlichen"
+  },
+  "board.public.write.attach": {
+    "ko": "파일 첨부",
+    "en": "Attach file",
+    "ja": "ファイルを添付",
+    "zh": "添加附件",
+    "ru": "Прикрепить файл",
+    "fr": "Joindre un fichier",
+    "de": "Datei anhängen"
+  },
+  "board.public.write.attachHint": {
+    "ko": "이미지와 파일을 첨부할 수 있습니다.",
+    "en": "You can attach images and files.",
+    "ja": "画像やファイルを添付できます。",
+    "zh": "可添加图片和文件。",
+    "ru": "Можно прикреплять изображения и файлы.",
+    "fr": "Vous pouvez joindre des images et des fichiers.",
+    "de": "Sie können Bilder und Dateien anhängen."
+  },
+  "board.public.write.submit": {
+    "ko": "등록",
+    "en": "Post",
+    "ja": "投稿する",
+    "zh": "发布",
+    "ru": "Опубликовать",
+    "fr": "Publier",
+    "de": "Veröffentlichen"
+  },
+  "board.public.write.submitting": {
+    "ko": "등록 중…",
+    "en": "Posting…",
+    "ja": "投稿中…",
+    "zh": "发布中…",
+    "ru": "Публикация…",
+    "fr": "Publication…",
+    "de": "Wird veröffentlicht…"
+  },
+  "board.public.write.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "board.public.write.errorTitleRequired": {
+    "ko": "제목을 입력해 주세요.",
+    "en": "Please enter a title.",
+    "ja": "タイトルを入力してください。",
+    "zh": "请输入标题。",
+    "ru": "Введите заголовок.",
+    "fr": "Veuillez saisir un titre.",
+    "de": "Bitte geben Sie einen Titel ein."
+  },
+  "board.public.write.errorCfRequired": {
+    "ko": "필수 항목을 입력해 주세요.",
+    "en": "Please fill in required fields.",
+    "ja": "必須項目を入力してください。",
+    "zh": "请填写必填项。",
+    "ru": "Заполните обязательные поля.",
+    "fr": "Veuillez remplir les champs obligatoires.",
+    "de": "Bitte Pflichtfelder ausfüllen."
+  },
+  "board.public.write.errorCfInvalid": {
+    "ko": "선택 항목 값이 올바르지 않습니다.",
+    "en": "Invalid custom field value.",
+    "ja": "入力値が正しくありません。",
+    "zh": "自定义字段值无效。",
+    "ru": "Некорректное значение поля.",
+    "fr": "Valeur de champ personnalisé invalide.",
+    "de": "Ungültiger Wert für benutzerdefiniertes Feld."
+  },
+  "board.public.edit.title": {
+    "ko": "글 수정",
+    "en": "Edit post",
+    "ja": "投稿を編集",
+    "zh": "编辑帖子",
+    "ru": "Редактировать запись",
+    "fr": "Modifier le message",
+    "de": "Beitrag bearbeiten"
+  },
+  "board.public.edit.submit": {
+    "ko": "수정 완료",
+    "en": "Save changes",
+    "ja": "変更を保存",
+    "zh": "保存修改",
+    "ru": "Сохранить изменения",
+    "fr": "Enregistrer les modifications",
+    "de": "Änderungen speichern"
+  },
+  "board.public.comment.title": {
+    "ko": "댓글",
+    "en": "Comments",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комментарии",
+    "fr": "Commentaires",
+    "de": "Kommentare"
+  },
+  "board.public.comment.placeholder": {
+    "ko": "댓글을 입력하세요",
+    "en": "Write a comment",
+    "ja": "コメントを入力してください",
+    "zh": "请输入评论",
+    "ru": "Напишите комментарий",
+    "fr": "Écrivez un commentaire",
+    "de": "Kommentar schreiben"
+  },
+  "board.public.comment.submit": {
+    "ko": "등록",
+    "en": "Post",
+    "ja": "投稿",
+    "zh": "发布",
+    "ru": "Отправить",
+    "fr": "Publier",
+    "de": "Absenden"
+  },
+  "board.public.comment.reply": {
+    "ko": "답글",
+    "en": "Reply",
+    "ja": "返信",
+    "zh": "回复",
+    "ru": "Ответить",
+    "fr": "Répondre",
+    "de": "Antworten"
+  },
+  "board.public.comment.edit": {
+    "ko": "수정",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Изменить",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "board.public.comment.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "board.public.comment.deleted": {
+    "ko": "삭제된 댓글입니다.",
+    "en": "This comment has been deleted.",
+    "ja": "削除されたコメントです。",
+    "zh": "该评论已删除。",
+    "ru": "Комментарий удалён.",
+    "fr": "Ce commentaire a été supprimé.",
+    "de": "Dieser Kommentar wurde gelöscht."
+  },
+  "board.public.comment.deleteConfirm": {
+    "ko": "이 댓글을 삭제하시겠습니까?",
+    "en": "Delete this comment?",
+    "ja": "このコメントを削除しますか？",
+    "zh": "删除这条评论吗？",
+    "ru": "Удалить этот комментарий?",
+    "fr": "Supprimer ce commentaire ?",
+    "de": "Diesen Kommentar löschen?"
+  },
+  "board.public.comment.loginRequired": {
+    "ko": "로그인 후 댓글을 작성할 수 있습니다.",
+    "en": "Log in to comment.",
+    "ja": "ログインしてコメント",
+    "zh": "登录后评论",
+    "ru": "Войдите, чтобы комментировать.",
+    "fr": "Connectez-vous pour commenter.",
+    "de": "Zum Kommentieren anmelden."
+  },
+  "board.public.comment.empty": {
+    "ko": "첫 댓글을 남겨보세요.",
+    "en": "Be the first to comment.",
+    "ja": "最初のコメントを残しましょう。",
+    "zh": "抢先发表评论吧。",
+    "ru": "Оставьте первый комментарий.",
+    "fr": "Soyez le premier à commenter.",
+    "de": "Schreiben Sie den ersten Kommentar."
+  },
+  "board.public.report.title": {
+    "ko": "신고하기",
+    "en": "Report",
+    "ja": "通報する",
+    "zh": "举报",
+    "ru": "Пожаловаться",
+    "fr": "Signaler",
+    "de": "Melden"
+  },
+  "board.public.report.detailPlaceholder": {
+    "ko": "신고 사유를 자세히 적어주세요 (선택)",
+    "en": "Describe the reason in detail (optional)",
+    "ja": "通報の理由を詳しく入力してください（任意）",
+    "zh": "请详细说明举报原因（可选）",
+    "ru": "Опишите причину подробнее (необязательно)",
+    "fr": "Décrivez la raison en détail (facultatif)",
+    "de": "Grund näher beschreiben (optional)"
+  },
+  "board.public.report.submit": {
+    "ko": "신고 접수",
+    "en": "Submit report",
+    "ja": "通報を送信",
+    "zh": "提交举报",
+    "ru": "Отправить жалобу",
+    "fr": "Envoyer le signalement",
+    "de": "Meldung senden"
+  },
+  "board.public.report.success": {
+    "ko": "신고가 접수되었습니다.",
+    "en": "Your report has been submitted.",
+    "ja": "通報を受け付けました。",
+    "zh": "举报已提交。",
+    "ru": "Ваша жалоба принята.",
+    "fr": "Votre signalement a été envoyé.",
+    "de": "Ihre Meldung wurde übermittelt."
+  },
+  "board.public.report.duplicate": {
+    "ko": "이미 신고한 콘텐츠입니다.",
+    "en": "You have already reported this content.",
+    "ja": "すでに通報済みのコンテンツです。",
+    "zh": "您已举报过该内容。",
+    "ru": "Вы уже пожаловались на этот контент.",
+    "fr": "Vous avez déjà signalé ce contenu.",
+    "de": "Sie haben diesen Inhalt bereits gemeldet."
+  },
+  "board.public.access.pointsRequired": {
+    "ko": "이 글을 읽으려면 {points} 포인트가 필요합니다.",
+    "en": "You need {points} points to read this post.",
+    "ja": "この投稿を読むには{points}ポイントが必要です。",
+    "zh": "阅读此帖需要 {points} 积分。",
+    "ru": "Для чтения этой записи нужно {points} баллов.",
+    "fr": "Il faut {points} points pour lire cette publication.",
+    "de": "Zum Lesen dieses Beitrags werden {points} Punkte benötigt."
+  },
+  "board.public.access.unlock": {
+    "ko": "{points} 포인트로 열람하기",
+    "en": "Read for {points} points",
+    "ja": "{points}ポイントで読む",
+    "zh": "使用 {points} 积分阅读",
+    "ru": "Читать за {points} баллов",
+    "fr": "Lire pour {points} points",
+    "de": "Für {points} Punkte lesen"
+  },
+  "board.public.access.pointsShort": {
+    "ko": "포인트가 부족합니다.",
+    "en": "You don't have enough points.",
+    "ja": "ポイントが不足しています。",
+    "zh": "积分不足。",
+    "ru": "Недостаточно баллов.",
+    "fr": "Vous n'avez pas assez de points.",
+    "de": "Sie haben nicht genügend Punkte."
+  },
+  "board.public.access.loginRequired": {
+    "ko": "로그인이 필요합니다.",
+    "en": "Login required.",
+    "ja": "ログインが必要です。",
+    "zh": "需要登录。",
+    "ru": "Требуется вход в систему.",
+    "fr": "Connexion requise.",
+    "de": "Anmeldung erforderlich."
+  },
+  "board.public.access.roleRequired": {
+    "ko": "접근 권한이 없습니다.",
+    "en": "You don't have permission to access this.",
+    "ja": "アクセス権限がありません。",
+    "zh": "您没有访问权限。",
+    "ru": "У вас нет прав доступа.",
+    "fr": "Vous n'avez pas l'autorisation d'accéder à cette page.",
+    "de": "Sie haben keine Zugriffsberechtigung."
+  },
+  "board.public.error.generic": {
+    "ko": "문제가 발생했습니다. 잠시 후 다시 시도해 주세요.",
+    "en": "Something went wrong. Please try again later.",
+    "ja": "問題が発生しました。しばらくしてからもう一度お試しください。",
+    "zh": "出现问题，请稍后重试。",
+    "ru": "Что-то пошло не так. Повторите попытку позже.",
+    "fr": "Une erreur est survenue. Veuillez réessayer plus tard.",
+    "de": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut."
+  },
+  "board.public.error.notFound": {
+    "ko": "페이지를 찾을 수 없습니다.",
+    "en": "Page not found.",
+    "ja": "ページが見つかりません。",
+    "zh": "找不到页面。",
+    "ru": "Страница не найдена.",
+    "fr": "Page introuvable.",
+    "de": "Seite nicht gefunden."
+  },
+  "plugin.board.description": {
+    "ko": "게시글·댓글 기능을 제공합니다.",
+    "en": "Posts and comments.",
+    "ja": "投稿・コメント機能を提供します。",
+    "zh": "提供帖子与评论功能。",
+    "ru": "Публикации и комментарии.",
+    "fr": "Publications et commentaires.",
+    "de": "Beiträge und Kommentare."
+  },
+  "board.display.LIST": {
+    "ko": "목록형",
+    "en": "List",
+    "ja": "リスト",
+    "zh": "列表",
+    "ru": "Список",
+    "fr": "Liste",
+    "de": "Liste"
+  },
+  "board.display.GALLERY": {
+    "ko": "갤러리형",
+    "en": "Gallery",
+    "ja": "ギャラリー",
+    "zh": "画廊",
+    "ru": "Галерея",
+    "fr": "Galerie",
+    "de": "Galerie"
+  },
+  "board.display.FEED": {
+    "ko": "피드형",
+    "en": "Feed",
+    "ja": "フィード",
+    "zh": "信息流",
+    "ru": "Лента",
+    "fr": "Fil",
+    "de": "Feed"
+  },
+  "board.public.column.title": {
+    "ko": "제목",
+    "en": "Title",
+    "ja": "タイトル",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Titel"
+  },
+  "board.public.column.author": {
+    "ko": "글쓴이",
+    "en": "Author",
+    "ja": "投稿者",
+    "zh": "作者",
+    "ru": "Автор",
+    "fr": "Auteur",
+    "de": "Autor"
+  },
+  "board.public.column.date": {
+    "ko": "작성일",
+    "en": "Date",
+    "ja": "日付",
+    "zh": "日期",
+    "ru": "Дата",
+    "fr": "Date",
+    "de": "Datum"
+  },
+  "board.public.column.views": {
+    "ko": "조회",
+    "en": "Views",
+    "ja": "閲覧",
+    "zh": "浏览",
+    "ru": "Просмотры",
+    "fr": "Vues",
+    "de": "Aufrufe"
+  },
+  "board.public.column.likes": {
+    "ko": "추천",
+    "en": "Likes",
+    "ja": "推薦",
+    "zh": "推荐",
+    "ru": "Лайки",
+    "fr": "Votes",
+    "de": "Likes"
+  },
+  "board.public.column.comments": {
+    "ko": "댓글",
+    "en": "Comments",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комментарии",
+    "fr": "Commentaires",
+    "de": "Kommentare"
+  },
+  "board.public.feed.more": {
+    "ko": "더 보기",
+    "en": "more",
+    "ja": "もっと見る",
+    "zh": "更多",
+    "ru": "ещё",
+    "fr": "plus",
+    "de": "mehr"
+  },
+  "board.public.feed.boards": {
+    "ko": "게시판",
+    "en": "Boards",
+    "ja": "掲示板",
+    "zh": "板块",
+    "ru": "Доски",
+    "fr": "Forums",
+    "de": "Foren"
+  },
+  "board.reportReason.SPAM": {
+    "ko": "스팸",
+    "en": "Spam",
+    "ja": "スパム",
+    "zh": "垃圾信息",
+    "ru": "Спам",
+    "fr": "Spam",
+    "de": "Spam"
+  },
+  "board.reportReason.ABUSE": {
+    "ko": "욕설·비방",
+    "en": "Abuse",
+    "ja": "暴言・中傷",
+    "zh": "辱骂",
+    "ru": "Оскорбления",
+    "fr": "Abus",
+    "de": "Beleidigung"
+  },
+  "board.reportReason.PORNOGRAPHY": {
+    "ko": "음란물",
+    "en": "Pornography",
+    "ja": "わいせつ",
+    "zh": "色情",
+    "ru": "Порнография",
+    "fr": "Pornographie",
+    "de": "Pornografie"
+  },
+  "board.reportReason.CSAE": {
+    "ko": "아동 성착취",
+    "en": "Child sexual abuse",
+    "ja": "児童性的虐待",
+    "zh": "儿童性剥削",
+    "ru": "Насилие над детьми",
+    "fr": "Abus sexuel d'enfants",
+    "de": "Kindesmissbrauch"
+  },
+  "board.reportReason.OTHER": {
+    "ko": "기타",
+    "en": "Other",
+    "ja": "その他",
+    "zh": "其他",
+    "ru": "Другое",
+    "fr": "Autre",
+    "de": "Sonstiges"
+  },
+  "board.reportStatus.PENDING": {
+    "ko": "대기",
+    "en": "Pending",
+    "ja": "保留中",
+    "zh": "待处理",
+    "ru": "Ожидает",
+    "fr": "En attente",
+    "de": "Ausstehend"
+  },
+  "board.reportStatus.RESOLVED": {
+    "ko": "처리됨",
+    "en": "Resolved",
+    "ja": "処理済み",
+    "zh": "已处理",
+    "ru": "Обработано",
+    "fr": "Résolu",
+    "de": "Erledigt"
+  },
+  "board.reportStatus.REJECTED": {
+    "ko": "반려",
+    "en": "Rejected",
+    "ja": "却下",
+    "zh": "已驳回",
+    "ru": "Отклонено",
+    "fr": "Rejeté",
+    "de": "Abgelehnt"
+  },
+  "board.postStatus.PUBLISHED": {
+    "ko": "게시됨",
+    "en": "Published",
+    "ja": "公開",
+    "zh": "已发布",
+    "ru": "Опубликовано",
+    "fr": "Publié",
+    "de": "Veröffentlicht"
+  },
+  "board.postStatus.SUSPENDED": {
+    "ko": "정지됨",
+    "en": "Suspended",
+    "ja": "停止",
+    "zh": "已暂停",
+    "ru": "Приостановлено",
+    "fr": "Suspendu",
+    "de": "Gesperrt"
+  },
+  "board.postStatus.DELETED": {
+    "ko": "삭제됨",
+    "en": "Deleted",
+    "ja": "削除済み",
+    "zh": "已删除",
+    "ru": "Удалено",
+    "fr": "Supprimé",
+    "de": "Gelöscht"
+  },
+  "board.admin.menu.reports": {
+    "ko": "신고",
+    "en": "Reports",
+    "ja": "通報",
+    "zh": "举报",
+    "ru": "Жалобы",
+    "fr": "Signalements",
+    "de": "Meldungen"
+  },
+  "board.admin.menu.boards": {
+    "ko": "게시판",
+    "en": "Boards",
+    "ja": "掲示板",
+    "zh": "板块",
+    "ru": "Доски",
+    "fr": "Forums",
+    "de": "Foren"
+  },
+  "board.admin.menu.categories": {
+    "ko": "카테고리",
+    "en": "Categories",
+    "ja": "カテゴリ",
+    "zh": "分类",
+    "ru": "Категории",
+    "fr": "Catégories",
+    "de": "Kategorien"
+  },
+  "board.admin.menu.posts": {
+    "ko": "게시글",
+    "en": "Posts",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Публикации",
+    "fr": "Publications",
+    "de": "Beiträge"
+  },
+  "board.admin.hub.title": {
+    "ko": "게시판 관리",
+    "en": "Board Management",
+    "ja": "掲示板管理",
+    "zh": "板块管理",
+    "ru": "Управление досками",
+    "fr": "Gestion des forums",
+    "de": "Forenverwaltung"
+  },
+  "board.admin.hub.subtitle": {
+    "ko": "게시판·카테고리·게시글·신고를 관리합니다.",
+    "en": "Manage boards, categories, posts, and reports.",
+    "ja": "掲示板・カテゴリ・投稿・通報を管理します。",
+    "zh": "管理板块、分类、帖子和举报。",
+    "ru": "Управление досками, категориями, публикациями и жалобами.",
+    "fr": "Gérez les forums, catégories, publications et signalements.",
+    "de": "Verwalten Sie Foren, Kategorien, Beiträge und Meldungen."
+  },
+  "board.admin.hub.reports.title": {
+    "ko": "신고",
+    "en": "Reports",
+    "ja": "通報",
+    "zh": "举报",
+    "ru": "Жалобы",
+    "fr": "Signalements",
+    "de": "Meldungen"
+  },
+  "board.admin.hub.reports.desc": {
+    "ko": "신고된 글·댓글을 검토하고 처리합니다.",
+    "en": "Review and act on reported posts and comments.",
+    "ja": "通報された投稿・コメントを確認し処理します。",
+    "zh": "审核并处理被举报的帖子和评论。",
+    "ru": "Просмотр и обработка жалоб на публикации и комментарии.",
+    "fr": "Examinez et traitez les publications et commentaires signalés.",
+    "de": "Gemeldete Beiträge und Kommentare prüfen und bearbeiten."
+  },
+  "board.admin.hub.boards.title": {
+    "ko": "게시판",
+    "en": "Boards",
+    "ja": "掲示板",
+    "zh": "板块",
+    "ru": "Доски",
+    "fr": "Forums",
+    "de": "Foren"
+  },
+  "board.admin.hub.boards.desc": {
+    "ko": "게시판 생성 및 정책·권한을 관리합니다.",
+    "en": "Create boards and manage policy and access.",
+    "ja": "掲示板の作成とポリシー・権限を管理します。",
+    "zh": "创建板块并管理策略与权限。",
+    "ru": "Создание досок и управление политикой и доступом.",
+    "fr": "Créez des forums et gérez la politique et l'accès.",
+    "de": "Foren erstellen und Richtlinien und Zugriff verwalten."
+  },
+  "board.admin.hub.categories.title": {
+    "ko": "카테고리",
+    "en": "Categories",
+    "ja": "カテゴリ",
+    "zh": "分类",
+    "ru": "Категории",
+    "fr": "Catégories",
+    "de": "Kategorien"
+  },
+  "board.admin.hub.categories.desc": {
+    "ko": "게시판별 카테고리를 관리합니다.",
+    "en": "Manage categories for each board.",
+    "ja": "掲示板ごとのカテゴリを管理します。",
+    "zh": "管理每个板块的分类。",
+    "ru": "Управление категориями для каждой доски.",
+    "fr": "Gérez les catégories de chaque forum.",
+    "de": "Kategorien für jedes Forum verwalten."
+  },
+  "board.admin.hub.posts.title": {
+    "ko": "게시글",
+    "en": "Posts",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Публикации",
+    "fr": "Publications",
+    "de": "Beiträge"
+  },
+  "board.admin.hub.posts.desc": {
+    "ko": "게시글 정지·고정·공지·삭제 등 모더레이션.",
+    "en": "Moderate posts: suspend, pin, notice, remove.",
+    "ja": "投稿のモデレーション（停止・固定・お知らせ・削除）。",
+    "zh": "帖子管理：暂停、置顶、公告、删除。",
+    "ru": "Модерация публикаций: приостановка, закрепление, объявление, удаление.",
+    "fr": "Modérez les publications : suspendre, épingler, annoncer, supprimer.",
+    "de": "Beiträge moderieren: sperren, anheften, ankündigen, entfernen."
+  },
+  "board.admin.reports.title": {
+    "ko": "신고 처리",
+    "en": "Report Triage",
+    "ja": "通報処理",
+    "zh": "举报处理",
+    "ru": "Обработка жалоб",
+    "fr": "Traitement des signalements",
+    "de": "Meldungsbearbeitung"
+  },
+  "board.admin.reports.subtitle": {
+    "ko": "신고된 콘텐츠를 검토하고 정지 또는 반려합니다.",
+    "en": "Review reported content and suspend or dismiss.",
+    "ja": "通報されたコンテンツを確認し、停止または却下します。",
+    "zh": "审核被举报的内容，暂停或驳回。",
+    "ru": "Проверяйте жалобы и приостанавливайте или отклоняйте.",
+    "fr": "Examinez le contenu signalé et suspendez ou rejetez.",
+    "de": "Gemeldete Inhalte prüfen und sperren oder ablehnen."
+  },
+  "board.admin.reports.panelTitle": {
+    "ko": "신고 목록",
+    "en": "Reports",
+    "ja": "通報一覧",
+    "zh": "举报列表",
+    "ru": "Список жалоб",
+    "fr": "Liste des signalements",
+    "de": "Meldungsliste"
+  },
+  "board.admin.reports.empty": {
+    "ko": "신고가 없습니다.",
+    "en": "No reports.",
+    "ja": "通報はありません。",
+    "zh": "暂无举报。",
+    "ru": "Жалоб нет.",
+    "fr": "Aucun signalement.",
+    "de": "Keine Meldungen."
+  },
+  "board.admin.reports.searchPlaceholder": {
+    "ko": "신고 검색",
+    "en": "Search reports",
+    "ja": "通報を検索",
+    "zh": "搜索举报",
+    "ru": "Поиск жалоб",
+    "fr": "Rechercher des signalements",
+    "de": "Meldungen suchen"
+  },
+  "board.admin.reports.filter.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "board.admin.reports.filter.targetType": {
+    "ko": "대상 유형",
+    "en": "Target type",
+    "ja": "対象種別",
+    "zh": "对象类型",
+    "ru": "Тип цели",
+    "fr": "Type de cible",
+    "de": "Zieltyp"
+  },
+  "board.admin.reports.col.target": {
+    "ko": "대상",
+    "en": "Target",
+    "ja": "対象",
+    "zh": "对象",
+    "ru": "Цель",
+    "fr": "Cible",
+    "de": "Ziel"
+  },
+  "board.admin.reports.col.reason": {
+    "ko": "사유",
+    "en": "Reason",
+    "ja": "理由",
+    "zh": "原因",
+    "ru": "Причина",
+    "fr": "Motif",
+    "de": "Grund"
+  },
+  "board.admin.reports.col.detail": {
+    "ko": "상세",
+    "en": "Detail",
+    "ja": "詳細",
+    "zh": "详情",
+    "ru": "Детали",
+    "fr": "Détail",
+    "de": "Detail"
+  },
+  "board.admin.reports.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "board.admin.reports.col.reporter": {
+    "ko": "신고자",
+    "en": "Reporter",
+    "ja": "通報者",
+    "zh": "举报人",
+    "ru": "Заявитель",
+    "fr": "Signaleur",
+    "de": "Melder"
+  },
+  "board.admin.reports.col.aiVerdict": {
+    "ko": "AI 판정",
+    "en": "AI verdict",
+    "ja": "AI判定",
+    "zh": "AI 判定",
+    "ru": "Вердикт ИИ",
+    "fr": "Verdict IA",
+    "de": "KI-Urteil"
+  },
+  "board.admin.reports.col.aiCategory": {
+    "ko": "AI 범주",
+    "en": "AI category",
+    "ja": "AIカテゴリ",
+    "zh": "AI 类别",
+    "ru": "Категория ИИ",
+    "fr": "Catégorie IA",
+    "de": "KI-Kategorie"
+  },
+  "board.admin.reports.col.aiSeverity": {
+    "ko": "AI 심각도",
+    "en": "AI severity",
+    "ja": "AI深刻度",
+    "zh": "AI 严重度",
+    "ru": "Серьёзность ИИ",
+    "fr": "Gravité IA",
+    "de": "KI-Schweregrad"
+  },
+  "board.admin.reports.col.createdAt": {
+    "ko": "신고일",
+    "en": "Reported",
+    "ja": "通報日",
+    "zh": "举报时间",
+    "ru": "Дата",
+    "fr": "Signalé le",
+    "de": "Gemeldet am"
+  },
+  "board.admin.reports.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "board.admin.reports.action.resolve": {
+    "ko": "정지 처리",
+    "en": "Resolve",
+    "ja": "処理",
+    "zh": "处理",
+    "ru": "Решить",
+    "fr": "Résoudre",
+    "de": "Bearbeiten"
+  },
+  "board.admin.reports.action.reject": {
+    "ko": "반려",
+    "en": "Reject",
+    "ja": "却下",
+    "zh": "驳回",
+    "ru": "Отклонить",
+    "fr": "Rejeter",
+    "de": "Ablehnen"
+  },
+  "board.admin.reports.action.autoReview": {
+    "ko": "AI 검토",
+    "en": "AI review",
+    "ja": "AIレビュー",
+    "zh": "AI 审核",
+    "ru": "AI-проверка",
+    "fr": "Revue IA",
+    "de": "KI-Prüfung"
+  },
+  "board.admin.reports.action.autoReviewHint": {
+    "ko": "AI 자동 검토는 신고 접수 시 수행됩니다.",
+    "en": "AI auto-review runs automatically when a report is filed.",
+    "ja": "AI自動レビューは通報受付時に実行されます。",
+    "zh": "AI 自动审核在举报提交时自动执行。",
+    "ru": "Автопроверка ИИ выполняется при подаче жалобы.",
+    "fr": "La revue automatique par IA s'exécute lors du signalement.",
+    "de": "Die KI-Autoprüfung läuft automatisch bei einer Meldung."
+  },
+  "board.admin.reports.confirmResolve": {
+    "ko": "이 신고를 처리하고 대상을 정지할까요?",
+    "en": "Resolve this report and suspend the target?",
+    "ja": "この通報を処理し、対象を停止しますか？",
+    "zh": "处理该举报并暂停对象吗？",
+    "ru": "Обработать жалобу и приостановить цель?",
+    "fr": "Résoudre ce signalement et suspendre la cible ?",
+    "de": "Diese Meldung bearbeiten und das Ziel sperren?"
+  },
+  "board.admin.reports.confirmReject": {
+    "ko": "이 신고를 반려할까요?",
+    "en": "Reject this report?",
+    "ja": "この通報を却下しますか？",
+    "zh": "驳回该举报吗？",
+    "ru": "Отклонить эту жалобу?",
+    "fr": "Rejeter ce signalement ?",
+    "de": "Diese Meldung ablehnen?"
+  },
+  "board.admin.reports.toast.resolved": {
+    "ko": "신고를 처리했습니다.",
+    "en": "Report resolved.",
+    "ja": "通報を処理しました。",
+    "zh": "举报已处理。",
+    "ru": "Жалоба обработана.",
+    "fr": "Signalement résolu.",
+    "de": "Meldung bearbeitet."
+  },
+  "board.admin.reports.toast.rejected": {
+    "ko": "신고를 반려했습니다.",
+    "en": "Report rejected.",
+    "ja": "通報を却下しました。",
+    "zh": "举报已驳回。",
+    "ru": "Жалоба отклонена.",
+    "fr": "Signalement rejeté.",
+    "de": "Meldung abgelehnt."
+  },
+  "board.admin.reports.toast.alreadyProcessed": {
+    "ko": "이미 처리된 신고입니다.",
+    "en": "This report was already processed.",
+    "ja": "すでに処理された通報です。",
+    "zh": "该举报已被处理。",
+    "ru": "Эта жалоба уже обработана.",
+    "fr": "Ce signalement a déjà été traité.",
+    "de": "Diese Meldung wurde bereits bearbeitet."
+  },
+  "board.admin.reports.toast.notFound": {
+    "ko": "신고를 찾을 수 없습니다.",
+    "en": "Report not found.",
+    "ja": "通報が見つかりません。",
+    "zh": "未找到举报。",
+    "ru": "Жалоба не найдена.",
+    "fr": "Signalement introuvable.",
+    "de": "Meldung nicht gefunden."
+  },
+  "board.admin.reports.toast.failed": {
+    "ko": "처리에 실패했습니다.",
+    "en": "Action failed.",
+    "ja": "処理に失敗しました。",
+    "zh": "操作失败。",
+    "ru": "Не удалось выполнить действие.",
+    "fr": "L'action a échoué.",
+    "de": "Aktion fehlgeschlagen."
+  },
+  "board.admin.boards.title": {
+    "ko": "게시판 관리",
+    "en": "Boards",
+    "ja": "掲示板管理",
+    "zh": "板块管理",
+    "ru": "Управление досками",
+    "fr": "Gestion des forums",
+    "de": "Forenverwaltung"
+  },
+  "board.admin.boards.subtitle": {
+    "ko": "게시판을 만들고 접근 권한과 표시 방식을 설정합니다.",
+    "en": "Create boards and configure access and display.",
+    "ja": "掲示板を作成し、アクセス権限と表示方法を設定します。",
+    "zh": "创建板块并设置访问权限与显示方式。",
+    "ru": "Создавайте доски и настраивайте доступ и отображение.",
+    "fr": "Créez des forums et configurez l'accès et l'affichage.",
+    "de": "Foren erstellen und Zugriff sowie Anzeige festlegen."
+  },
+  "board.admin.settings.title": {
+    "ko": "플러그인 설정",
+    "en": "Plugin settings",
+    "ja": "プラグイン設定",
+    "zh": "插件设置",
+    "ru": "Настройки плагина",
+    "fr": "Paramètres du plugin",
+    "de": "Plugin-Einstellungen"
+  },
+  "board.admin.settings.indexDisplay": {
+    "ko": "전체(/board) 표시 형태",
+    "en": "All posts (/board) layout",
+    "ja": "全体(/board)の表示形式",
+    "zh": "全部(/board)显示方式",
+    "ru": "Вид списка /board",
+    "fr": "Affichage de /board",
+    "de": "Ansicht für /board"
+  },
+  "board.admin.settings.indexDisplayHint": {
+    "ko": "개별 게시판이 아닌 전체 글 목록 페이지에만 적용됩니다.",
+    "en": "Applies only to the all-posts page, not individual boards.",
+    "ja": "個別掲示板ではなく全体一覧ページにのみ適用されます。",
+    "zh": "仅适用于全部帖子页面，不影响单个板块。",
+    "ru": "Только для общей ленты, не для отдельных досок.",
+    "fr": "S'applique uniquement à la page globale, pas aux forums individuels.",
+    "de": "Gilt nur für die Gesamtübersicht, nicht für einzelne Foren."
+  },
+  "board.admin.settings.save": {
+    "ko": "설정 저장",
+    "en": "Save settings",
+    "ja": "設定を保存",
+    "zh": "保存设置",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "board.admin.settings.toast.saved": {
+    "ko": "플러그인 설정을 저장했습니다.",
+    "en": "Plugin settings saved.",
+    "ja": "プラグイン設定を保存しました。",
+    "zh": "插件设置已保存。",
+    "ru": "Настройки плагина сохранены.",
+    "fr": "Paramètres du plugin enregistrés.",
+    "de": "Plugin-Einstellungen gespeichert."
+  },
+  "board.admin.settings.toast.saveFailed": {
+    "ko": "설정 저장에 실패했습니다.",
+    "en": "Failed to save settings.",
+    "ja": "設定の保存に失敗しました。",
+    "zh": "保存设置失败。",
+    "ru": "Не удалось сохранить настройки.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "board.admin.settings.toast.loadFailed": {
+    "ko": "설정을 불러오지 못했습니다.",
+    "en": "Failed to load settings.",
+    "ja": "設定を読み込めませんでした。",
+    "zh": "加载设置失败。",
+    "ru": "Не удалось загрузить настройки.",
+    "fr": "Échec du chargement.",
+    "de": "Laden fehlgeschlagen."
+  },
+  "board.admin.boards.panelTitle": {
+    "ko": "게시판 목록",
+    "en": "Boards",
+    "ja": "掲示板一覧",
+    "zh": "板块列表",
+    "ru": "Список досок",
+    "fr": "Liste des forums",
+    "de": "Forenliste"
+  },
+  "board.admin.boards.empty": {
+    "ko": "게시판이 없습니다.",
+    "en": "No boards.",
+    "ja": "掲示板がありません。",
+    "zh": "暂无板块。",
+    "ru": "Досок нет.",
+    "fr": "Aucun forum.",
+    "de": "Keine Foren."
+  },
+  "board.admin.boards.createButton": {
+    "ko": "게시판 추가",
+    "en": "New board",
+    "ja": "掲示板を追加",
+    "zh": "添加板块",
+    "ru": "Добавить доску",
+    "fr": "Ajouter un forum",
+    "de": "Forum hinzufügen"
+  },
+  "board.admin.boards.searchPlaceholder": {
+    "ko": "게시판 검색",
+    "en": "Search boards",
+    "ja": "掲示板を検索",
+    "zh": "搜索板块",
+    "ru": "Поиск досок",
+    "fr": "Rechercher des forums",
+    "de": "Foren suchen"
+  },
+  "board.admin.boards.confirmDelete": {
+    "ko": "이 게시판을 삭제할까요?",
+    "en": "Delete this board?",
+    "ja": "この掲示板を削除しますか？",
+    "zh": "删除该板块吗？",
+    "ru": "Удалить эту доску?",
+    "fr": "Supprimer ce forum ?",
+    "de": "Dieses Forum löschen?"
+  },
+  "board.admin.boards.active": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активна",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "board.admin.boards.inactive": {
+    "ko": "비활성",
+    "en": "Inactive",
+    "ja": "無効",
+    "zh": "停用",
+    "ru": "Неактивна",
+    "fr": "Inactif",
+    "de": "Inaktiv"
+  },
+  "board.admin.boards.col.icon": {
+    "ko": "아이콘",
+    "en": "Icon",
+    "ja": "アイコン",
+    "zh": "图标",
+    "ru": "Иконка",
+    "fr": "Icône",
+    "de": "Symbol"
+  },
+  "board.admin.boards.col.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "board.admin.boards.col.slug": {
+    "ko": "슬러그",
+    "en": "Slug",
+    "ja": "スラッグ",
+    "zh": "别名",
+    "ru": "Слаг",
+    "fr": "Slug",
+    "de": "Slug"
+  },
+  "board.admin.boards.col.display": {
+    "ko": "표시",
+    "en": "Display",
+    "ja": "表示",
+    "zh": "显示",
+    "ru": "Отображение",
+    "fr": "Affichage",
+    "de": "Anzeige"
+  },
+  "board.admin.boards.col.sortOrder": {
+    "ko": "정렬 순서",
+    "en": "Sort order",
+    "ja": "並び順",
+    "zh": "排序",
+    "ru": "Порядок",
+    "fr": "Ordre",
+    "de": "Reihenfolge"
+  },
+  "board.admin.boards.col.posts": {
+    "ko": "게시글",
+    "en": "Posts",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Публикации",
+    "fr": "Publications",
+    "de": "Beiträge"
+  },
+  "board.admin.boards.col.active": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активна",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "board.admin.boards.col.createdAt": {
+    "ko": "생성일",
+    "en": "Created",
+    "ja": "作成日",
+    "zh": "创建时间",
+    "ru": "Создано",
+    "fr": "Créé",
+    "de": "Erstellt"
+  },
+  "board.admin.boards.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "board.admin.boards.filter.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "board.admin.boards.action.edit": {
+    "ko": "수정",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Изменить",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "board.admin.boards.action.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "board.admin.boards.form.createTitle": {
+    "ko": "게시판 추가",
+    "en": "New board",
+    "ja": "掲示板を追加",
+    "zh": "添加板块",
+    "ru": "Новая доска",
+    "fr": "Nouveau forum",
+    "de": "Neues Forum"
+  },
+  "board.admin.boards.form.editTitle": {
+    "ko": "게시판 수정",
+    "en": "Edit board",
+    "ja": "掲示板を編集",
+    "zh": "编辑板块",
+    "ru": "Изменить доску",
+    "fr": "Modifier le forum",
+    "de": "Forum bearbeiten"
+  },
+  "board.admin.boards.form.create": {
+    "ko": "만들기",
+    "en": "Create",
+    "ja": "作成",
+    "zh": "创建",
+    "ru": "Создать",
+    "fr": "Créer",
+    "de": "Erstellen"
+  },
+  "board.admin.boards.form.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "board.admin.boards.form.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "board.admin.boards.form.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "board.admin.boards.form.namePlaceholder": {
+    "ko": "게시판 이름",
+    "en": "Board name",
+    "ja": "掲示板名",
+    "zh": "板块名称",
+    "ru": "Название доски",
+    "fr": "Nom du forum",
+    "de": "Forumname"
+  },
+  "board.admin.boards.form.slug": {
+    "ko": "슬러그",
+    "en": "Slug",
+    "ja": "スラッグ",
+    "zh": "别名",
+    "ru": "Слаг",
+    "fr": "Slug",
+    "de": "Slug"
+  },
+  "board.admin.boards.form.slugInvalid": {
+    "ko": "슬러그 형식이 올바르지 않습니다.",
+    "en": "Invalid slug format.",
+    "ja": "スラッグの形式が正しくありません。",
+    "zh": "别名格式无效。",
+    "ru": "Неверный формат слага.",
+    "fr": "Format de slug invalide.",
+    "de": "Ungültiges Slug-Format."
+  },
+  "board.admin.boards.form.description": {
+    "ko": "설명",
+    "en": "Description",
+    "ja": "説明",
+    "zh": "说明",
+    "ru": "Описание",
+    "fr": "Description",
+    "de": "Beschreibung"
+  },
+  "board.admin.boards.form.icon": {
+    "ko": "아이콘",
+    "en": "Icon",
+    "ja": "アイコン",
+    "zh": "图标",
+    "ru": "Иконка",
+    "fr": "Icône",
+    "de": "Symbol"
+  },
+  "board.admin.boards.form.iconNone": {
+    "ko": "(없음)",
+    "en": "(none)",
+    "ja": "(なし)",
+    "zh": "(无)",
+    "ru": "(нет)",
+    "fr": "(aucun)",
+    "de": "(keines)"
+  },
+  "board.admin.boards.form.iconSearchPlaceholder": {
+    "ko": "아이콘 검색…",
+    "en": "Search icons…",
+    "ja": "アイコンを検索…",
+    "zh": "搜索图标…",
+    "ru": "Поиск значков…",
+    "fr": "Rechercher des icônes…",
+    "de": "Symbole suchen…"
+  },
+  "board.admin.boards.form.iconUpload": {
+    "ko": "이미지 업로드",
+    "en": "Upload image",
+    "ja": "画像アップロード",
+    "zh": "上传图片",
+    "ru": "Загрузить изображение",
+    "fr": "Téléverser une image",
+    "de": "Bild hochladen"
+  },
+  "board.admin.boards.form.iconUploading": {
+    "ko": "업로드 중…",
+    "en": "Uploading…",
+    "ja": "アップロード中…",
+    "zh": "上传中…",
+    "ru": "Загрузка…",
+    "fr": "Téléversement…",
+    "de": "Wird hochgeladen…"
+  },
+  "board.admin.boards.form.iconClear": {
+    "ko": "제거",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "移除",
+    "ru": "Удалить",
+    "fr": "Retirer",
+    "de": "Entfernen"
+  },
+  "board.admin.boards.form.iconHint": {
+    "ko": "PNG·JPG·WebP, 최대 2MB. 256×256 WebP로 변환되어 저장됩니다.",
+    "en": "PNG, JPG, or WebP, up to 2MB. Converted to 256×256 WebP.",
+    "ja": "PNG・JPG・WebP、最大2MB。256×256のWebPに変換して保存します。",
+    "zh": "PNG·JPG·WebP，最大 2MB。转换为 256×256 WebP 后保存。",
+    "ru": "PNG, JPG или WebP, до 2 МБ. Конвертируется в WebP 256×256.",
+    "fr": "PNG, JPG ou WebP, jusqu'à 2 Mo. Converti en WebP 256×256.",
+    "de": "PNG, JPG oder WebP, bis 2 MB. Wird als 256×256-WebP gespeichert."
+  },
+  "board.admin.boards.form.iconTooLarge": {
+    "ko": "파일 크기는 2MB를 초과할 수 없습니다.",
+    "en": "File size cannot exceed 2MB.",
+    "ja": "ファイルサイズは2MBを超えることはできません。",
+    "zh": "文件大小不能超过 2MB。",
+    "ru": "Размер файла не может превышать 2 МБ.",
+    "fr": "La taille du fichier ne peut pas dépasser 2 Mo.",
+    "de": "Die Dateigröße darf 2 MB nicht überschreiten."
+  },
+  "board.admin.boards.form.iconInvalidType": {
+    "ko": "PNG, JPG, WebP 이미지만 업로드할 수 있습니다.",
+    "en": "Only PNG, JPG, or WebP images are allowed.",
+    "ja": "PNG・JPG・WebP画像のみアップロードできます。",
+    "zh": "仅支持 PNG、JPG、WebP 图片。",
+    "ru": "Допускаются только PNG, JPG или WebP.",
+    "fr": "Seuls les images PNG, JPG ou WebP sont autorisées.",
+    "de": "Nur PNG-, JPG- oder WebP-Bilder sind erlaubt."
+  },
+  "board.admin.boards.form.iconUploadFailed": {
+    "ko": "아이콘 업로드에 실패했습니다.",
+    "en": "Failed to upload the icon.",
+    "ja": "アイコンのアップロードに失敗しました。",
+    "zh": "图标上传失败。",
+    "ru": "Не удалось загрузить иконку.",
+    "fr": "Échec du téléversement de l'icône.",
+    "de": "Symbol-Upload fehlgeschlagen."
+  },
+  "board.admin.boards.form.sortOrder": {
+    "ko": "정렬 순서",
+    "en": "Sort order",
+    "ja": "並び順",
+    "zh": "排序",
+    "ru": "Порядок сортировки",
+    "fr": "Ordre de tri",
+    "de": "Sortierreihenfolge"
+  },
+  "board.admin.boards.form.displayType": {
+    "ko": "표시 방식",
+    "en": "Display type",
+    "ja": "表示方法",
+    "zh": "显示方式",
+    "ru": "Тип отображения",
+    "fr": "Type d'affichage",
+    "de": "Anzeigetyp"
+  },
+  "board.admin.boards.form.isActive": {
+    "ko": "활성화",
+    "en": "Active",
+    "ja": "有効化",
+    "zh": "启用",
+    "ru": "Активна",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "board.admin.boards.form.memberOnly": {
+    "ko": "회원 전용",
+    "en": "Members only",
+    "ja": "会員限定",
+    "zh": "仅会员",
+    "ru": "Только для участников",
+    "fr": "Membres uniquement",
+    "de": "Nur Mitglieder"
+  },
+  "board.admin.boards.form.defaultSecret": {
+    "ko": "기본 비밀글",
+    "en": "Secret by default",
+    "ja": "デフォルトで秘密",
+    "zh": "默认私密",
+    "ru": "Секретно по умолчанию",
+    "fr": "Secret par défaut",
+    "de": "Standardmäßig geheim"
+  },
+  "board.admin.boards.form.accessTitle": {
+    "ko": "접근 권한",
+    "en": "Access",
+    "ja": "アクセス権限",
+    "zh": "访问权限",
+    "ru": "Доступ",
+    "fr": "Accès",
+    "de": "Zugriff"
+  },
+  "board.admin.boards.form.minRolePlaceholder": {
+    "ko": "최소 등급 선택",
+    "en": "Select minimum role",
+    "ja": "最小ロールを選択",
+    "zh": "选择最低角色",
+    "ru": "Выберите минимальную роль",
+    "fr": "Sélectionner le rôle minimum",
+    "de": "Mindestrolle wählen"
+  },
+  "board.admin.boards.form.pointRead": {
+    "ko": "읽기 차감 포인트",
+    "en": "Read cost (points)",
+    "ja": "閲覧消費ポイント",
+    "zh": "阅读消耗积分",
+    "ru": "Стоимость чтения (очки)",
+    "fr": "Coût de lecture (points)",
+    "de": "Lesekosten (Punkte)"
+  },
+  "board.admin.boards.form.pointWrite": {
+    "ko": "쓰기 포인트",
+    "en": "Write points",
+    "ja": "投稿ポイント",
+    "zh": "发帖积分",
+    "ru": "Очки за запись",
+    "fr": "Points d'écriture",
+    "de": "Schreibpunkte"
+  },
+  "board.admin.boards.form.pointComment": {
+    "ko": "댓글 포인트",
+    "en": "Comment points",
+    "ja": "コメントポイント",
+    "zh": "评论积分",
+    "ru": "Очки за комментарий",
+    "fr": "Points de commentaire",
+    "de": "Kommentarpunkte"
+  },
+  "board.admin.boards.form.op.list": {
+    "ko": "목록",
+    "en": "List",
+    "ja": "一覧",
+    "zh": "列表",
+    "ru": "Список",
+    "fr": "Liste",
+    "de": "Liste"
+  },
+  "board.admin.boards.form.op.read": {
+    "ko": "읽기",
+    "en": "Read",
+    "ja": "閲覧",
+    "zh": "阅读",
+    "ru": "Чтение",
+    "fr": "Lecture",
+    "de": "Lesen"
+  },
+  "board.admin.boards.form.op.write": {
+    "ko": "쓰기",
+    "en": "Write",
+    "ja": "投稿",
+    "zh": "发帖",
+    "ru": "Запись",
+    "fr": "Écriture",
+    "de": "Schreiben"
+  },
+  "board.admin.boards.form.op.comment": {
+    "ko": "댓글",
+    "en": "Comment",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комментарий",
+    "fr": "Commentaire",
+    "de": "Kommentar"
+  },
+  "board.admin.boards.toast.created": {
+    "ko": "게시판을 만들었습니다.",
+    "en": "Board created.",
+    "ja": "掲示板を作成しました。",
+    "zh": "板块已创建。",
+    "ru": "Доска создана.",
+    "fr": "Forum créé.",
+    "de": "Forum erstellt."
+  },
+  "board.admin.boards.toast.updated": {
+    "ko": "게시판을 수정했습니다.",
+    "en": "Board updated.",
+    "ja": "掲示板を更新しました。",
+    "zh": "板块已更新。",
+    "ru": "Доска обновлена.",
+    "fr": "Forum mis à jour.",
+    "de": "Forum aktualisiert."
+  },
+  "board.admin.boards.toast.removed": {
+    "ko": "게시판을 삭제했습니다.",
+    "en": "Board deleted.",
+    "ja": "掲示板を削除しました。",
+    "zh": "板块已删除。",
+    "ru": "Доска удалена.",
+    "fr": "Forum supprimé.",
+    "de": "Forum gelöscht."
+  },
+  "board.admin.boards.toast.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "board.admin.boards.toast.deleteFailed": {
+    "ko": "삭제에 실패했습니다.",
+    "en": "Failed to delete.",
+    "ja": "削除に失敗しました。",
+    "zh": "删除失败。",
+    "ru": "Не удалось удалить.",
+    "fr": "Échec de la suppression.",
+    "de": "Löschen fehlgeschlagen."
+  },
+  "board.admin.boards.toast.slugTaken": {
+    "ko": "이미 사용 중인 슬러그입니다.",
+    "en": "This slug is already in use.",
+    "ja": "このスラッグは既に使用されています。",
+    "zh": "该别名已被使用。",
+    "ru": "Этот слаг уже используется.",
+    "fr": "Ce slug est déjà utilisé.",
+    "de": "Dieser Slug wird bereits verwendet."
+  },
+  "board.admin.boards.toast.notFound": {
+    "ko": "게시판을 찾을 수 없습니다.",
+    "en": "Board not found.",
+    "ja": "掲示板が見つかりません。",
+    "zh": "未找到板块。",
+    "ru": "Доска не найдена.",
+    "fr": "Forum introuvable.",
+    "de": "Forum nicht gefunden."
+  },
+  "board.admin.categories.title": {
+    "ko": "카테고리 관리",
+    "en": "Categories",
+    "ja": "カテゴリ管理",
+    "zh": "分类管理",
+    "ru": "Управление категориями",
+    "fr": "Gestion des catégories",
+    "de": "Kategorienverwaltung"
+  },
+  "board.admin.categories.subtitle": {
+    "ko": "전체 또는 선택 게시판에 카테고리를 두고, 2단 계층·커스텀 필드를 설정합니다.",
+    "en": "Assign categories to all or selected boards. Support 2-level hierarchy and custom fields.",
+    "ja": "全/選択掲示板にカテゴリ。2階層とカスタムフィールド。",
+    "zh": "全站或选定板块的分类，支持二级与自定义字段。",
+    "ru": "Категории для всех или выбранных досок. 2 уровня и поля.",
+    "fr": "Catégories pour tous ou forums sélectionnés. 2 niveaux et champs.",
+    "de": "Kategorien für alle oder ausgewählte Foren. 2 Ebenen und Felder."
+  },
+  "board.admin.categories.panelTitle": {
+    "ko": "카테고리 목록",
+    "en": "Categories",
+    "ja": "カテゴリ一覧",
+    "zh": "分类列表",
+    "ru": "Список категорий",
+    "fr": "Liste des catégories",
+    "de": "Kategorienliste"
+  },
+  "board.admin.categories.empty": {
+    "ko": "카테고리가 없습니다.",
+    "en": "No categories.",
+    "ja": "カテゴリがありません。",
+    "zh": "暂无分类。",
+    "ru": "Категорий нет.",
+    "fr": "Aucune catégorie.",
+    "de": "Keine Kategorien."
+  },
+  "board.admin.categories.createButton": {
+    "ko": "카테고리 추가",
+    "en": "New category",
+    "ja": "カテゴリを追加",
+    "zh": "添加分类",
+    "ru": "Добавить категорию",
+    "fr": "Ajouter une catégorie",
+    "de": "Kategorie hinzufügen"
+  },
+  "board.admin.categories.searchPlaceholder": {
+    "ko": "카테고리 검색",
+    "en": "Search categories",
+    "ja": "カテゴリを検索",
+    "zh": "搜索分类",
+    "ru": "Поиск категорий",
+    "fr": "Rechercher des catégories",
+    "de": "Kategorien suchen"
+  },
+  "board.admin.categories.boardSelect": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "板块",
+    "ru": "Доска",
+    "fr": "Forum",
+    "de": "Forum"
+  },
+  "board.admin.categories.pickBoard": {
+    "ko": "게시판을 선택하세요",
+    "en": "Select a board",
+    "ja": "掲示板を選択してください",
+    "zh": "请选择板块",
+    "ru": "Выберите доску",
+    "fr": "Sélectionnez un forum",
+    "de": "Forum auswählen"
+  },
+  "board.admin.categories.confirmDelete": {
+    "ko": "이 카테고리를 삭제할까요?",
+    "en": "Delete this category?",
+    "ja": "このカテゴリを削除しますか？",
+    "zh": "删除该分类吗？",
+    "ru": "Удалить эту категорию?",
+    "fr": "Supprimer cette catégorie ?",
+    "de": "Diese Kategorie löschen?"
+  },
+  "board.admin.categories.col.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "board.admin.categories.col.slug": {
+    "ko": "슬러그",
+    "en": "Slug",
+    "ja": "スラッグ",
+    "zh": "别名",
+    "ru": "Слаг",
+    "fr": "Slug",
+    "de": "Slug"
+  },
+  "board.admin.categories.col.posts": {
+    "ko": "게시글",
+    "en": "Posts",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Публикации",
+    "fr": "Publications",
+    "de": "Beiträge"
+  },
+  "board.admin.categories.col.sortOrder": {
+    "ko": "정렬 순서",
+    "en": "Sort order",
+    "ja": "並び順",
+    "zh": "排序",
+    "ru": "Порядок",
+    "fr": "Ordre",
+    "de": "Reihenfolge"
+  },
+  "board.admin.categories.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "board.admin.categories.action.edit": {
+    "ko": "수정",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Изменить",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "board.admin.categories.action.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "board.admin.categories.form.createTitle": {
+    "ko": "카테고리 추가",
+    "en": "New category",
+    "ja": "カテゴリを追加",
+    "zh": "添加分类",
+    "ru": "Новая категория",
+    "fr": "Nouvelle catégorie",
+    "de": "Neue Kategorie"
+  },
+  "board.admin.categories.form.editTitle": {
+    "ko": "카테고리 수정",
+    "en": "Edit category",
+    "ja": "カテゴリを編集",
+    "zh": "编辑分类",
+    "ru": "Изменить категорию",
+    "fr": "Modifier la catégorie",
+    "de": "Kategorie bearbeiten"
+  },
+  "board.admin.categories.form.create": {
+    "ko": "만들기",
+    "en": "Create",
+    "ja": "作成",
+    "zh": "创建",
+    "ru": "Создать",
+    "fr": "Créer",
+    "de": "Erstellen"
+  },
+  "board.admin.categories.form.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "board.admin.categories.form.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "board.admin.categories.form.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "board.admin.categories.form.slug": {
+    "ko": "슬러그",
+    "en": "Slug",
+    "ja": "スラッグ",
+    "zh": "别名",
+    "ru": "Слаг",
+    "fr": "Slug",
+    "de": "Slug"
+  },
+  "board.admin.categories.form.slugInvalid": {
+    "ko": "슬러그 형식이 올바르지 않습니다.",
+    "en": "Invalid slug format.",
+    "ja": "スラッグの形式が正しくありません。",
+    "zh": "别名格式无效。",
+    "ru": "Неверный формат слага.",
+    "fr": "Format de slug invalide.",
+    "de": "Ungültiges Slug-Format."
+  },
+  "board.admin.categories.form.sortOrder": {
+    "ko": "정렬 순서",
+    "en": "Sort order",
+    "ja": "並び順",
+    "zh": "排序",
+    "ru": "Порядок сортировки",
+    "fr": "Ordre de tri",
+    "de": "Sortierreihenfolge"
+  },
+  "board.admin.categories.form.parent": {
+    "ko": "상위 카테고리",
+    "en": "Parent",
+    "ja": "親カテゴリ",
+    "zh": "上级分类",
+    "ru": "Родительская категория",
+    "fr": "Catégorie parente",
+    "de": "Übergeordnete Kategorie"
+  },
+  "board.admin.categories.form.parentNone": {
+    "ko": "없음",
+    "en": "None",
+    "ja": "なし",
+    "zh": "无",
+    "ru": "Нет",
+    "fr": "Aucune",
+    "de": "Keine"
+  },
+  "board.admin.categories.toast.created": {
+    "ko": "카테고리를 만들었습니다.",
+    "en": "Category created.",
+    "ja": "カテゴリを作成しました。",
+    "zh": "分类已创建。",
+    "ru": "Категория создана.",
+    "fr": "Catégorie créée.",
+    "de": "Kategorie erstellt."
+  },
+  "board.admin.categories.toast.updated": {
+    "ko": "카테고리를 수정했습니다.",
+    "en": "Category updated.",
+    "ja": "カテゴリを更新しました。",
+    "zh": "分类已更新。",
+    "ru": "Категория обновлена.",
+    "fr": "Catégorie mise à jour.",
+    "de": "Kategorie aktualisiert."
+  },
+  "board.admin.categories.toast.removed": {
+    "ko": "카테고리를 삭제했습니다.",
+    "en": "Category deleted.",
+    "ja": "カテゴリを削除しました。",
+    "zh": "分类已删除。",
+    "ru": "Категория удалена.",
+    "fr": "Catégorie supprimée.",
+    "de": "Kategorie gelöscht."
+  },
+  "board.admin.categories.toast.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "board.admin.categories.toast.deleteFailed": {
+    "ko": "삭제에 실패했습니다.",
+    "en": "Failed to delete.",
+    "ja": "削除に失敗しました。",
+    "zh": "删除失败。",
+    "ru": "Не удалось удалить.",
+    "fr": "Échec de la suppression.",
+    "de": "Löschen fehlgeschlagen."
+  },
+  "board.admin.categories.toast.slugTaken": {
+    "ko": "이미 사용 중인 슬러그입니다.",
+    "en": "This slug is already in use.",
+    "ja": "このスラッグは既に使用されています。",
+    "zh": "该别名已被使用。",
+    "ru": "Этот слаг уже используется.",
+    "fr": "Ce slug est déjà utilisé.",
+    "de": "Dieser Slug wird bereits verwendet."
+  },
+  "board.admin.categories.toast.notFound": {
+    "ko": "카테고리를 찾을 수 없습니다.",
+    "en": "Category not found.",
+    "ja": "カテゴリが見つかりません。",
+    "zh": "未找到分类。",
+    "ru": "Категория не найдена.",
+    "fr": "Catégorie introuvable.",
+    "de": "Kategorie nicht gefunden."
+  },
+  "board.admin.categories.toast.invalidParent": {
+    "ko": "상위 카테고리가 올바르지 않습니다.",
+    "en": "Invalid parent category.",
+    "ja": "親カテゴリが正しくありません。",
+    "zh": "上级分类无效。",
+    "ru": "Неверная родительская категория.",
+    "fr": "Catégorie parente invalide.",
+    "de": "Ungültige übergeordnete Kategorie."
+  },
+  "board.admin.posts.title": {
+    "ko": "게시글 관리",
+    "en": "Posts",
+    "ja": "投稿管理",
+    "zh": "帖子管理",
+    "ru": "Управление публикациями",
+    "fr": "Gestion des publications",
+    "de": "Beitragsverwaltung"
+  },
+  "board.admin.posts.subtitle": {
+    "ko": "게시글을 검토하고 상태를 관리합니다.",
+    "en": "Review posts and manage their status.",
+    "ja": "投稿を確認し、ステータスを管理します。",
+    "zh": "审核帖子并管理其状态。",
+    "ru": "Проверяйте публикации и управляйте их статусом.",
+    "fr": "Examinez les publications et gérez leur statut.",
+    "de": "Beiträge prüfen und Status verwalten."
+  },
+  "board.admin.posts.panelTitle": {
+    "ko": "게시글 목록",
+    "en": "Posts",
+    "ja": "投稿一覧",
+    "zh": "帖子列表",
+    "ru": "Список публикаций",
+    "fr": "Liste des publications",
+    "de": "Beitragsliste"
+  },
+  "board.admin.posts.empty": {
+    "ko": "게시글이 없습니다.",
+    "en": "No posts.",
+    "ja": "投稿がありません。",
+    "zh": "暂无帖子。",
+    "ru": "Публикаций нет.",
+    "fr": "Aucune publication.",
+    "de": "Keine Beiträge."
+  },
+  "board.admin.posts.searchPlaceholder": {
+    "ko": "게시글 검색",
+    "en": "Search posts",
+    "ja": "投稿を検索",
+    "zh": "搜索帖子",
+    "ru": "Поиск публикаций",
+    "fr": "Rechercher des publications",
+    "de": "Beiträge suchen"
+  },
+  "board.admin.posts.boardSelect": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "板块",
+    "ru": "Доска",
+    "fr": "Forum",
+    "de": "Forum"
+  },
+  "board.admin.posts.pickBoard": {
+    "ko": "게시판을 선택하세요",
+    "en": "Select a board",
+    "ja": "掲示板を選択してください",
+    "zh": "请选择板块",
+    "ru": "Выберите доску",
+    "fr": "Sélectionnez un forum",
+    "de": "Forum auswählen"
+  },
+  "board.admin.posts.confirmRemove": {
+    "ko": "이 게시글을 삭제할까요?",
+    "en": "Remove this post?",
+    "ja": "この投稿を削除しますか？",
+    "zh": "删除该帖子吗？",
+    "ru": "Удалить эту публикацию?",
+    "fr": "Supprimer cette publication ?",
+    "de": "Diesen Beitrag entfernen?"
+  },
+  "board.admin.posts.pin": {
+    "ko": "고정",
+    "en": "Pinned",
+    "ja": "固定",
+    "zh": "置顶",
+    "ru": "Закреплено",
+    "fr": "Épinglé",
+    "de": "Angeheftet"
+  },
+  "board.admin.posts.notice": {
+    "ko": "공지",
+    "en": "Notice",
+    "ja": "お知らせ",
+    "zh": "公告",
+    "ru": "Объявление",
+    "fr": "Annonce",
+    "de": "Ankündigung"
+  },
+  "board.admin.posts.secret": {
+    "ko": "비밀",
+    "en": "Secret",
+    "ja": "秘密",
+    "zh": "私密",
+    "ru": "Секрет",
+    "fr": "Secret",
+    "de": "Geheim"
+  },
+  "board.admin.posts.col.title": {
+    "ko": "제목",
+    "en": "Title",
+    "ja": "タイトル",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Titel"
+  },
+  "board.admin.posts.col.author": {
+    "ko": "작성자",
+    "en": "Author",
+    "ja": "投稿者",
+    "zh": "作者",
+    "ru": "Автор",
+    "fr": "Auteur",
+    "de": "Autor"
+  },
+  "board.admin.posts.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "board.admin.posts.col.views": {
+    "ko": "조회",
+    "en": "Views",
+    "ja": "閲覧",
+    "zh": "浏览",
+    "ru": "Просмотры",
+    "fr": "Vues",
+    "de": "Aufrufe"
+  },
+  "board.admin.posts.col.comments": {
+    "ko": "댓글",
+    "en": "Comments",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комментарии",
+    "fr": "Commentaires",
+    "de": "Kommentare"
+  },
+  "board.admin.posts.col.flags": {
+    "ko": "플래그",
+    "en": "Flags",
+    "ja": "フラグ",
+    "zh": "标记",
+    "ru": "Метки",
+    "fr": "Indicateurs",
+    "de": "Markierungen"
+  },
+  "board.admin.posts.col.createdAt": {
+    "ko": "작성일",
+    "en": "Created",
+    "ja": "作成日",
+    "zh": "创建时间",
+    "ru": "Создано",
+    "fr": "Créé",
+    "de": "Erstellt"
+  },
+  "board.admin.posts.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "board.admin.posts.filter.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "board.admin.posts.filter.includeDeleted": {
+    "ko": "삭제 포함",
+    "en": "Include deleted",
+    "ja": "削除を含む",
+    "zh": "包含已删除",
+    "ru": "Включая удалённые",
+    "fr": "Inclure les supprimés",
+    "de": "Gelöschte einschließen"
+  },
+  "board.admin.posts.action.pin": {
+    "ko": "고정",
+    "en": "Pin",
+    "ja": "固定",
+    "zh": "置顶",
+    "ru": "Закрепить",
+    "fr": "Épingler",
+    "de": "Anheften"
+  },
+  "board.admin.posts.action.notice": {
+    "ko": "공지",
+    "en": "Notice",
+    "ja": "お知らせ",
+    "zh": "设为公告",
+    "ru": "Объявление",
+    "fr": "Annonce",
+    "de": "Ankündigung"
+  },
+  "board.admin.posts.action.popup": {
+    "ko": "팝업",
+    "en": "Popup",
+    "ja": "ポップアップ",
+    "zh": "弹窗",
+    "ru": "Всплывающее",
+    "fr": "Popup",
+    "de": "Popup"
+  },
+  "board.admin.posts.action.secret": {
+    "ko": "비밀",
+    "en": "Secret",
+    "ja": "秘密",
+    "zh": "设为私密",
+    "ru": "Секрет",
+    "fr": "Secret",
+    "de": "Geheim"
+  },
+  "board.admin.posts.action.status": {
+    "ko": "상태 변경",
+    "en": "Change status",
+    "ja": "ステータス変更",
+    "zh": "更改状态",
+    "ru": "Изменить статус",
+    "fr": "Changer le statut",
+    "de": "Status ändern"
+  },
+  "board.admin.posts.action.remove": {
+    "ko": "삭제",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Entfernen"
+  },
+  "board.admin.posts.toast.updated": {
+    "ko": "게시글을 수정했습니다.",
+    "en": "Post updated.",
+    "ja": "投稿を更新しました。",
+    "zh": "帖子已更新。",
+    "ru": "Публикация обновлена.",
+    "fr": "Publication mise à jour.",
+    "de": "Beitrag aktualisiert."
+  },
+  "board.admin.posts.toast.removed": {
+    "ko": "게시글을 삭제했습니다.",
+    "en": "Post removed.",
+    "ja": "投稿を削除しました。",
+    "zh": "帖子已删除。",
+    "ru": "Публикация удалена.",
+    "fr": "Publication supprimée.",
+    "de": "Beitrag entfernt."
+  },
+  "board.admin.posts.toast.statusChanged": {
+    "ko": "상태를 변경했습니다.",
+    "en": "Status changed.",
+    "ja": "ステータスを変更しました。",
+    "zh": "状态已更改。",
+    "ru": "Статус изменён.",
+    "fr": "Statut modifié.",
+    "de": "Status geändert."
+  },
+  "board.admin.posts.toast.notFound": {
+    "ko": "게시글을 찾을 수 없습니다.",
+    "en": "Post not found.",
+    "ja": "投稿が見つかりません。",
+    "zh": "未找到帖子。",
+    "ru": "Публикация не найдена.",
+    "fr": "Publication introuvable.",
+    "de": "Beitrag nicht gefunden."
+  },
+  "board.admin.posts.toast.failed": {
+    "ko": "처리에 실패했습니다.",
+    "en": "Action failed.",
+    "ja": "処理に失敗しました。",
+    "zh": "操作失败。",
+    "ru": "Не удалось выполнить действие.",
+    "fr": "L'action a échoué.",
+    "de": "Aktion fehlgeschlagen."
+  },
+  "board.admin.posts.col.popup": {
+    "ko": "팝업",
+    "en": "Popup",
+    "ja": "ポップアップ",
+    "zh": "弹窗",
+    "ru": "Попап",
+    "fr": "Popup",
+    "de": "Popup"
+  },
+  "board.admin.posts.popup.title": {
+    "ko": "공지 팝업 설정",
+    "en": "Notice popup settings",
+    "ja": "お知らせポップアップ設定",
+    "zh": "公告弹窗设置",
+    "ru": "Настройки попапа",
+    "fr": "Paramètres du popup",
+    "de": "Popup-Einstellungen"
+  },
+  "board.admin.posts.popup.active": {
+    "ko": "팝업 노출",
+    "en": "Show as popup",
+    "ja": "ポップアップ表示",
+    "zh": "显示为弹窗",
+    "ru": "Показывать как попап",
+    "fr": "Afficher en popup",
+    "de": "Als Popup anzeigen"
+  },
+  "board.admin.posts.popup.startsAt": {
+    "ko": "노출 시작",
+    "en": "Starts at",
+    "ja": "表示開始",
+    "zh": "开始时间",
+    "ru": "Начало",
+    "fr": "Début",
+    "de": "Beginn"
+  },
+  "board.admin.posts.popup.endsAt": {
+    "ko": "노출 종료",
+    "en": "Ends at",
+    "ja": "表示終了",
+    "zh": "结束时间",
+    "ru": "Конец",
+    "fr": "Fin",
+    "de": "Ende"
+  },
+  "board.admin.posts.popup.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "board.admin.posts.popup.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "board.admin.posts.popup.rangeError": {
+    "ko": "시작 시각이 종료 시각보다 늦을 수 없습니다.",
+    "en": "Start must be before end.",
+    "ja": "開始は終了より前である必要があります。",
+    "zh": "开始时间必须早于结束时间。",
+    "ru": "Начало должно быть раньше конца.",
+    "fr": "Le début doit précéder la fin.",
+    "de": "Beginn muss vor dem Ende liegen."
+  },
+  "board.admin.posts.popup.notPublic": {
+    "ko": "게스트에게 공개된 게시판의 글만 팝업으로 노출할 수 있습니다.",
+    "en": "Only posts on guest-public boards can be shown as popups.",
+    "ja": "ゲスト公開の掲示板の投稿のみポップアップにできます。",
+    "zh": "仅访客可读论坛的帖子可设为弹窗。",
+    "ru": "Попап только для гостевых публичных досок.",
+    "fr": "Popup réservé aux forums publics (invités).",
+    "de": "Popup nur für gäste-öffentliche Boards."
+  },
+  "board.admin.posts.popup.secretPost": {
+    "ko": "비밀글은 팝업으로 노출할 수 없습니다. 비밀 설정을 해제한 뒤 다시 시도하세요.",
+    "en": "Secret posts cannot be popups. Turn off secret, then try again.",
+    "ja": "秘密の投稿はポップアップにできません。秘密を解除してから再試行してください。",
+    "zh": "私密帖不能作为弹窗。请取消私密后再试。",
+    "ru": "Секретные посты нельзя показывать как попап. Снимите секрет и повторите.",
+    "fr": "Les publications secrètes ne peuvent pas être en popup. Désactivez le secret.",
+    "de": "Geheime Beiträge können kein Popup sein. Geheim-Status aufheben."
+  },
+  "board.admin.posts.popup.position": {
+    "ko": "화면 위치",
+    "en": "Position",
+    "ja": "表示位置",
+    "zh": "显示位置",
+    "ru": "Позиция",
+    "fr": "Position",
+    "de": "Position"
+  },
+  "board.admin.posts.popup.layoutHint": {
+    "ko": "좌·상 비우면 가운데. 너비·높이 비우면 기본(~480×614). 단위: px. 모바일(<640px)에서는 좌표·너비를 무시하고 화면에 맞게 자동 조정됩니다.",
+    "en": "Empty left/top = center. Empty w/h = default (~480×614). Unit: px. On mobile (<640px), coords/width are ignored and fitted to the screen.",
+    "ja": "左・上空=中央。幅・高空=既定。px。モバイル(<640px)は座標・幅を無視し画面に合わせます。",
+    "zh": "左/上留空=居中。宽/高留空=默认。单位px。手机(<640px)忽略坐标/宽度并适配屏幕。",
+    "ru": "Пустые left/top = центр. w/h по умолчанию ~480×614. На мобиле (<640px) координаты/ширина игнор., подгонка к экрану.",
+    "fr": "Left/top vides = centre. w/h défaut ~480×614. Mobile (<640px) : coords/largeur ignorés, adapté à l'écran.",
+    "de": "Left/Top leer = Mitte. w/h Standard ~480×614. Mobil (<640px): Koordinaten/Breite ignoriert, an Bildschirm angepasst."
+  },
+  "board.admin.posts.popup.left": {
+    "ko": "좌측 (px)",
+    "en": "Left (px)",
+    "ja": "左 (px)",
+    "zh": "左侧 (px)",
+    "ru": "Слева (px)",
+    "fr": "Gauche (px)",
+    "de": "Links (px)"
+  },
+  "board.admin.posts.popup.top": {
+    "ko": "상단 (px)",
+    "en": "Top (px)",
+    "ja": "上 (px)",
+    "zh": "顶部 (px)",
+    "ru": "Сверху (px)",
+    "fr": "Haut (px)",
+    "de": "Oben (px)"
+  },
+  "board.admin.posts.popup.width": {
+    "ko": "너비 (px)",
+    "en": "Width (px)",
+    "ja": "幅 (px)",
+    "zh": "宽度 (px)",
+    "ru": "Ширина (px)",
+    "fr": "Largeur (px)",
+    "de": "Breite (px)"
+  },
+  "board.admin.posts.popup.height": {
+    "ko": "높이 (px)",
+    "en": "Height (px)",
+    "ja": "高さ (px)",
+    "zh": "高度 (px)",
+    "ru": "Высота (px)",
+    "fr": "Hauteur (px)",
+    "de": "Höhe (px)"
+  },
+  "board.admin.posts.popup.sizeError": {
+    "ko": "너비·높이는 120px 이상이어야 합니다.",
+    "en": "Width and height must be at least 120px.",
+    "ja": "幅・高さは120px以上です。",
+    "zh": "宽高至少 120px。",
+    "ru": "Ширина и высота ≥ 120px.",
+    "fr": "Largeur et hauteur ≥ 120px.",
+    "de": "Breite und Höhe ≥ 120px."
+  },
+  "board.admin.posts.popup.pos.center": {
+    "ko": "가운데",
+    "en": "Center",
+    "ja": "中央",
+    "zh": "居中",
+    "ru": "Центр",
+    "fr": "Centre",
+    "de": "Mitte"
+  },
+  "board.admin.posts.popup.pos.top": {
+    "ko": "상단 중앙",
+    "en": "Top center",
+    "ja": "上中央",
+    "zh": "顶部居中",
+    "ru": "Сверху по центру",
+    "fr": "Haut centre",
+    "de": "Oben Mitte"
+  },
+  "board.admin.posts.popup.pos.bottom": {
+    "ko": "하단 중앙",
+    "en": "Bottom center",
+    "ja": "下中央",
+    "zh": "底部居中",
+    "ru": "Снизу по центру",
+    "fr": "Bas centre",
+    "de": "Unten Mitte"
+  },
+  "board.admin.posts.popup.pos.topLeft": {
+    "ko": "왼쪽 위",
+    "en": "Top left",
+    "ja": "左上",
+    "zh": "左上",
+    "ru": "Слева сверху",
+    "fr": "Haut gauche",
+    "de": "Oben links"
+  },
+  "board.admin.posts.popup.pos.topRight": {
+    "ko": "오른쪽 위",
+    "en": "Top right",
+    "ja": "右上",
+    "zh": "右上",
+    "ru": "Справа сверху",
+    "fr": "Haut droite",
+    "de": "Oben rechts"
+  },
+  "board.admin.posts.popup.pos.bottomLeft": {
+    "ko": "왼쪽 아래",
+    "en": "Bottom left",
+    "ja": "左下",
+    "zh": "左下",
+    "ru": "Слева снизу",
+    "fr": "Bas gauche",
+    "de": "Unten links"
+  },
+  "board.admin.posts.popup.pos.bottomRight": {
+    "ko": "오른쪽 아래",
+    "en": "Bottom right",
+    "ja": "右下",
+    "zh": "右下",
+    "ru": "Справа снизу",
+    "fr": "Bas droite",
+    "de": "Unten rechts"
+  },
+  "board.admin.posts.popup.status.on": {
+    "ko": "ON",
+    "en": "ON",
+    "ja": "ON",
+    "zh": "ON",
+    "ru": "ON",
+    "fr": "ON",
+    "de": "ON"
+  },
+  "board.admin.posts.popup.status.scheduled": {
+    "ko": "예정",
+    "en": "Soon",
+    "ja": "予定",
+    "zh": "预约",
+    "ru": "Скоро",
+    "fr": "Prévu",
+    "de": "Geplant"
+  },
+  "board.admin.posts.popup.status.ended": {
+    "ko": "종료",
+    "en": "Ended",
+    "ja": "終了",
+    "zh": "已结束",
+    "ru": "Завершён",
+    "fr": "Terminé",
+    "de": "Beendet"
+  },
+  "board.popup.ariaLabel": {
+    "ko": "공지",
+    "en": "Notice",
+    "ja": "お知らせ",
+    "zh": "公告",
+    "ru": "Объявление",
+    "fr": "Annonce",
+    "de": "Hinweis"
+  },
+  "board.popup.badge": {
+    "ko": "[공지]",
+    "en": "[Notice]",
+    "ja": "[お知らせ]",
+    "zh": "[公告]",
+    "ru": "[Объявление]",
+    "fr": "[Annonce]",
+    "de": "[Hinweis]"
+  },
+  "board.popup.openNew": {
+    "ko": "새 창에서 열기",
+    "en": "Open in new window",
+    "ja": "新しいウィンドウで開く",
+    "zh": "在新窗口打开",
+    "ru": "Открыть в новом окне",
+    "fr": "Ouvrir dans une nouvelle fenêtre",
+    "de": "In neuem Fenster öffnen"
+  },
+  "board.popup.close": {
+    "ko": "닫기",
+    "en": "Close",
+    "ja": "閉じる",
+    "zh": "关闭",
+    "ru": "Закрыть",
+    "fr": "Fermer",
+    "de": "Schließen"
+  },
+  "board.popup.hideToday": {
+    "ko": "오늘 하루 안 보기",
+    "en": "Don't show today",
+    "ja": "今日は表示しない",
+    "zh": "今天不再显示",
+    "ru": "Не показывать сегодня",
+    "fr": "Ne plus afficher aujourd'hui",
+    "de": "Heute nicht mehr anzeigen"
+  },
+  "board.admin.reports.targetType.POST": {
+    "ko": "게시글",
+    "en": "Post",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Публикация",
+    "fr": "Publication",
+    "de": "Beitrag"
+  },
+  "board.admin.reports.targetType.COMMENT": {
+    "ko": "댓글",
+    "en": "Comment",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комментарий",
+    "fr": "Commentaire",
+    "de": "Kommentar"
+  },
+  "board.public.post.like": {
+    "ko": "좋아요",
+    "en": "Like",
+    "ja": "いいね",
+    "zh": "赞",
+    "ru": "Нравится",
+    "fr": "J'aime",
+    "de": "Gefällt mir"
+  },
+  "board.public.post.dislike": {
+    "ko": "싫어요",
+    "en": "Dislike",
+    "ja": "よくない",
+    "zh": "踩",
+    "ru": "Не нравится",
+    "fr": "Je n'aime pas",
+    "de": "Gefällt mir nicht"
+  },
+  "board.public.write.removeAttach": {
+    "ko": "첨부 삭제",
+    "en": "Remove attachment",
+    "ja": "添付を削除",
+    "zh": "删除附件",
+    "ru": "Удалить вложение",
+    "fr": "Supprimer la pièce jointe",
+    "de": "Anhang entfernen"
+  },
+  "board.admin.menu.comments": {
+    "ko": "댓글",
+    "en": "Comments",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комментарии",
+    "fr": "Commentaires",
+    "de": "Kommentare"
+  },
+  "board.admin.hub.comments.title": {
+    "ko": "댓글 관리",
+    "en": "Comments",
+    "ja": "コメント管理",
+    "zh": "评论管理",
+    "ru": "Комментарии",
+    "fr": "Commentaires",
+    "de": "Kommentare"
+  },
+  "board.admin.hub.comments.desc": {
+    "ko": "댓글 목록 조회 및 강제 삭제",
+    "en": "List and remove comments",
+    "ja": "コメント一覧と削除",
+    "zh": "查看并删除评论",
+    "ru": "Список и удаление комментариев",
+    "fr": "Lister et supprimer les commentaires",
+    "de": "Kommentare listen und löschen"
+  },
+  "board.admin.comments.title": {
+    "ko": "댓글 관리",
+    "en": "Comments",
+    "ja": "コメント管理",
+    "zh": "评论管理",
+    "ru": "Управление комментариями",
+    "fr": "Gestion des commentaires",
+    "de": "Kommentarverwaltung"
+  },
+  "board.admin.comments.subtitle": {
+    "ko": "댓글을 검색·삭제합니다",
+    "en": "Search and remove comments",
+    "ja": "コメントを検索・削除します",
+    "zh": "搜索并删除评论",
+    "ru": "Поиск и удаление комментариев",
+    "fr": "Rechercher et supprimer des commentaires",
+    "de": "Kommentare suchen und löschen"
+  },
+  "board.admin.comments.panelTitle": {
+    "ko": "댓글 목록",
+    "en": "Comment list",
+    "ja": "コメント一覧",
+    "zh": "评论列表",
+    "ru": "Список комментариев",
+    "fr": "Liste des commentaires",
+    "de": "Kommentarliste"
+  },
+  "board.admin.comments.searchPlaceholder": {
+    "ko": "내용·작성자·게시글 검색",
+    "en": "Search content, author, post",
+    "ja": "内容・作成者・投稿を検索",
+    "zh": "搜索内容、作者、帖子",
+    "ru": "Поиск по тексту, автору, посту",
+    "fr": "Rechercher contenu, auteur, publication",
+    "de": "Inhalt, Autor, Beitrag suchen"
+  },
+  "board.admin.comments.empty": {
+    "ko": "댓글이 없습니다",
+    "en": "No comments",
+    "ja": "コメントがありません",
+    "zh": "暂无评论",
+    "ru": "Нет комментариев",
+    "fr": "Aucun commentaire",
+    "de": "Keine Kommentare"
+  },
+  "board.admin.comments.col.content": {
+    "ko": "내용",
+    "en": "Content",
+    "ja": "内容",
+    "zh": "内容",
+    "ru": "Текст",
+    "fr": "Contenu",
+    "de": "Inhalt"
+  },
+  "board.admin.comments.col.post": {
+    "ko": "게시글",
+    "en": "Post",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Публикация",
+    "fr": "Publication",
+    "de": "Beitrag"
+  },
+  "board.admin.comments.col.author": {
+    "ko": "작성자",
+    "en": "Author",
+    "ja": "作成者",
+    "zh": "作者",
+    "ru": "Автор",
+    "fr": "Auteur",
+    "de": "Autor"
+  },
+  "board.admin.comments.col.likes": {
+    "ko": "좋아요",
+    "en": "Likes",
+    "ja": "いいね",
+    "zh": "赞",
+    "ru": "Лайки",
+    "fr": "J'aime",
+    "de": "Likes"
+  },
+  "board.admin.comments.col.deleted": {
+    "ko": "삭제",
+    "en": "Deleted",
+    "ja": "削除",
+    "zh": "已删",
+    "ru": "Удалено",
+    "fr": "Supprimé",
+    "de": "Gelöscht"
+  },
+  "board.admin.comments.col.createdAt": {
+    "ko": "작성일",
+    "en": "Created",
+    "ja": "作成日",
+    "zh": "创建日期",
+    "ru": "Создано",
+    "fr": "Créé",
+    "de": "Erstellt"
+  },
+  "board.admin.comments.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "board.admin.comments.deleted": {
+    "ko": "삭제됨",
+    "en": "Deleted",
+    "ja": "削除済み",
+    "zh": "已删除",
+    "ru": "Удалено",
+    "fr": "Supprimé",
+    "de": "Gelöscht"
+  },
+  "board.admin.comments.action.remove": {
+    "ko": "삭제",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "board.admin.comments.confirmRemove": {
+    "ko": "이 댓글을 삭제할까요?",
+    "en": "Remove this comment?",
+    "ja": "このコメントを削除しますか？",
+    "zh": "删除此评论？",
+    "ru": "Удалить комментарий?",
+    "fr": "Supprimer ce commentaire ?",
+    "de": "Diesen Kommentar löschen?"
+  },
+  "board.admin.comments.toast.removed": {
+    "ko": "댓글을 삭제했습니다",
+    "en": "Comment removed",
+    "ja": "コメントを削除しました",
+    "zh": "评论已删除",
+    "ru": "Комментарий удалён",
+    "fr": "Commentaire supprimé",
+    "de": "Kommentar gelöscht"
+  },
+  "board.admin.comments.toast.notFound": {
+    "ko": "댓글을 찾을 수 없습니다",
+    "en": "Comment not found",
+    "ja": "コメントが見つかりません",
+    "zh": "未找到评论",
+    "ru": "Комментарий не найден",
+    "fr": "Commentaire introuvable",
+    "de": "Kommentar nicht gefunden"
+  },
+  "board.admin.comments.toast.failed": {
+    "ko": "처리에 실패했습니다",
+    "en": "Action failed",
+    "ja": "処理に失敗しました",
+    "zh": "操作失败",
+    "ru": "Не удалось выполнить",
+    "fr": "Échec de l'action",
+    "de": "Aktion fehlgeschlagen"
+  },
+  "board.public.feed.pinned": {
+    "ko": "고정",
+    "en": "Pinned",
+    "ja": "固定",
+    "zh": "置顶",
+    "ru": "Закреп",
+    "fr": "Épinglé",
+    "de": "Angeheftet"
+  },
+  "board.public.feed.notice": {
+    "ko": "공지",
+    "en": "Notice",
+    "ja": "お知らせ",
+    "zh": "公告",
+    "ru": "Объявление",
+    "fr": "Annonce",
+    "de": "Hinweis"
+  },
+  "board.public.feed.secret": {
+    "ko": "[비밀]",
+    "en": "[Secret]",
+    "ja": "[秘密]",
+    "zh": "[私密]",
+    "ru": "[Секрет]",
+    "fr": "[Secret]",
+    "de": "[Geheim]"
+  },
+  "board.public.comment.replyTo": {
+    "ko": "{name}님에게 답글",
+    "en": "Reply to {name}",
+    "ja": "{name}さんへの返信",
+    "zh": "回复 {name}",
+    "ru": "Ответ {name}",
+    "fr": "Répondre à {name}",
+    "de": "Antwort an {name}"
+  },
+  "board.public.comment.repliesShow": {
+    "ko": "답글 {count}",
+    "en": "{count} replies",
+    "ja": "返信 {count}",
+    "zh": "回复 {count}",
+    "ru": "Ответы ({count})",
+    "fr": "{count} réponses",
+    "de": "{count} Antworten"
+  },
+  "board.public.comment.repliesHide": {
+    "ko": "답글 숨기기",
+    "en": "Hide",
+    "ja": "隠す",
+    "zh": "收起",
+    "ru": "Скрыть",
+    "fr": "Masquer",
+    "de": "Ausblenden"
+  },
+  "board.public.comment.more": {
+    "ko": "더보기",
+    "en": "More",
+    "ja": "その他",
+    "zh": "更多",
+    "ru": "Ещё",
+    "fr": "Plus",
+    "de": "Mehr"
+  },
+  "board.public.comment.suspended": {
+    "ko": "커뮤니티 가이드라인을 위반한 댓글로, 운영 정책에 따라 숨김 처리되었습니다.",
+    "en": "This comment was hidden for violating community guidelines.",
+    "ja": "コミュニティガイドライン違反のため非表示です。",
+    "zh": "该评论因违反社区准则已被隐藏。",
+    "ru": "Комментарий скрыт за нарушение правил.",
+    "fr": "Ce commentaire a été masqué pour non-respect des règles.",
+    "de": "Dieser Kommentar wurde wegen Richtlinienverstoß ausgeblendet."
+  },
+  "board.public.comment.charCount": {
+    "ko": "{n} / {max}",
+    "en": "{n} / {max}",
+    "ja": "{n} / {max}",
+    "zh": "{n} / {max}",
+    "ru": "{n} / {max}",
+    "fr": "{n} / {max}",
+    "de": "{n} / {max}"
+  },
+  "board.public.comment.placeholderAuth": {
+    "ko": "댓글을 남겨보세요",
+    "en": "Leave a comment",
+    "ja": "コメントを残してください",
+    "zh": "发表评论",
+    "ru": "Оставьте комментарий",
+    "fr": "Laissez un commentaire",
+    "de": "Hinterlassen Sie einen Kommentar"
+  },
+  "board.public.comment.placeholderReply": {
+    "ko": "답글을 남겨보세요",
+    "en": "Leave a reply",
+    "ja": "返信を残してください",
+    "zh": "发表回复",
+    "ru": "Оставьте ответ",
+    "fr": "Laissez une réponse",
+    "de": "Hinterlassen Sie eine Antwort"
+  },
+  "board.public.comment.placeholderEdit": {
+    "ko": "댓글을 수정하세요",
+    "en": "Edit your comment",
+    "ja": "コメントを編集",
+    "zh": "编辑评论",
+    "ru": "Измените комментарий",
+    "fr": "Modifiez votre commentaire",
+    "de": "Bearbeiten Sie Ihren Kommentar"
+  },
+  "board.public.comment.submitEdit": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "board.public.comment.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "board.admin.posts.col.board": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "论坛",
+    "ru": "Доска",
+    "fr": "Forum",
+    "de": "Forum"
+  },
+  "board.admin.posts.col.pin": {
+    "ko": "핀",
+    "en": "Pin",
+    "ja": "ピン",
+    "zh": "置顶",
+    "ru": "Пин",
+    "fr": "Épinglé",
+    "de": "Pin"
+  },
+  "board.admin.posts.col.secret": {
+    "ko": "비밀",
+    "en": "Secret",
+    "ja": "秘密",
+    "zh": "私密",
+    "ru": "Секрет",
+    "fr": "Secret",
+    "de": "Geheim"
+  },
+  "board.admin.posts.col.notice": {
+    "ko": "공지",
+    "en": "Notice",
+    "ja": "お知らせ",
+    "zh": "公告",
+    "ru": "Объявление",
+    "fr": "Annonce",
+    "de": "Hinweis"
+  },
+  "board.admin.posts.col.likes": {
+    "ko": "좋아요",
+    "en": "Likes",
+    "ja": "いいね",
+    "zh": "赞",
+    "ru": "Лайки",
+    "fr": "J'aime",
+    "de": "Likes"
+  },
+  "board.admin.comments.col.board": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "论坛",
+    "ru": "Доска",
+    "fr": "Forum",
+    "de": "Forum"
+  },
+  "board.public.column.no": {
+    "ko": "번호",
+    "en": "No.",
+    "ja": "番号",
+    "zh": "编号",
+    "ru": "№",
+    "fr": "N°",
+    "de": "Nr."
+  },
+  "board.public.column.head": {
+    "ko": "말머리",
+    "en": "Tag",
+    "ja": "見出し",
+    "zh": "话题",
+    "ru": "Метка",
+    "fr": "Rubrique",
+    "de": "Rubrik"
+  },
+  "board.public.list.head.general": {
+    "ko": "일반",
+    "en": "General",
+    "ja": "一般",
+    "zh": "一般",
+    "ru": "Обычн.",
+    "fr": "Général",
+    "de": "Allgemein"
+  },
+  "board.public.category.allPosts": {
+    "ko": "전체글",
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tout",
+    "de": "Alle"
+  },
+  "board.public.feed.composer.titlePlaceholder": {
+    "ko": "무슨 생각을 하고 계신가요?",
+    "en": "What's on your mind?",
+    "ja": "何を考えていますか？",
+    "zh": "在想什么？",
+    "ru": "О чём думаете?",
+    "fr": "À quoi pensez-vous ?",
+    "de": "Was denkst du?"
+  },
+  "board.public.feed.composer.bodyPlaceholder": {
+    "ko": "내용을 입력하세요...",
+    "en": "Write something...",
+    "ja": "内容を入力...",
+    "zh": "写点什么...",
+    "ru": "Напишите...",
+    "fr": "Écrivez...",
+    "de": "Schreiben..."
+  },
+  "board.public.feed.composer.post": {
+    "ko": "게시",
+    "en": "Post",
+    "ja": "投稿",
+    "zh": "发布",
+    "ru": "Опубликовать",
+    "fr": "Publier",
+    "de": "Posten"
+  },
+  "board.public.feed.composer.bodyRequired": {
+    "ko": "내용을 입력해 주세요.",
+    "en": "Please enter content.",
+    "ja": "内容を入力してください。",
+    "zh": "请输入内容。",
+    "ru": "Введите текст.",
+    "fr": "Saisissez du contenu.",
+    "de": "Bitte Inhalt eingeben."
+  },
+  "board.public.feed.composer.tooLong": {
+    "ko": "{max}자 이내로 작성해 주세요.",
+    "en": "Keep under {max} characters.",
+    "ja": "{max}文字以内で入力してください。",
+    "zh": "请控制在 {max} 字以内。",
+    "ru": "Не более {max} символов.",
+    "fr": "Maximum {max} caractères.",
+    "de": "Maximal {max} Zeichen."
+  },
+  "board.public.feed.composer.loginCta": {
+    "ko": "로그인하고 글 작성하기",
+    "en": "Log in to write",
+    "ja": "ログインして投稿",
+    "zh": "登录后发帖",
+    "ru": "Войти и написать",
+    "fr": "Se connecter pour écrire",
+    "de": "Anmelden zum Schreiben"
+  },
+  "board.public.feed.composer.loginHint": {
+    "ko": "로그인하고 글을 작성해 보세요.",
+    "en": "Log in to write a post.",
+    "ja": "ログインして投稿しましょう。",
+    "zh": "登录后发帖。",
+    "ru": "Войдите, чтобы написать.",
+    "fr": "Connectez-vous pour publier.",
+    "de": "Melde dich an, um zu posten."
+  },
+  "board.public.feed.composer.login": {
+    "ko": "로그인",
+    "en": "Log in",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Войти",
+    "fr": "Connexion",
+    "de": "Anmelden"
+  },
+  "board.public.feed.anonymous": {
+    "ko": "익명",
+    "en": "Anonymous",
+    "ja": "匿名",
+    "zh": "匿名",
+    "ru": "Аноним",
+    "fr": "Anonyme",
+    "de": "Anonym"
+  },
+  "board.admin.boards.form.searchEnabled": {
+    "ko": "검색 사용",
+    "en": "Enable search",
+    "ja": "検索を有効",
+    "zh": "启用搜索",
+    "ru": "Включить поиск",
+    "fr": "Activer la recherche",
+    "de": "Suche aktivieren"
+  },
+  "board.admin.boards.form.minRoleNone": {
+    "ko": "제한 없음",
+    "en": "No restriction",
+    "ja": "制限なし",
+    "zh": "无限制",
+    "ru": "Без ограничений",
+    "fr": "Aucune restriction",
+    "de": "Keine Einschränkung"
+  },
+  "board.admin.categories.form.scope": {
+    "ko": "적용 범위",
+    "en": "Scope",
+    "ja": "適用範囲",
+    "zh": "适用范围",
+    "ru": "Область",
+    "fr": "Portée",
+    "de": "Geltungsbereich"
+  },
+  "board.admin.categories.form.scopeAll": {
+    "ko": "전체 게시판",
+    "en": "All boards",
+    "ja": "全掲示板",
+    "zh": "全部板块",
+    "ru": "Все доски",
+    "fr": "Tous les forums",
+    "de": "Alle Foren"
+  },
+  "board.admin.categories.form.scopeBoards": {
+    "ko": "선택 게시판",
+    "en": "Selected boards",
+    "ja": "選択掲示板",
+    "zh": "选定板块",
+    "ru": "Выбранные",
+    "fr": "Forums sélectionnés",
+    "de": "Ausgewählte Foren"
+  },
+  "board.admin.categories.form.scopeBoardsCount": {
+    "ko": "{count}개 게시판",
+    "en": "{count} boards",
+    "ja": "{count}掲示板",
+    "zh": "{count}个板块",
+    "ru": "{count} досок",
+    "fr": "{count} forums",
+    "de": "{count} Foren"
+  },
+  "board.admin.categories.form.boards": {
+    "ko": "게시판 선택",
+    "en": "Select boards",
+    "ja": "掲示板選択",
+    "zh": "选择板块",
+    "ru": "Выбор досок",
+    "fr": "Choisir forums",
+    "de": "Foren wählen"
+  },
+  "board.admin.categories.form.noBoards": {
+    "ko": "게시판이 없습니다.",
+    "en": "No boards.",
+    "ja": "掲示板がありません。",
+    "zh": "没有板块。",
+    "ru": "Нет досок.",
+    "fr": "Aucun forum.",
+    "de": "Keine Foren."
+  },
+  "board.admin.categories.col.scope": {
+    "ko": "범위",
+    "en": "Scope",
+    "ja": "範囲",
+    "zh": "范围",
+    "ru": "Область",
+    "fr": "Portée",
+    "de": "Bereich"
+  },
+  "board.admin.categories.filterAllBoards": {
+    "ko": "전체 보기",
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tous",
+    "de": "Alle"
+  },
+  "board.admin.categories.toast.invalidScope": {
+    "ko": "적용 범위가 올바르지 않습니다.",
+    "en": "Invalid scope.",
+    "ja": "適用範囲が不正です。",
+    "zh": "适用范围无效。",
+    "ru": "Неверная область.",
+    "fr": "Portée invalide.",
+    "de": "Ungültiger Geltungsbereich."
+  },
+  "board.admin.categories.fields.title": {
+    "ko": "커스텀 필드",
+    "en": "Custom fields",
+    "ja": "カスタムフィールド",
+    "zh": "自定义字段",
+    "ru": "Пользовательские поля",
+    "fr": "Champs personnalisés",
+    "de": "Benutzerfelder"
+  },
+  "board.admin.categories.fields.add": {
+    "ko": "필드 추가",
+    "en": "Add field",
+    "ja": "追加",
+    "zh": "添加字段",
+    "ru": "Добавить",
+    "fr": "Ajouter",
+    "de": "Hinzufügen"
+  },
+  "board.admin.categories.fields.empty": {
+    "ko": "필드가 없습니다.",
+    "en": "No fields.",
+    "ja": "フィールドなし",
+    "zh": "无字段",
+    "ru": "Нет полей",
+    "fr": "Aucun champ",
+    "de": "Keine Felder"
+  },
+  "board.admin.categories.fields.name": {
+    "ko": "필드명 (영문)",
+    "en": "Field name",
+    "ja": "フィールド名",
+    "zh": "字段名",
+    "ru": "Имя",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "board.admin.categories.fields.label": {
+    "ko": "라벨",
+    "en": "Label",
+    "ja": "ラベル",
+    "zh": "标签",
+    "ru": "Метка",
+    "fr": "Libellé",
+    "de": "Bezeichnung"
+  },
+  "board.admin.categories.fields.inputType": {
+    "ko": "입력 유형",
+    "en": "Input type",
+    "ja": "入力種別",
+    "zh": "输入类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "board.admin.categories.fields.required": {
+    "ko": "필수",
+    "en": "Required",
+    "ja": "必須",
+    "zh": "必填",
+    "ru": "Обязательно",
+    "fr": "Requis",
+    "de": "Pflicht"
+  },
+  "board.admin.categories.fields.optionsHint": {
+    "ko": "옵션 (쉼표 구분)",
+    "en": "Options (comma-separated)",
+    "ja": "選択肢(カンマ)",
+    "zh": "选项(逗号)",
+    "ru": "Опции (через запятую)",
+    "fr": "Options (virgules)",
+    "de": "Optionen (Komma)"
+  },
+  "board.admin.categories.fields.options": {
+    "ko": "옵션",
+    "en": "Options",
+    "ja": "選択肢",
+    "zh": "选项",
+    "ru": "Опции",
+    "fr": "Options",
+    "de": "Optionen"
+  },
+  "board.admin.categories.fields.addOption": {
+    "ko": "옵션 추가",
+    "en": "Add option",
+    "ja": "選択肢を追加",
+    "zh": "添加选项",
+    "ru": "Добавить опцию",
+    "fr": "Ajouter une option",
+    "de": "Option hinzufügen"
+  },
+  "board.admin.categories.fields.optionsEmpty": {
+    "ko": "옵션을 추가하세요.",
+    "en": "Add options.",
+    "ja": "選択肢を追加してください。",
+    "zh": "请添加选项。",
+    "ru": "Добавьте опции.",
+    "fr": "Ajoutez des options.",
+    "de": "Optionen hinzufügen."
+  },
+  "board.admin.categories.fields.optionValue": {
+    "ko": "옵션 값 (저장용 원문)",
+    "en": "Option value (stored)",
+    "ja": "選択肢の値(保存)",
+    "zh": "选项值(存储)",
+    "ru": "Значение опции",
+    "fr": "Valeur d'option",
+    "de": "Optionswert"
+  },
+  "board.admin.categories.fields.remove": {
+    "ko": "삭제",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Entfernen"
+  },
+  "board.admin.categories.fields.type.input": {
+    "ko": "텍스트",
+    "en": "Text",
+    "ja": "テキスト",
+    "zh": "文本",
+    "ru": "Текст",
+    "fr": "Texte",
+    "de": "Text"
+  },
+  "board.admin.categories.fields.type.selector": {
+    "ko": "셀렉트",
+    "en": "Select",
+    "ja": "セレクト",
+    "zh": "下拉",
+    "ru": "Список",
+    "fr": "Liste",
+    "de": "Auswahl"
+  },
+  "board.admin.categories.fields.type.checkbox": {
+    "ko": "체크박스",
+    "en": "Checkbox",
+    "ja": "チェック",
+    "zh": "复选",
+    "ru": "Чекбокс",
+    "fr": "Case",
+    "de": "Checkbox"
+  },
+  "board.admin.categories.fields.type.radio": {
+    "ko": "라디오",
+    "en": "Radio",
+    "ja": "ラジオ",
+    "zh": "单选",
+    "ru": "Радио",
+    "fr": "Radio",
+    "de": "Radio"
+  },
+  "board.admin.categories.fields.type.date": {
+    "ko": "날짜",
+    "en": "Date",
+    "ja": "日付",
+    "zh": "日期",
+    "ru": "Дата",
+    "fr": "Date",
+    "de": "Datum"
+  },
+  "board.public.category.apply": {
+    "ko": "적용하기",
+    "en": "Apply",
+    "ja": "適用",
+    "zh": "应用",
+    "ru": "Применить",
+    "fr": "Appliquer",
+    "de": "Anwenden"
+  },
+  "board.public.category.reset": {
+    "ko": "초기화",
+    "en": "Reset",
+    "ja": "リセット",
+    "zh": "重置",
+    "ru": "Сброс",
+    "fr": "Réinitialiser",
+    "de": "Zurücksetzen"
+  },
+  "board.public.category.resetFilter": {
+    "ko": "필터 초기화",
+    "en": "Reset filters",
+    "ja": "フィルタ解除",
+    "zh": "重置筛选",
+    "ru": "Сбросить фильтры",
+    "fr": "Réinit. filtres",
+    "de": "Filter zurücksetzen"
+  },
+  "board.public.search.placeholder": {
+    "ko": "검색…",
+    "en": "Search…",
+    "ja": "検索…",
+    "zh": "搜索…",
+    "ru": "Поиск…",
+    "fr": "Rechercher…",
+    "de": "Suchen…"
+  },
+  "board.public.write.customSelectPlaceholder": {
+    "ko": "선택",
+    "en": "Select",
+    "ja": "選択",
+    "zh": "选择",
+    "ru": "Выбрать",
+    "fr": "Choisir",
+    "de": "Wählen"
+  },
+  "board.public.category.filterTitle": {
+    "ko": "필터",
+    "en": "Filter",
+    "ja": "フィルター",
+    "zh": "筛选",
+    "ru": "Фильтр",
+    "fr": "Filtre",
+    "de": "Filter"
+  },
+  "board.public.search.submit": {
+    "ko": "검색",
+    "en": "Search",
+    "ja": "検索",
+    "zh": "搜索",
+    "ru": "Поиск",
+    "fr": "Rechercher",
+    "de": "Suchen"
+  },
+  "board.public.category.filterCategory": {
+    "ko": "카테고리",
+    "en": "Category",
+    "ja": "カテゴリ",
+    "zh": "分类",
+    "ru": "Категория",
+    "fr": "Catégorie",
+    "de": "Kategorie"
+  },
+  "board.public.category.filterFields": {
+    "ko": "상세 조건",
+    "en": "Details",
+    "ja": "詳細条件",
+    "zh": "详细条件",
+    "ru": "Детали",
+    "fr": "Détails",
+    "de": "Details"
+  },
+  "board.public.category.filterSelected": {
+    "ko": "{count}개 선택",
+    "en": "{count} selected",
+    "ja": "{count}件選択",
+    "zh": "已选{count}个",
+    "ru": "Выбрано: {count}",
+    "fr": "{count} sélectionné(s)",
+    "de": "{count} ausgewählt"
+  },
+  "board.admin.boards.form.seoTitle": {
+    "ko": "게시판 SEO",
+    "en": "Board SEO",
+    "ja": "掲示板 SEO",
+    "zh": "论坛 SEO",
+    "ru": "SEO доски",
+    "fr": "SEO forum",
+    "de": "Board-SEO"
+  },
+  "board.admin.boards.form.seoHint": {
+    "ko": "비우면 게시판 이름·설명을 메타에 사용합니다.",
+    "en": "If empty, board name/description are used for meta.",
+    "ja": "空なら掲示板名・説明をメタに使用します。",
+    "zh": "留空则使用论坛名称/描述作为元数据。",
+    "ru": "Пусто = имя/описание доски для meta.",
+    "fr": "Vide = nom/description du forum pour les meta.",
+    "de": "Leer = Board-Name/Beschreibung für Meta."
+  },
+  "board.permission.manage": {
+    "ko": "게시판 설정 관리",
+    "en": "Manage boards",
+    "ja": "掲示板の管理",
+    "zh": "管理版块",
+    "ru": "Управление досками",
+    "fr": "Gérer les forums",
+    "de": "Foren verwalten"
+  },
+  "board.permission.content": {
+    "ko": "게시글·댓글 관리",
+    "en": "Manage posts and comments",
+    "ja": "投稿・コメントの管理",
+    "zh": "管理帖子和评论",
+    "ru": "Управление постами",
+    "fr": "Gérer les publications",
+    "de": "Beiträge verwalten"
+  },
+  "board.permission.reports": {
+    "ko": "신고 관리",
+    "en": "Manage reports",
+    "ja": "通報の管理",
+    "zh": "管理举报",
+    "ru": "Управление жалобами",
+    "fr": "Gérer les signalements",
+    "de": "Meldungen verwalten"
+  },
+  "board.public.list.noResults": {
+    "ko": "‘{term}’ 검색 결과가 없습니다.",
+    "en": "No posts match “{term}”.",
+    "ja": "「{term}」に一致する投稿はありません。",
+    "zh": "没有与“{term}”匹配的帖子。",
+    "ru": "По запросу «{term}» ничего не найдено.",
+    "fr": "Aucun message ne correspond à « {term} ».",
+    "de": "Keine Beiträge zu „{term}“ gefunden."
+  },
+  "board.public.search.clear": {
+    "ko": "검색어 지우기",
+    "en": "Clear search",
+    "ja": "検索をクリア",
+    "zh": "清除搜索",
+    "ru": "Очистить поиск",
+    "fr": "Effacer la recherche",
+    "de": "Suche löschen"
+  },
+  "board.public.write.titleLabel": {
+    "ko": "제목",
+    "en": "Title",
+    "ja": "タイトル",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Titel"
+  },
+  "board.public.write.subcategory": {
+    "ko": "하위 카테고리",
+    "en": "Subcategory",
+    "ja": "サブカテゴリ",
+    "zh": "子分类",
+    "ru": "Подкатегория",
+    "fr": "Sous-catégorie",
+    "de": "Unterkategorie"
+  },
+  "board.public.edit.removeAttachTitle": {
+    "ko": "첨부파일을 삭제할까요?",
+    "en": "Delete this attachment?",
+    "ja": "この添付ファイルを削除しますか？",
+    "zh": "删除此附件？",
+    "ru": "Удалить это вложение?",
+    "fr": "Supprimer cette pièce jointe ?",
+    "de": "Diesen Anhang löschen?"
+  },
+  "board.public.edit.removeAttachBody": {
+    "ko": "‘{name}’ 파일이 지금 바로 삭제됩니다. 수정을 취소해도 복구되지 않습니다.",
+    "en": "“{name}” is deleted right away. Cancelling the edit will not restore it.",
+    "ja": "「{name}」はすぐに削除されます。編集をキャンセルしても元に戻りません。",
+    "zh": "“{name}”将立即删除。取消编辑也无法恢复。",
+    "ru": "Файл «{name}» будет удалён сразу. Отмена редактирования его не восстановит.",
+    "fr": "« {name} » est supprimé immédiatement. Annuler la modification ne le restaurera pas.",
+    "de": "„{name}“ wird sofort gelöscht. Abbrechen der Bearbeitung stellt die Datei nicht wieder her."
+  }
+}

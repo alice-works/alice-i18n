@@ -1,0 +1,38 @@
+{
+  "alarm.admin.menu.group": {
+    "ko": "알림",
+    "en": "Notifications",
+    "ja": "通知",
+    "zh": "通知",
+    "ru": "Уведомления",
+    "fr": "Notifications",
+    "de": "Benachrichtigungen"
+  },
+  "alarm.admin.menu.send": {
+    "ko": "알림 발송",
+    "en": "Send notification",
+    "ja": "通知を送信",
+    "zh": "发送通知",
+    "ru": "Отправить уведомление",
+    "fr": "Envoyer une notification",
+    "de": "Benachrichtigung senden"
+  },
+  "alarm.permission.manage": {
+    "ko": "알림 발송 관리",
+    "en": "Manage notifications",
+    "ja": "通知配信の管理",
+    "zh": "管理通知发送",
+    "ru": "Управление уведомлениями",
+    "fr": "Gérer les notifications",
+    "de": "Benachrichtigungen verwalten"
+  },
+  "alarm.admin.confirmAll": {
+    "ko": "전체 회원에게 알림을 발송할까요?",
+    "en": "Send this notification to all members?",
+    "ja": "全会員に通知を送信しますか？",
+    "zh": "要向所有会员发送此通知吗？",
+    "ru": "Отправить уведомление всем участникам?",
+    "fr": "Envoyer cette notification à tous les membres ?",
+    "de": "Diese Benachrichtigung an alle Mitglieder senden?"
+  }
+}

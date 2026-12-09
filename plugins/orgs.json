@@ -1,0 +1,326 @@
+{
+  "orgs.page.title": {
+    "ko": "총판 관리",
+    "en": "Distributor management",
+    "ja": "総販管理",
+    "zh": "总代理管理",
+    "ru": "Управление дистрибьюторами",
+    "fr": "Gestion des distributeurs",
+    "de": "Distributorenverwaltung"
+  },
+  "orgs.page.desc": {
+    "ko": "총판(조직) 생성·편집·정지/활성·삭제. 정지 시 소속 계정 전원 로그인 차단.",
+    "en": "Create, edit, suspend/activate, and delete distributors (organizations). Suspending blocks login for all member accounts.",
+    "ja": "総販（組織）の作成・編集・停止／有効化・削除。停止すると所属アカウント全員のログインがブロックされます。",
+    "zh": "创建、编辑、停用/激活和删除总代理（组织）。停用后其所有成员账户将被禁止登录。",
+    "ru": "Создание, редактирование, приостановка/активация и удаление дистрибьюторов (организаций). Приостановка блокирует вход для всех связанных аккаунтов.",
+    "fr": "Créer, modifier, suspendre/activer et supprimer des distributeurs (organisations). La suspension bloque la connexion de tous les comptes associés.",
+    "de": "Distributoren (Organisationen) erstellen, bearbeiten, sperren/aktivieren und löschen. Beim Sperren wird die Anmeldung für alle zugehörigen Konten blockiert."
+  },
+  "orgs.panel.listTitle": {
+    "ko": "총판 목록",
+    "en": "Distributor list",
+    "ja": "総販一覧",
+    "zh": "总代理列表",
+    "ru": "Список дистрибьюторов",
+    "fr": "Liste des distributeurs",
+    "de": "Distributorenliste"
+  },
+  "orgs.search.placeholder": {
+    "ko": "총판명·연락처 검색",
+    "en": "Search by name or contact",
+    "ja": "総販名・連絡先で検索",
+    "zh": "按名称或联系方式搜索",
+    "ru": "Поиск по названию или контакту",
+    "fr": "Rechercher par nom ou contact",
+    "de": "Nach Name oder Kontakt suchen"
+  },
+  "orgs.filter.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "orgs.empty": {
+    "ko": "총판이 없습니다.",
+    "en": "No distributors.",
+    "ja": "総販がありません。",
+    "zh": "暂无总代理。",
+    "ru": "Дистрибьюторов нет.",
+    "fr": "Aucun distributeur.",
+    "de": "Keine Distributoren."
+  },
+  "orgs.col.name": {
+    "ko": "총판명",
+    "en": "Name",
+    "ja": "総販名",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "orgs.col.contact": {
+    "ko": "담당자/연락처",
+    "en": "Contact person / phone",
+    "ja": "担当者／連絡先",
+    "zh": "负责人/联系方式",
+    "ru": "Контактное лицо / телефон",
+    "fr": "Contact / téléphone",
+    "de": "Ansprechpartner / Kontakt"
+  },
+  "orgs.col.userCount": {
+    "ko": "소속 계정",
+    "en": "Member accounts",
+    "ja": "所属アカウント",
+    "zh": "成员账户",
+    "ru": "Учётные записи",
+    "fr": "Comptes membres",
+    "de": "Zugehörige Konten"
+  },
+  "orgs.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "orgs.col.createdAt": {
+    "ko": "생성일",
+    "en": "Created",
+    "ja": "作成日",
+    "zh": "创建日期",
+    "ru": "Дата создания",
+    "fr": "Date de création",
+    "de": "Erstellt am"
+  },
+  "orgs.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "orgs.status.active": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активен",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "orgs.status.suspended": {
+    "ko": "정지",
+    "en": "Suspended",
+    "ja": "停止",
+    "zh": "已停用",
+    "ru": "Приостановлен",
+    "fr": "Suspendu",
+    "de": "Gesperrt"
+  },
+  "orgs.action.edit": {
+    "ko": "편집",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Редактировать",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "orgs.action.suspend": {
+    "ko": "정지",
+    "en": "Suspend",
+    "ja": "停止",
+    "zh": "停用",
+    "ru": "Приостановить",
+    "fr": "Suspendre",
+    "de": "Sperren"
+  },
+  "orgs.action.activate": {
+    "ko": "활성화",
+    "en": "Activate",
+    "ja": "有効化",
+    "zh": "激活",
+    "ru": "Активировать",
+    "fr": "Activer",
+    "de": "Aktivieren"
+  },
+  "orgs.action.remove": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "orgs.action.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "orgs.action.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "orgs.action.create": {
+    "ko": "총판 생성",
+    "en": "Create distributor",
+    "ja": "総販を作成",
+    "zh": "创建总代理",
+    "ru": "Создать дистрибьютора",
+    "fr": "Créer un distributeur",
+    "de": "Distributor erstellen"
+  },
+  "orgs.modal.createTitle": {
+    "ko": "총판 생성",
+    "en": "Create distributor",
+    "ja": "総販を作成",
+    "zh": "创建总代理",
+    "ru": "Создать дистрибьютора",
+    "fr": "Créer un distributeur",
+    "de": "Distributor erstellen"
+  },
+  "orgs.modal.editTitle": {
+    "ko": "총판 편집 — {name}",
+    "en": "Edit distributor — {name}",
+    "ja": "総販の編集 — {name}",
+    "zh": "编辑总代理 — {name}",
+    "ru": "Редактирование дистрибьютора — {name}",
+    "fr": "Modifier le distributeur — {name}",
+    "de": "Distributor bearbeiten — {name}"
+  },
+  "orgs.field.name": {
+    "ko": "총판명",
+    "en": "Distributor name",
+    "ja": "総販名",
+    "zh": "总代理名称",
+    "ru": "Название дистрибьютора",
+    "fr": "Nom du distributeur",
+    "de": "Distributorname"
+  },
+  "orgs.field.namePlaceholder": {
+    "ko": "예: 서울총판계열",
+    "en": "e.g. Seoul Distribution Group",
+    "ja": "例：ソウル総販系列",
+    "zh": "例如：首尔总代理集团",
+    "ru": "напр. Сеульская дистрибьюторская группа",
+    "fr": "ex. : Groupe de distribution de Séoul",
+    "de": "z. B. Seoul-Distributionsgruppe"
+  },
+  "orgs.field.contact": {
+    "ko": "담당자/연락처 (선택)",
+    "en": "Contact person / phone (optional)",
+    "ja": "担当者／連絡先（任意）",
+    "zh": "负责人/联系方式（可选）",
+    "ru": "Контактное лицо / телефон (необязательно)",
+    "fr": "Contact / téléphone (facultatif)",
+    "de": "Ansprechpartner / Kontakt (optional)"
+  },
+  "orgs.field.contactPlaceholder": {
+    "ko": "예: 홍길동 010-0000-0000",
+    "en": "e.g. John Doe 010-0000-0000",
+    "ja": "例：山田太郎 010-0000-0000",
+    "zh": "例如：张三 010-0000-0000",
+    "ru": "напр. Иван Иванов 010-0000-0000",
+    "fr": "ex. : Jean Dupont 010-0000-0000",
+    "de": "z. B. Max Mustermann 010-0000-0000"
+  },
+  "orgs.confirm.suspend": {
+    "ko": "\"{name}\" 총판을 정지할까요? 소속 계정 전원이 로그아웃되고 로그인이 차단됩니다.",
+    "en": "Suspend the \"{name}\" distributor? All member accounts will be logged out and blocked from logging in.",
+    "ja": "「{name}」総販を停止しますか？所属アカウント全員がログアウトされ、ログインがブロックされます。",
+    "zh": "要停用总代理“{name}”吗？其所有成员账户将被登出并禁止登录。",
+    "ru": "Приостановить дистрибьютора «{name}»? Все связанные аккаунты будут разлогинены, и вход для них будет заблокирован.",
+    "fr": "Suspendre le distributeur « {name} » ? Tous les comptes associés seront déconnectés et ne pourront plus se connecter.",
+    "de": "Distributor \"{name}\" sperren? Alle zugehörigen Konten werden abgemeldet und von der Anmeldung ausgeschlossen."
+  },
+  "orgs.confirm.activate": {
+    "ko": "\"{name}\" 총판을 다시 활성화할까요? (기존 세션은 복구되지 않아 재로그인 필요)",
+    "en": "Reactivate the \"{name}\" distributor? (Existing sessions are not restored, so re-login is required.)",
+    "ja": "「{name}」総販を再度有効化しますか？（既存のセッションは復元されないため、再ログインが必要です）",
+    "zh": "要重新激活总代理“{name}”吗？（现有会话不会恢复，需要重新登录）",
+    "ru": "Снова активировать дистрибьютора «{name}»? (Существующие сессии не восстанавливаются, потребуется повторный вход.)",
+    "fr": "Réactiver le distributeur « {name} » ? (Les sessions existantes ne sont pas restaurées, une reconnexion est nécessaire.)",
+    "de": "Distributor \"{name}\" wieder aktivieren? (Bestehende Sitzungen werden nicht wiederhergestellt, eine erneute Anmeldung ist erforderlich.)"
+  },
+  "orgs.confirm.remove": {
+    "ko": "\"{name}\" 총판을 삭제할까요?",
+    "en": "Delete the \"{name}\" distributor?",
+    "ja": "「{name}」総販を削除しますか？",
+    "zh": "要删除总代理“{name}”吗？",
+    "ru": "Удалить дистрибьютора «{name}»?",
+    "fr": "Supprimer le distributeur « {name} » ?",
+    "de": "Distributor \"{name}\" löschen?"
+  },
+  "orgs.toast.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "orgs.toast.statusFailed": {
+    "ko": "상태 변경에 실패했습니다.",
+    "en": "Failed to change status.",
+    "ja": "ステータスの変更に失敗しました。",
+    "zh": "状态修改失败。",
+    "ru": "Не удалось изменить статус.",
+    "fr": "Échec du changement de statut.",
+    "de": "Statusänderung fehlgeschlagen."
+  },
+  "orgs.toast.hasUsers": {
+    "ko": "소속 계정이 있어 삭제할 수 없습니다. 먼저 소속을 옮기거나 비우세요.",
+    "en": "Cannot delete because member accounts exist. Reassign or clear them first.",
+    "ja": "所属アカウントがあるため削除できません。先に所属を移すか空にしてください。",
+    "zh": "存在成员账户，无法删除。请先转移或清空成员。",
+    "ru": "Нельзя удалить, так как есть связанные аккаунты. Сначала перенесите или очистите их.",
+    "fr": "Suppression impossible car des comptes associés existent. Réaffectez-les ou videz-les d'abord.",
+    "de": "Löschen nicht möglich, da zugehörige Konten vorhanden sind. Verschieben oder leeren Sie diese zuerst."
+  },
+  "orgs.toast.removeFailed": {
+    "ko": "삭제에 실패했습니다.",
+    "en": "Failed to delete.",
+    "ja": "削除に失敗しました。",
+    "zh": "删除失败。",
+    "ru": "Не удалось удалить.",
+    "fr": "Échec de la suppression.",
+    "de": "Löschen fehlgeschlagen."
+  },
+  "orgs.toast.lastAdmin": {
+    "ko": "마지막 관리자 계정은 변경할 수 없습니다.",
+    "en": "The last administrator cannot be changed.",
+    "ja": "最後の管理者は変更できません。",
+    "zh": "无法更改最后一位管理员。",
+    "ru": "Нельзя изменить последнего администратора.",
+    "fr": "Le dernier administrateur ne peut pas être modifié.",
+    "de": "Der letzte Administrator kann nicht geändert werden."
+  },
+  "orgs.permission.manage": {
+    "ko": "조직 생성·수정",
+    "en": "Create and edit organizations",
+    "ja": "組織の作成・編集",
+    "zh": "创建和编辑组织",
+    "ru": "Управление организациями",
+    "fr": "Gérer les organisations",
+    "de": "Organisationen verwalten"
+  }
+}

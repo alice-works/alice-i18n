@@ -1,0 +1,65 @@
+{
+  "i18n.label.title": {
+    "ko": "언어별 라벨",
+    "en": "Localized labels",
+    "ja": "言語別ラベル",
+    "zh": "各语言标签",
+    "ru": "Локализованные подписи",
+    "fr": "Libellés par langue",
+    "de": "Sprachspezifische Labels"
+  },
+  "i18n.label.aiGenerate": {
+    "ko": "AI 생성",
+    "en": "AI generate",
+    "ja": "AI生成",
+    "zh": "AI 生成",
+    "ru": "AI-генерация",
+    "fr": "Génération IA",
+    "de": "KI-Generierung"
+  },
+  "i18n.label.placeholder": {
+    "ko": "자동 채움 또는 직접 입력",
+    "en": "Auto-fill or type",
+    "ja": "自動入力または手動入力",
+    "zh": "自动填充或手动输入",
+    "ru": "Автозаполнение или ввод",
+    "fr": "Auto ou saisie manuelle",
+    "de": "Auto oder manuell"
+  },
+  "settings.locale.defaultTitle": {
+    "ko": "기본 언어",
+    "en": "Default language",
+    "ja": "既定の言語",
+    "zh": "默认语言",
+    "ru": "Язык по умолчанию",
+    "fr": "Langue par défaut",
+    "de": "Standardsprache"
+  },
+  "settings.locale.defaultDesc": {
+    "ko": "번역이 없을 때 폴백하는 기준 언어. 첫 방문·미번역 시 이 언어로 표시됩니다.",
+    "en": "Fallback language when a translation is missing. Shown on first visit or untranslated content.",
+    "ja": "翻訳がない場合のフォールバック言語。初回訪問・未翻訳時に表示されます。",
+    "zh": "缺少翻译时的回退语言。首次访问或未翻译内容将以此语言显示。",
+    "ru": "Запасной язык при отсутствии перевода. Используется при первом визите или для непереведённого контента.",
+    "fr": "Langue de repli quand une traduction manque. Affichée à la première visite ou pour le contenu non traduit.",
+    "de": "Ersatzsprache, wenn eine Übersetzung fehlt. Wird beim ersten Besuch oder bei nicht übersetzten Inhalten angezeigt."
+  },
+  "settings.locale.switcherTitle": {
+    "ko": "언어 전환 버튼 표시",
+    "en": "Show language switcher",
+    "ja": "言語切替ボタンを表示",
+    "zh": "显示语言切换按钮",
+    "ru": "Показывать переключатель языка",
+    "fr": "Afficher le sélecteur de langue",
+    "de": "Sprachumschalter anzeigen"
+  },
+  "settings.locale.switcherDesc": {
+    "ko": "끄면 사용자 화면에서 언어 스위처를 숨기고 기본 언어로 고정합니다.",
+    "en": "When off, the language switcher is hidden and the default language is enforced.",
+    "ja": "オフにすると言語スイッチャーを隠し、既定の言語に固定します。",
+    "zh": "关闭后将隐藏语言切换器并强制使用默认语言。",
+    "ru": "Если выключено, переключатель языка скрыт и используется язык по умолчанию.",
+    "fr": "Désactivé, le sélecteur de langue est masqué et la langue par défaut est imposée.",
+    "de": "Ausgeschaltet wird der Sprachumschalter ausgeblendet und die Standardsprache erzwungen."
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "legal.admin.title": {
+    "ko": "약관·개인정보",
+    "en": "Terms & privacy",
+    "ja": "規約・プライバシー",
+    "zh": "条款与隐私",
+    "ru": "Условия и конфиденциальность",
+    "fr": "Conditions et confidentialité",
+    "de": "AGB & Datenschutz"
+  },
+  "legal.admin.description": {
+    "ko": "이용약관과 개인정보처리방침 본문을 로케일별로 편집합니다. 원문(기본 언어)과 번역 맵을 저장하며, 비어 있으면 원문으로 폴백합니다.",
+    "en": "Edit terms and privacy policy per locale. Store base text plus translation maps; empty locales fall back to the base text.",
+    "ja": "利用規約・プライバシーポリシーを言語別に編集。原文と翻訳マップを保存し、空の言語は原文にフォールバックします。",
+    "zh": "按语言编辑服务条款与隐私政策。保存原文与翻译映射，空语言回退到原文。",
+    "ru": "Редактируйте условия и политику по языкам. Пустые локали — исходный текст.",
+    "fr": "Modifiez conditions et confidentialité par langue. Locales vides → texte de base.",
+    "de": "AGB und Datenschutz pro Sprache bearbeiten. Leere Locales fallen auf den Originaltext zurück."
+  },
+  "legal.admin.tab.terms": {
+    "ko": "이용약관",
+    "en": "Terms",
+    "ja": "利用規約",
+    "zh": "服务条款",
+    "ru": "Условия",
+    "fr": "Conditions",
+    "de": "AGB"
+  },
+  "legal.admin.tab.privacy": {
+    "ko": "개인정보처리방침",
+    "en": "Privacy",
+    "ja": "プライバシー",
+    "zh": "隐私政策",
+    "ru": "Конфиденциальность",
+    "fr": "Confidentialité",
+    "de": "Datenschutz"
+  },
+  "legal.admin.sectionCount": {
+    "ko": "섹션 {n}개",
+    "en": "{n} sections",
+    "ja": "セクション {n} 件",
+    "zh": "{n} 个章节",
+    "ru": "Секций: {n}",
+    "fr": "{n} sections",
+    "de": "{n} Abschnitte"
+  },
+  "legal.admin.addSection": {
+    "ko": "섹션 추가",
+    "en": "Add section",
+    "ja": "セクション追加",
+    "zh": "添加章节",
+    "ru": "Добавить раздел",
+    "fr": "Ajouter une section",
+    "de": "Abschnitt hinzufügen"
+  },
+  "legal.admin.removeSection": {
+    "ko": "섹션 삭제",
+    "en": "Remove section",
+    "ja": "セクション削除",
+    "zh": "删除章节",
+    "ru": "Удалить раздел",
+    "fr": "Supprimer la section",
+    "de": "Abschnitt entfernen"
+  },
+  "legal.admin.addItem": {
+    "ko": "항목 추가",
+    "en": "Add item",
+    "ja": "項目追加",
+    "zh": "添加条目",
+    "ru": "Добавить пункт",
+    "fr": "Ajouter un élément",
+    "de": "Eintrag hinzufügen"
+  },
+  "legal.admin.untitled": {
+    "ko": "(제목 없음)",
+    "en": "(Untitled)",
+    "ja": "(無題)",
+    "zh": "(无标题)",
+    "ru": "(Без названия)",
+    "fr": "(Sans titre)",
+    "de": "(Ohne Titel)"
+  },
+  "legal.admin.field.title": {
+    "ko": "제목",
+    "en": "Title",
+    "ja": "タイトル",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Titel"
+  },
+  "legal.admin.field.content": {
+    "ko": "본문",
+    "en": "Body",
+    "ja": "本文",
+    "zh": "正文",
+    "ru": "Текст",
+    "fr": "Corps",
+    "de": "Inhalt"
+  },
+  "legal.admin.field.description": {
+    "ko": "설명",
+    "en": "Description",
+    "ja": "説明",
+    "zh": "说明",
+    "ru": "Описание",
+    "fr": "Description",
+    "de": "Beschreibung"
+  },
+  "legal.admin.field.items": {
+    "ko": "목록 항목",
+    "en": "List items",
+    "ja": "リスト項目",
+    "zh": "列表项",
+    "ru": "Пункты списка",
+    "fr": "Éléments de liste",
+    "de": "Listeneinträge"
+  },
+  "legal.admin.field.list": {
+    "ko": "라벨·값 목록",
+    "en": "Label / value list",
+    "ja": "ラベル・値リスト",
+    "zh": "标签/值列表",
+    "ru": "Список метка/значение",
+    "fr": "Liste libellé / valeur",
+    "de": "Label-/Wert-Liste"
+  },
+  "legal.admin.field.label": {
+    "ko": "라벨",
+    "en": "Label",
+    "ja": "ラベル",
+    "zh": "标签",
+    "ru": "Метка",
+    "fr": "Libellé",
+    "de": "Label"
+  },
+  "legal.admin.field.value": {
+    "ko": "값",
+    "en": "Value",
+    "ja": "値",
+    "zh": "值",
+    "ru": "Значение",
+    "fr": "Valeur",
+    "de": "Wert"
+  },
+  "legal.admin.field.subtitle": {
+    "ko": "소제목",
+    "en": "Subtitle",
+    "ja": "サブタイトル",
+    "zh": "副标题",
+    "ru": "Подзаголовок",
+    "fr": "Sous-titre",
+    "de": "Untertitel"
+  },
+  "legal.admin.field.tableRow": {
+    "ko": "표 행",
+    "en": "Table row",
+    "ja": "表の行",
+    "zh": "表格行",
+    "ru": "Строка таблицы",
+    "fr": "Ligne de tableau",
+    "de": "Tabellenzeile"
+  },
+  "legal.admin.ai": {
+    "ko": "AI 번역",
+    "en": "AI translate",
+    "ja": "AI翻訳",
+    "zh": "AI 翻译",
+    "ru": "AI-перевод",
+    "fr": "Trad. IA",
+    "de": "KI-Übersetzung"
+  },
+  "legal.admin.aiBusy": {
+    "ko": "번역 중…",
+    "en": "Translating…",
+    "ja": "翻訳中…",
+    "zh": "翻译中…",
+    "ru": "Перевод…",
+    "fr": "Traduction…",
+    "de": "Übersetzen…"
+  },
+  "legal.admin.aiDone": {
+    "ko": "AI 번역을 반영했습니다.",
+    "en": "AI translations applied.",
+    "ja": "AI翻訳を反映しました。",
+    "zh": "已应用 AI 翻译。",
+    "ru": "Переводы AI применены.",
+    "fr": "Traductions IA appliquées.",
+    "de": "KI-Übersetzungen übernommen."
+  },
+  "legal.admin.aiFailed": {
+    "ko": "AI 번역에 실패했습니다.",
+    "en": "AI translation failed.",
+    "ja": "AI翻訳に失敗しました。",
+    "zh": "AI 翻译失败。",
+    "ru": "Ошибка AI-перевода.",
+    "fr": "Échec de la traduction IA.",
+    "de": "KI-Übersetzung fehlgeschlagen."
+  },
+  "legal.admin.aiTooLong": {
+    "ko": "본문이 너무 깁니다. AI 번역은 8,000자까지 지원합니다.",
+    "en": "Text is too long. AI translation supports up to 8,000 characters.",
+    "ja": "本文が長すぎます。AI翻訳は8,000文字まで対応しています。",
+    "zh": "文本过长。AI 翻译最多支持 8,000 个字符。",
+    "ru": "Текст слишком длинный. ИИ-перевод поддерживает до 8 000 символов.",
+    "fr": "Le texte est trop long. La traduction IA prend en charge jusqu'à 8 000 caractères.",
+    "de": "Der Text ist zu lang. Die KI-Übersetzung unterstützt bis zu 8.000 Zeichen."
+  },
+  "legal.admin.i18nToggle": {
+    "ko": "다른 언어 편집",
+    "en": "Edit other languages",
+    "ja": "他言語を編集",
+    "zh": "编辑其他语言",
+    "ru": "Другие языки",
+    "fr": "Autres langues",
+    "de": "Andere Sprachen"
+  },
+  "legal.admin.i18nHint": {
+    "ko": "비워 두면 원문(기본 언어)으로 표시됩니다. {company} 등 토큰은 그대로 두세요.",
+    "en": "Leave empty to fall back to the base language. Keep tokens like {company} unchanged.",
+    "ja": "空欄は原文(基本言語)にフォールバック。{company} などのトークンはそのまま。",
+    "zh": "留空则回退到默认语言。请保留 {company} 等占位符。",
+    "ru": "Пусто = исходный язык. Не меняйте токены вроде {company}.",
+    "fr": "Vide = langue de base. Conservez les jetons comme {company}.",
+    "de": "Leer = Basissprache. Tokens wie {company} beibehalten."
+  },
+  "legal.admin.editLocale": {
+    "ko": "편집 언어",
+    "en": "Edit language",
+    "ja": "編集言語",
+    "zh": "编辑语言",
+    "ru": "Язык редактирования",
+    "fr": "Langue d’édition",
+    "de": "Bearbeitungssprache"
+  },
+  "legal.admin.sourceBadge": {
+    "ko": "원문",
+    "en": "source",
+    "ja": "原文",
+    "zh": "原文",
+    "ru": "исходный",
+    "fr": "source",
+    "de": "Quelle"
+  },
+  "legal.admin.editLocaleSourceHint": {
+    "ko": "원문({lang})을 편집합니다. AI 번역은 이 원문을 기준으로 다른 언어를 채웁니다.",
+    "en": "Editing source ({lang}). AI translation fills other languages from this text.",
+    "ja": "原文({lang})を編集。AI翻訳はこの原文を基準に他言語を埋めます。",
+    "zh": "正在编辑原文（{lang}）。AI 翻译以此为基准填充其他语言。",
+    "ru": "Редактируете исходный ({lang}). ИИ-перевод заполняет остальные языки.",
+    "fr": "Édition de la source ({lang}). L’IA remplit les autres langues à partir de ce texte.",
+    "de": "Quelle ({lang}) wird bearbeitet. KI-Übersetzung füllt andere Sprachen daraus."
+  },
+  "legal.admin.editLocaleTargetHint": {
+    "ko": "{lang} 번역을 편집합니다. 비우면 공개 페이지에서 {source} 원문으로 폴백합니다.",
+    "en": "Editing {lang} translation. Empty fields fall back to {source} on the public page.",
+    "ja": "{lang} 翻訳を編集。空欄は公開ページで {source} 原文にフォールバック。",
+    "zh": "正在编辑 {lang} 译文。留空则在公开页回退到 {source} 原文。",
+    "ru": "Редактируете перевод ({lang}). Пустые поля → исходный {source} на сайте.",
+    "fr": "Édition de la traduction {lang}. Vide → repli sur {source} en public.",
+    "de": "{lang}-Übersetzung. Leer → Fallback auf {source} öffentlich."
+  },
+  "legal.admin.i18nFallbackPlaceholder": {
+    "ko": "비우면 {lang} 원문으로 표시",
+    "en": "Empty → show {lang} source",
+    "ja": "空欄 → {lang} 原文を表示",
+    "zh": "留空 → 显示 {lang} 原文",
+    "ru": "Пусто → исходный {lang}",
+    "fr": "Vide → source {lang}",
+    "de": "Leer → {lang}-Quelle"
+  },
+  "legal.admin.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "legal.admin.saving": {
+    "ko": "저장 중…",
+    "en": "Saving…",
+    "ja": "保存中…",
+    "zh": "保存中…",
+    "ru": "Сохранение…",
+    "fr": "Enregistrement…",
+    "de": "Speichern…"
+  },
+  "legal.admin.saved": {
+    "ko": "약관 설정을 저장했습니다.",
+    "en": "Legal documents saved.",
+    "ja": "規約設定を保存しました。",
+    "zh": "已保存法律文档。",
+    "ru": "Документы сохранены.",
+    "fr": "Documents enregistrés.",
+    "de": "Dokumente gespeichert."
+  },
+  "legal.admin.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "legal.permission.manage": {
+    "ko": "약관 관리",
+    "en": "Manage legal documents",
+    "ja": "規約の管理",
+    "zh": "管理条款",
+    "ru": "Управление документами",
+    "fr": "Gérer les documents légaux",
+    "de": "Rechtstexte verwalten"
+  },
+  "legal.admin.removeItem": {
+    "ko": "항목 삭제",
+    "en": "Remove item",
+    "ja": "項目を削除",
+    "zh": "删除条目",
+    "ru": "Удалить пункт",
+    "fr": "Supprimer l’élément",
+    "de": "Eintrag entfernen"
+  }
+}

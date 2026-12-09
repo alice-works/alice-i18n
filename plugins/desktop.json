@@ -1,0 +1,632 @@
+{
+  "plugin.desktop.name": {
+    "ko": "데스크톱 앱",
+    "en": "Desktop app",
+    "ja": "デスクトップアプリ",
+    "zh": "桌面应用",
+    "ru": "Настольное приложение",
+    "fr": "Application de bureau",
+    "de": "Desktop-App"
+  },
+  "desktop.permission.manage": {
+    "ko": "등록 PC 관리",
+    "en": "Manage registered PCs",
+    "ja": "登録PCの管理",
+    "zh": "管理已登记电脑",
+    "ru": "Управление зарегистрированными ПК",
+    "fr": "Gérer les PC enregistrés",
+    "de": "Registrierte PCs verwalten"
+  },
+  "desktop.admin.menu": {
+    "ko": "등록 PC",
+    "en": "Registered PCs",
+    "ja": "登録PC",
+    "zh": "已登记电脑",
+    "ru": "Зарегистрированные ПК",
+    "fr": "PC enregistrés",
+    "de": "Registrierte PCs"
+  },
+  "desktop.admin.desc": {
+    "ko": "데스크톱 앱을 쓸 수 있는 PC를 관리합니다. 차단·IP 초기화·IP 검사 면제·검증 기록·업데이트 릴리스를 다룹니다.",
+    "en": "Manage the PCs allowed to use the desktop app: ban, IP reset, IP check exemption, verification logs and update releases.",
+    "ja": "デスクトップアプリを使えるPCを管理します。ブロック・IP初期化・IPチェック免除・検証記録・アップデートリリースを扱います。",
+    "zh": "管理可以使用桌面应用的电脑：封禁、重置 IP、免除 IP 检查、验证记录和更新版本。",
+    "ru": "Управление ПК, которым разрешено настольное приложение: блокировка, сброс IP, исключение из проверки IP, журнал проверок и выпуски обновлений.",
+    "fr": "Gérez les PC autorisés à utiliser l'application de bureau : blocage, réinitialisation d'IP, exemption de contrôle d'IP, journaux de vérification et versions de mise à jour.",
+    "de": "Verwalten Sie die PCs, die die Desktop-App nutzen dürfen: Sperren, IP-Zurücksetzung, Ausnahme von der IP-Prüfung, Prüfprotokolle und Update-Releases."
+  },
+  "desktop.admin.tab.devices": {
+    "ko": "기기",
+    "en": "Devices",
+    "ja": "機器",
+    "zh": "设备",
+    "ru": "Устройства",
+    "fr": "Appareils",
+    "de": "Geräte"
+  },
+  "desktop.admin.tab.logs": {
+    "ko": "검증 기록",
+    "en": "Verification log",
+    "ja": "検証記録",
+    "zh": "验证记录",
+    "ru": "Журнал проверок",
+    "fr": "Journal de vérification",
+    "de": "Prüfprotokoll"
+  },
+  "desktop.admin.tab.settings": {
+    "ko": "설정",
+    "en": "Settings",
+    "ja": "設定",
+    "zh": "设置",
+    "ru": "Настройки",
+    "fr": "Paramètres",
+    "de": "Einstellungen"
+  },
+  "desktop.admin.searchDevices": {
+    "ko": "기기 ID·이름·이메일 검색",
+    "en": "Search device ID, name or email",
+    "ja": "機器ID・名前・メールを検索",
+    "zh": "搜索设备 ID、名称或邮箱",
+    "ru": "Поиск по ID устройства, имени или email",
+    "fr": "Rechercher un ID d'appareil, un nom ou un e-mail",
+    "de": "Geräte-ID, Name oder E-Mail suchen"
+  },
+  "desktop.admin.exempt": {
+    "ko": "IP 면제",
+    "en": "IP exempt",
+    "ja": "IP免除",
+    "zh": "免 IP 检查",
+    "ru": "без проверки IP",
+    "fr": "IP exemptée",
+    "de": "IP-Ausnahme"
+  },
+  "desktop.admin.logsEmpty": {
+    "ko": "기록이 없습니다.",
+    "en": "No records.",
+    "ja": "記録がありません。",
+    "zh": "暂无记录。",
+    "ru": "Записей нет.",
+    "fr": "Aucun enregistrement.",
+    "de": "Keine Einträge."
+  },
+  "desktop.account.title": {
+    "ko": "등록 PC",
+    "en": "Registered PCs",
+    "ja": "登録PC",
+    "zh": "已登记电脑",
+    "ru": "Зарегистрированные ПК",
+    "fr": "PC enregistrés",
+    "de": "Registrierte PCs"
+  },
+  "desktop.account.subtitle": {
+    "ko": "데스크톱 앱을 쓸 PC를 등록합니다 ({count}/{limit})",
+    "en": "Register the PCs that may use the desktop app ({count}/{limit})",
+    "ja": "デスクトップアプリを使うPCを登録します（{count}/{limit}）",
+    "zh": "登记可以使用桌面应用的电脑（{count}/{limit}）",
+    "ru": "Зарегистрируйте ПК для настольного приложения ({count}/{limit})",
+    "fr": "Enregistrez les PC autorisés à utiliser l'application de bureau ({count}/{limit})",
+    "de": "Registrieren Sie die PCs für die Desktop-App ({count}/{limit})"
+  },
+  "desktop.account.empty": {
+    "ko": "등록된 PC가 없습니다.",
+    "en": "No registered PCs.",
+    "ja": "登録されたPCはありません。",
+    "zh": "没有已登记的电脑。",
+    "ru": "Нет зарегистрированных ПК.",
+    "fr": "Aucun PC enregistré.",
+    "de": "Keine registrierten PCs."
+  },
+  "desktop.account.loadFailed": {
+    "ko": "PC 목록을 불러오지 못했습니다.",
+    "en": "Could not load your PCs.",
+    "ja": "PC一覧を読み込めませんでした。",
+    "zh": "无法加载电脑列表。",
+    "ru": "Не удалось загрузить список ПК.",
+    "fr": "Impossible de charger la liste des PC.",
+    "de": "PC-Liste konnte nicht geladen werden."
+  },
+  "desktop.account.lastSeen": {
+    "ko": "마지막 확인: {time}",
+    "en": "Last seen: {time}",
+    "ja": "最終確認: {time}",
+    "zh": "最近验证：{time}",
+    "ru": "Последняя проверка: {time}",
+    "fr": "Dernière vérification : {time}",
+    "de": "Zuletzt geprüft: {time}"
+  },
+  "desktop.account.never": {
+    "ko": "아직 실행 기록 없음",
+    "en": "Not used yet",
+    "ja": "まだ使用されていません",
+    "zh": "尚未使用",
+    "ru": "Ещё не использовался",
+    "fr": "Pas encore utilisé",
+    "de": "Noch nicht verwendet"
+  },
+  "desktop.field.hwId": {
+    "ko": "PC 앱에 표시된 기기 ID",
+    "en": "Device ID shown in the desktop app",
+    "ja": "PCアプリに表示された機器ID",
+    "zh": "桌面应用中显示的设备 ID",
+    "ru": "ID устройства из настольного приложения",
+    "fr": "ID d'appareil affiché dans l'application",
+    "de": "In der Desktop-App angezeigte Geräte-ID"
+  },
+  "desktop.field.label": {
+    "ko": "PC 이름",
+    "en": "PC name",
+    "ja": "PC名",
+    "zh": "电脑名称",
+    "ru": "Имя ПК",
+    "fr": "Nom du PC",
+    "de": "PC-Name"
+  },
+  "desktop.field.email": {
+    "ko": "사용자 이메일",
+    "en": "User email",
+    "ja": "ユーザーのメール",
+    "zh": "用户邮箱",
+    "ru": "Email пользователя",
+    "fr": "E-mail de l'utilisateur",
+    "de": "E-Mail des Benutzers"
+  },
+  "desktop.field.days": {
+    "ko": "보관 일수",
+    "en": "Days to keep",
+    "ja": "保管日数",
+    "zh": "保留天数",
+    "ru": "Дней хранения",
+    "fr": "Jours de conservation",
+    "de": "Aufbewahrungstage"
+  },
+  "desktop.field.maxDevices": {
+    "ko": "사용자당 PC 한도",
+    "en": "PC limit per user",
+    "ja": "ユーザーあたりのPC上限",
+    "zh": "每位用户的电脑上限",
+    "ru": "Лимит ПК на пользователя",
+    "fr": "Limite de PC par utilisateur",
+    "de": "PC-Limit pro Benutzer"
+  },
+  "desktop.field.apps": {
+    "ko": "앱 릴리스(JSON)",
+    "en": "App releases (JSON)",
+    "ja": "アプリのリリース（JSON）",
+    "zh": "应用版本（JSON）",
+    "ru": "Выпуски приложений (JSON)",
+    "fr": "Versions des applications (JSON)",
+    "de": "App-Releases (JSON)"
+  },
+  "desktop.field.appsHelp": {
+    "ko": "앱 이름 → { version, notes, platforms: { <target>-<arch>: { file, signature } } }. 파일은 R2의 <프로젝트>/desktop/<앱>/<버전>/<플랫폼>/ 에 올리고, signature에는 .sig 파일 내용을 넣습니다.",
+    "en": "App name → { version, notes, platforms: { <target>-<arch>: { file, signature } } }. Upload files to R2 under <project>/desktop/<app>/<version>/<platform>/ and paste the .sig file contents as signature.",
+    "ja": "アプリ名 → { version, notes, platforms: { <target>-<arch>: { file, signature } } }。ファイルはR2の <プロジェクト>/desktop/<アプリ>/<バージョン>/<プラットフォーム>/ に置き、signatureには.sigファイルの内容を入れます。",
+    "zh": "应用名 → { version, notes, platforms: { <target>-<arch>: { file, signature } } }。文件上传到 R2 的 <项目>/desktop/<应用>/<版本>/<平台>/ 下，signature 填写 .sig 文件内容。",
+    "ru": "Имя приложения → { version, notes, platforms: { <target>-<arch>: { file, signature } } }. Загрузите файлы в R2 по пути <проект>/desktop/<приложение>/<версия>/<платформа>/, в signature вставьте содержимое файла .sig.",
+    "fr": "Nom de l'app → { version, notes, platforms: { <target>-<arch>: { file, signature } } }. Déposez les fichiers sur R2 sous <projet>/desktop/<app>/<version>/<plateforme>/ et collez le contenu du fichier .sig dans signature.",
+    "de": "App-Name → { version, notes, platforms: { <target>-<arch>: { file, signature } } }. Dateien in R2 unter <Projekt>/desktop/<App>/<Version>/<Plattform>/ hochladen und den Inhalt der .sig-Datei als signature einfügen."
+  },
+  "desktop.col.label": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Имя",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "desktop.col.hwId": {
+    "ko": "기기 ID",
+    "en": "Device ID",
+    "ja": "機器ID",
+    "zh": "设备 ID",
+    "ru": "ID устройства",
+    "fr": "ID d'appareil",
+    "de": "Geräte-ID"
+  },
+  "desktop.col.user": {
+    "ko": "사용자",
+    "en": "User",
+    "ja": "ユーザー",
+    "zh": "用户",
+    "ru": "Пользователь",
+    "fr": "Utilisateur",
+    "de": "Benutzer"
+  },
+  "desktop.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "desktop.col.boundIp": {
+    "ko": "묶인 IP",
+    "en": "Bound IP",
+    "ja": "紐付けIP",
+    "zh": "绑定 IP",
+    "ru": "Привязанный IP",
+    "fr": "IP liée",
+    "de": "Gebundene IP"
+  },
+  "desktop.col.lastIp": {
+    "ko": "IP",
+    "en": "IP",
+    "ja": "IP",
+    "zh": "IP",
+    "ru": "IP",
+    "fr": "IP",
+    "de": "IP"
+  },
+  "desktop.col.version": {
+    "ko": "버전",
+    "en": "Version",
+    "ja": "バージョン",
+    "zh": "版本",
+    "ru": "Версия",
+    "fr": "Version",
+    "de": "Version"
+  },
+  "desktop.col.lastSeen": {
+    "ko": "마지막 확인",
+    "en": "Last seen",
+    "ja": "最終確認",
+    "zh": "最近验证",
+    "ru": "Последняя проверка",
+    "fr": "Dernière vérification",
+    "de": "Zuletzt geprüft"
+  },
+  "desktop.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "desktop.col.time": {
+    "ko": "시각",
+    "en": "Time",
+    "ja": "日時",
+    "zh": "时间",
+    "ru": "Время",
+    "fr": "Heure",
+    "de": "Zeit"
+  },
+  "desktop.col.type": {
+    "ko": "종류",
+    "en": "Type",
+    "ja": "種類",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "desktop.col.reason": {
+    "ko": "사유",
+    "en": "Reason",
+    "ja": "理由",
+    "zh": "原因",
+    "ru": "Причина",
+    "fr": "Motif",
+    "de": "Grund"
+  },
+  "desktop.status.active": {
+    "ko": "사용 중",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "正常",
+    "ru": "Активен",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "desktop.status.banned": {
+    "ko": "차단됨",
+    "en": "Banned",
+    "ja": "ブロック中",
+    "zh": "已封禁",
+    "ru": "Заблокирован",
+    "fr": "Bloqué",
+    "de": "Gesperrt"
+  },
+  "desktop.log.verify": {
+    "ko": "검증",
+    "en": "Verify",
+    "ja": "検証",
+    "zh": "验证",
+    "ru": "Проверка",
+    "fr": "Vérification",
+    "de": "Prüfung"
+  },
+  "desktop.log.reject": {
+    "ko": "거부",
+    "en": "Reject",
+    "ja": "拒否",
+    "zh": "拒绝",
+    "ru": "Отказ",
+    "fr": "Refus",
+    "de": "Abgelehnt"
+  },
+  "desktop.log.violation": {
+    "ko": "위반",
+    "en": "Violation",
+    "ja": "違反",
+    "zh": "违规",
+    "ru": "Нарушение",
+    "fr": "Violation",
+    "de": "Verstoß"
+  },
+  "desktop.action.add": {
+    "ko": "등록",
+    "en": "Add",
+    "ja": "登録",
+    "zh": "登记",
+    "ru": "Добавить",
+    "fr": "Ajouter",
+    "de": "Hinzufügen"
+  },
+  "desktop.action.register": {
+    "ko": "PC 등록",
+    "en": "Register PC",
+    "ja": "PCを登録",
+    "zh": "登记电脑",
+    "ru": "Зарегистрировать ПК",
+    "fr": "Enregistrer un PC",
+    "de": "PC registrieren"
+  },
+  "desktop.action.remove": {
+    "ko": "삭제",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Entfernen"
+  },
+  "desktop.action.rebind": {
+    "ko": "IP 갱신",
+    "en": "Update IP",
+    "ja": "IP更新",
+    "zh": "更新 IP",
+    "ru": "Обновить IP",
+    "fr": "Mettre à jour l'IP",
+    "de": "IP aktualisieren"
+  },
+  "desktop.action.ban": {
+    "ko": "차단",
+    "en": "Ban",
+    "ja": "ブロック",
+    "zh": "封禁",
+    "ru": "Заблокировать",
+    "fr": "Bloquer",
+    "de": "Sperren"
+  },
+  "desktop.action.unban": {
+    "ko": "차단 해제",
+    "en": "Unban",
+    "ja": "ブロック解除",
+    "zh": "解除封禁",
+    "ru": "Разблокировать",
+    "fr": "Débloquer",
+    "de": "Entsperren"
+  },
+  "desktop.action.ipReset": {
+    "ko": "IP 초기화",
+    "en": "Reset IP",
+    "ja": "IP初期化",
+    "zh": "重置 IP",
+    "ru": "Сбросить IP",
+    "fr": "Réinitialiser l'IP",
+    "de": "IP zurücksetzen"
+  },
+  "desktop.action.exempt": {
+    "ko": "IP 검사 면제 전환",
+    "en": "Toggle IP check exemption",
+    "ja": "IPチェック免除の切替",
+    "zh": "切换免除 IP 检查",
+    "ru": "Переключить исключение из проверки IP",
+    "fr": "Basculer l'exemption de contrôle d'IP",
+    "de": "Ausnahme von der IP-Prüfung umschalten"
+  },
+  "desktop.action.cleanup": {
+    "ko": "오래된 기록 삭제",
+    "en": "Delete old records",
+    "ja": "古い記録を削除",
+    "zh": "删除旧记录",
+    "ru": "Удалить старые записи",
+    "fr": "Supprimer les anciens enregistrements",
+    "de": "Alte Einträge löschen"
+  },
+  "desktop.action.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "desktop.action.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "desktop.confirm.remove": {
+    "ko": "{label} PC를 삭제할까요?",
+    "en": "Remove the PC {label}?",
+    "ja": "PC「{label}」を削除しますか？",
+    "zh": "要删除电脑 {label} 吗？",
+    "ru": "Удалить ПК {label}?",
+    "fr": "Supprimer le PC {label} ?",
+    "de": "PC {label} entfernen?"
+  },
+  "desktop.confirm.removeDesc": {
+    "ko": "삭제하면 이 PC에서 데스크톱 앱에 로그인할 수 없습니다.",
+    "en": "Once removed, the desktop app cannot sign in on this PC.",
+    "ja": "削除するとこのPCでデスクトップアプリにログインできません。",
+    "zh": "删除后，此电脑将无法登录桌面应用。",
+    "ru": "После удаления на этом ПК нельзя войти в настольное приложение.",
+    "fr": "Une fois supprimé, l'application de bureau ne pourra plus se connecter sur ce PC.",
+    "de": "Nach dem Entfernen kann sich die Desktop-App auf diesem PC nicht anmelden."
+  },
+  "desktop.confirm.ban": {
+    "ko": "{label} PC를 차단할까요?",
+    "en": "Ban the PC {label}?",
+    "ja": "PC「{label}」をブロックしますか？",
+    "zh": "要封禁电脑 {label} 吗？",
+    "ru": "Заблокировать ПК {label}?",
+    "fr": "Bloquer le PC {label} ?",
+    "de": "PC {label} sperren?"
+  },
+  "desktop.confirm.unban": {
+    "ko": "{label} PC의 차단을 해제할까요?",
+    "en": "Unban the PC {label}?",
+    "ja": "PC「{label}」のブロックを解除しますか？",
+    "zh": "要解除电脑 {label} 的封禁吗？",
+    "ru": "Разблокировать ПК {label}?",
+    "fr": "Débloquer le PC {label} ?",
+    "de": "Sperre für PC {label} aufheben?"
+  },
+  "desktop.confirm.cleanup": {
+    "ko": "{days}일보다 오래된 기록을 삭제할까요?",
+    "en": "Delete records older than {days} days?",
+    "ja": "{days}日より古い記録を削除しますか？",
+    "zh": "要删除早于 {days} 天的记录吗？",
+    "ru": "Удалить записи старше {days} дн.?",
+    "fr": "Supprimer les enregistrements de plus de {days} jours ?",
+    "de": "Einträge älter als {days} Tage löschen?"
+  },
+  "desktop.confirm.logDelete": {
+    "ko": "이 기록을 삭제할까요?",
+    "en": "Delete this record?",
+    "ja": "この記録を削除しますか？",
+    "zh": "要删除这条记录吗？",
+    "ru": "Удалить эту запись?",
+    "fr": "Supprimer cet enregistrement ?",
+    "de": "Diesen Eintrag löschen?"
+  },
+  "desktop.toast.added": {
+    "ko": "PC를 등록했습니다.",
+    "en": "PC registered.",
+    "ja": "PCを登録しました。",
+    "zh": "已登记电脑。",
+    "ru": "ПК зарегистрирован.",
+    "fr": "PC enregistré.",
+    "de": "PC registriert."
+  },
+  "desktop.toast.removed": {
+    "ko": "PC를 삭제했습니다.",
+    "en": "PC removed.",
+    "ja": "PCを削除しました。",
+    "zh": "已删除电脑。",
+    "ru": "ПК удалён.",
+    "fr": "PC supprimé.",
+    "de": "PC entfernt."
+  },
+  "desktop.toast.rebound": {
+    "ko": "다음 실행 때 새 IP로 묶입니다.",
+    "en": "The next launch will bind the new IP.",
+    "ja": "次回起動時に新しいIPで紐付けます。",
+    "zh": "下次启动时将绑定新的 IP。",
+    "ru": "Новый IP будет привязан при следующем запуске.",
+    "fr": "La nouvelle IP sera liée au prochain lancement.",
+    "de": "Beim nächsten Start wird die neue IP gebunden."
+  },
+  "desktop.toast.cleaned": {
+    "ko": "{count}건을 삭제했습니다.",
+    "en": "Deleted {count} records.",
+    "ja": "{count}件を削除しました。",
+    "zh": "已删除 {count} 条记录。",
+    "ru": "Удалено записей: {count}.",
+    "fr": "{count} enregistrements supprimés.",
+    "de": "{count} Einträge gelöscht."
+  },
+  "desktop.toast.logDeleted": {
+    "ko": "기록을 삭제했습니다.",
+    "en": "Record deleted.",
+    "ja": "記録を削除しました。",
+    "zh": "已删除记录。",
+    "ru": "Запись удалена.",
+    "fr": "Enregistrement supprimé.",
+    "de": "Eintrag gelöscht."
+  },
+  "desktop.toast.saved": {
+    "ko": "저장했습니다.",
+    "en": "Saved.",
+    "ja": "保存しました。",
+    "zh": "已保存。",
+    "ru": "Сохранено.",
+    "fr": "Enregistré.",
+    "de": "Gespeichert."
+  },
+  "desktop.error.limit": {
+    "ko": "PC 등록 한도에 도달했습니다.",
+    "en": "You have reached the PC limit.",
+    "ja": "PCの登録上限に達しました。",
+    "zh": "已达到电脑登记上限。",
+    "ru": "Достигнут лимит ПК.",
+    "fr": "Vous avez atteint la limite de PC.",
+    "de": "Das PC-Limit ist erreicht."
+  },
+  "desktop.error.taken": {
+    "ko": "이미 등록된 PC입니다. 관리자에게 문의하세요.",
+    "en": "This PC is already registered. Contact an administrator.",
+    "ja": "このPCは既に登録されています。管理者にお問い合わせください。",
+    "zh": "此电脑已被登记，请联系管理员。",
+    "ru": "Этот ПК уже зарегистрирован. Обратитесь к администратору.",
+    "fr": "Ce PC est déjà enregistré. Contactez un administrateur.",
+    "de": "Dieser PC ist bereits registriert. Wenden Sie sich an einen Administrator."
+  },
+  "desktop.error.invalid": {
+    "ko": "입력 형식이 올바르지 않습니다.",
+    "en": "The input is not valid.",
+    "ja": "入力形式が正しくありません。",
+    "zh": "输入格式不正确。",
+    "ru": "Неверный формат ввода.",
+    "fr": "La saisie n'est pas valide.",
+    "de": "Die Eingabe ist ungültig."
+  },
+  "desktop.error.banned": {
+    "ko": "차단된 PC는 삭제할 수 없습니다.",
+    "en": "A banned PC cannot be removed.",
+    "ja": "ブロックされたPCは削除できません。",
+    "zh": "被封禁的电脑无法删除。",
+    "ru": "Заблокированный ПК нельзя удалить.",
+    "fr": "Un PC bloqué ne peut pas être supprimé.",
+    "de": "Ein gesperrter PC kann nicht entfernt werden."
+  },
+  "desktop.error.userNotFound": {
+    "ko": "이 이메일의 사용자가 없습니다.",
+    "en": "No user has this email.",
+    "ja": "このメールのユーザーはいません。",
+    "zh": "没有使用此邮箱的用户。",
+    "ru": "Пользователь с таким email не найден.",
+    "fr": "Aucun utilisateur n'a cet e-mail.",
+    "de": "Kein Benutzer mit dieser E-Mail."
+  },
+  "desktop.error.json": {
+    "ko": "JSON 형식이 올바르지 않습니다.",
+    "en": "The JSON is not valid.",
+    "ja": "JSONの形式が正しくありません。",
+    "zh": "JSON 格式不正确。",
+    "ru": "Неверный формат JSON.",
+    "fr": "Le JSON n'est pas valide.",
+    "de": "Das JSON ist ungültig."
+  },
+  "desktop.error.failed": {
+    "ko": "요청을 처리하지 못했습니다.",
+    "en": "The request failed.",
+    "ja": "リクエストを処理できませんでした。",
+    "zh": "请求处理失败。",
+    "ru": "Не удалось выполнить запрос.",
+    "fr": "La requête a échoué.",
+    "de": "Die Anfrage ist fehlgeschlagen."
+  }
+}

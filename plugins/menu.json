@@ -1,0 +1,848 @@
+{
+  "menu.page.title": {
+    "ko": "메뉴 관리",
+    "en": "Menu management",
+    "ja": "メニュー管理",
+    "zh": "菜单管理",
+    "ru": "Управление меню",
+    "fr": "Gestion des menus",
+    "de": "Menüverwaltung"
+  },
+  "menu.page.desc": {
+    "ko": "그룹·상위(레일)·하위(패널) 계층 구조의 사이드바 메뉴를 관리합니다.",
+    "en": "Manage sidebar menus in a group / top-level (rail) / sub (panel) hierarchy.",
+    "ja": "グループ・上位（レール）・下位（パネル）の階層構造でサイドバーメニューを管理します。",
+    "zh": "以分组·上级（导轨）·下级（面板）的层级结构管理侧边栏菜单。",
+    "ru": "Управление меню боковой панели в иерархии: группа / верхний уровень (рейл) / подменю (панель).",
+    "fr": "Gérez les menus de la barre latérale dans une hiérarchie groupe / niveau supérieur (rail) / sous-menu (panneau).",
+    "de": "Verwalten Sie die Seitenleistenmenüs in einer Hierarchie aus Gruppe / oberster Ebene (Rail) / Untermenü (Panel)."
+  },
+  "menu.search.placeholder": {
+    "ko": "메뉴 검색...",
+    "en": "Search menus...",
+    "ja": "メニューを検索...",
+    "zh": "搜索菜单...",
+    "ru": "Поиск меню...",
+    "fr": "Rechercher des menus...",
+    "de": "Menüs suchen..."
+  },
+  "menu.filter.all": {
+    "ko": "전체 유형",
+    "en": "All types",
+    "ja": "すべての種類",
+    "zh": "全部类型",
+    "ru": "Все типы",
+    "fr": "Tous les types",
+    "de": "Alle Typen"
+  },
+  "menu.filter.root": {
+    "ko": "상위 (레일)",
+    "en": "Top-level (rail)",
+    "ja": "上位（レール）",
+    "zh": "上级（导轨）",
+    "ru": "Верхний уровень (рейл)",
+    "fr": "Niveau supérieur (rail)",
+    "de": "Oberste Ebene (Rail)"
+  },
+  "menu.filter.child": {
+    "ko": "하위 (패널)",
+    "en": "Sub (panel)",
+    "ja": "下位（パネル）",
+    "zh": "下级（面板）",
+    "ru": "Подменю (панель)",
+    "fr": "Sous-menu (panneau)",
+    "de": "Untermenü (Panel)"
+  },
+  "menu.filter.topLevel": {
+    "ko": "최상위",
+    "en": "Top only",
+    "ja": "最上位",
+    "zh": "仅顶级",
+    "ru": "Только верхние",
+    "fr": "Racine seulement",
+    "de": "Nur oberste"
+  },
+  "menu.tree.expandAll": {
+    "ko": "전체 펼치기",
+    "en": "Expand all",
+    "ja": "すべて展開",
+    "zh": "全部展开",
+    "ru": "Развернуть все",
+    "fr": "Tout déplier",
+    "de": "Alle ausklappen"
+  },
+  "menu.tree.collapseAll": {
+    "ko": "전체 접기",
+    "en": "Collapse all",
+    "ja": "すべて折りたたむ",
+    "zh": "全部折叠",
+    "ru": "Свернуть все",
+    "fr": "Tout replier",
+    "de": "Alle einklappen"
+  },
+  "menu.tree.addRoot": {
+    "ko": "상위 메뉴 추가",
+    "en": "Add top-level menu",
+    "ja": "上位メニューを追加",
+    "zh": "添加上级菜单",
+    "ru": "Добавить меню верхнего уровня",
+    "fr": "Ajouter un menu de niveau supérieur",
+    "de": "Menü der obersten Ebene hinzufügen"
+  },
+  "menu.tree.empty": {
+    "ko": "메뉴가 없습니다",
+    "en": "No menus",
+    "ja": "メニューがありません",
+    "zh": "暂无菜单",
+    "ru": "Нет меню",
+    "fr": "Aucun menu",
+    "de": "Keine Menüs"
+  },
+  "menu.detail.selectPrompt": {
+    "ko": "왼쪽 트리에서 메뉴를 선택하세요",
+    "en": "Select a menu from the tree on the left",
+    "ja": "左のツリーからメニューを選択してください",
+    "zh": "请从左侧树中选择一个菜单",
+    "ru": "Выберите меню в дереве слева",
+    "fr": "Sélectionnez un menu dans l'arborescence à gauche",
+    "de": "Wählen Sie ein Menü aus der Baumstruktur links"
+  },
+  "menu.action.edit": {
+    "ko": "수정",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Редактировать",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "menu.action.remove": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "menu.action.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "menu.action.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "menu.info.type": {
+    "ko": "유형",
+    "en": "Type",
+    "ja": "種類",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "menu.info.group": {
+    "ko": "그룹",
+    "en": "Group",
+    "ja": "グループ",
+    "zh": "分组",
+    "ru": "Группа",
+    "fr": "Groupe",
+    "de": "Gruppe"
+  },
+  "menu.info.link": {
+    "ko": "링크",
+    "en": "Link",
+    "ja": "リンク",
+    "zh": "链接",
+    "ru": "Ссылка",
+    "fr": "Lien",
+    "de": "Link"
+  },
+  "menu.info.target": {
+    "ko": "동작",
+    "en": "Behavior",
+    "ja": "動作",
+    "zh": "行为",
+    "ru": "Поведение",
+    "fr": "Comportement",
+    "de": "Verhalten"
+  },
+  "menu.target.SELF": {
+    "ko": "페이지 이동",
+    "en": "Same tab",
+    "ja": "同じタブ",
+    "zh": "当前标签页",
+    "ru": "Эта вкладка",
+    "fr": "Même onglet",
+    "de": "Gleicher Tab"
+  },
+  "menu.target.BLANK": {
+    "ko": "새 탭",
+    "en": "New tab",
+    "ja": "新しいタブ",
+    "zh": "新标签页",
+    "ru": "Новая вкладка",
+    "fr": "Nouvel onglet",
+    "de": "Neuer Tab"
+  },
+  "menu.target.POPUP": {
+    "ko": "팝업",
+    "en": "Popup",
+    "ja": "ポップアップ",
+    "zh": "弹出窗口",
+    "ru": "Всплывающее окно",
+    "fr": "Fenêtre contextuelle",
+    "de": "Popup"
+  },
+  "menu.info.icon": {
+    "ko": "아이콘",
+    "en": "Icon",
+    "ja": "アイコン",
+    "zh": "图标",
+    "ru": "Значок",
+    "fr": "Icône",
+    "de": "Symbol"
+  },
+  "menu.info.visibility": {
+    "ko": "노출",
+    "en": "Visibility",
+    "ja": "表示",
+    "zh": "可见性",
+    "ru": "Видимость",
+    "fr": "Visibilité",
+    "de": "Sichtbarkeit"
+  },
+  "menu.info.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "menu.info.children": {
+    "ko": "하위",
+    "en": "Children",
+    "ja": "下位",
+    "zh": "下级",
+    "ru": "Подменю",
+    "fr": "Sous-menus",
+    "de": "Untermenüs"
+  },
+  "menu.info.source": {
+    "ko": "출처",
+    "en": "Source",
+    "ja": "出所",
+    "zh": "来源",
+    "ru": "Источник",
+    "fr": "Source",
+    "de": "Quelle"
+  },
+  "menu.type.root": {
+    "ko": "상위 (레일)",
+    "en": "Top-level (rail)",
+    "ja": "上位（レール）",
+    "zh": "上级（导轨）",
+    "ru": "Верхний уровень (рейл)",
+    "fr": "Niveau supérieur (rail)",
+    "de": "Oberste Ebene (Rail)"
+  },
+  "menu.type.child": {
+    "ko": "하위 (패널)",
+    "en": "Sub (panel)",
+    "ja": "下位（パネル）",
+    "zh": "下级（面板）",
+    "ru": "Подменю (панель)",
+    "fr": "Sous-menu (panneau)",
+    "de": "Untermenü (Panel)"
+  },
+  "menu.icon.image": {
+    "ko": "이미지",
+    "en": "Image",
+    "ja": "画像",
+    "zh": "图片",
+    "ru": "Изображение",
+    "fr": "Image",
+    "de": "Bild"
+  },
+  "menu.icon.none": {
+    "ko": "없음",
+    "en": "None",
+    "ja": "なし",
+    "zh": "无",
+    "ru": "Нет",
+    "fr": "Aucun",
+    "de": "Keine"
+  },
+  "menu.icon.noneParen": {
+    "ko": "(없음)",
+    "en": "(none)",
+    "ja": "（なし）",
+    "zh": "（无）",
+    "ru": "(нет)",
+    "fr": "(aucun)",
+    "de": "(keine)"
+  },
+  "menu.icon.imageUpload": {
+    "ko": "이미지 업로드",
+    "en": "Image upload",
+    "ja": "画像アップロード",
+    "zh": "图片上传",
+    "ru": "Загрузка изображения",
+    "fr": "Téléverser une image",
+    "de": "Bild hochladen"
+  },
+  "menu.icon.searchPlaceholder": {
+    "ko": "아이콘 검색…",
+    "en": "Search icons…",
+    "ja": "アイコンを検索…",
+    "zh": "搜索图标…",
+    "ru": "Поиск значков…",
+    "fr": "Rechercher des icônes…",
+    "de": "Symbole suchen…"
+  },
+  "menu.icon.uploading": {
+    "ko": "업로드 중…",
+    "en": "Uploading…",
+    "ja": "アップロード中…",
+    "zh": "上传中…",
+    "ru": "Загрузка…",
+    "fr": "Téléversement…",
+    "de": "Wird hochgeladen…"
+  },
+  "menu.icon.clear": {
+    "ko": "제거",
+    "en": "Remove",
+    "ja": "削除",
+    "zh": "移除",
+    "ru": "Удалить",
+    "fr": "Retirer",
+    "de": "Entfernen"
+  },
+  "menu.icon.hint": {
+    "ko": "PNG·JPG·WebP, 최대 2MB. CDN에 업로드되어 URL이 저장됩니다.",
+    "en": "PNG, JPG, or WebP, up to 2MB. Uploaded to the CDN and the URL is saved.",
+    "ja": "PNG・JPG・WebP、最大2MB。CDNにアップロードされ、URLが保存されます。",
+    "zh": "PNG·JPG·WebP，最大 2MB。上传至 CDN 并保存 URL。",
+    "ru": "PNG, JPG или WebP, до 2 МБ. Загружается в CDN, сохраняется URL.",
+    "fr": "PNG, JPG ou WebP, jusqu'à 2 Mo. Téléversé sur le CDN, l'URL est enregistrée.",
+    "de": "PNG, JPG oder WebP, bis zu 2 MB. Wird ins CDN hochgeladen, die URL wird gespeichert."
+  },
+  "menu.role.public": {
+    "ko": "공개",
+    "en": "Public",
+    "ja": "公開",
+    "zh": "公开",
+    "ru": "Публичный",
+    "fr": "Public",
+    "de": "Öffentlich"
+  },
+  "menu.role.publicWithGuest": {
+    "ko": "공개 (게스트 포함)",
+    "en": "Public (incl. guests)",
+    "ja": "公開（ゲスト含む）",
+    "zh": "公开（含访客）",
+    "ru": "Публичный (включая гостей)",
+    "fr": "Public (invités inclus)",
+    "de": "Öffentlich (inkl. Gäste)"
+  },
+  "menu.role.guestOnly": {
+    "ko": "게스트 전용",
+    "en": "Guests only",
+    "ja": "ゲスト専用",
+    "zh": "仅访客",
+    "ru": "Только гости",
+    "fr": "Invités uniquement",
+    "de": "Nur Gäste"
+  },
+  "menu.role.grade": {
+    "ko": "등급: {roles}",
+    "en": "Grades: {roles}",
+    "ja": "等級：{roles}",
+    "zh": "等级：{roles}",
+    "ru": "Уровни: {roles}",
+    "fr": "Niveaux : {roles}",
+    "de": "Stufen: {roles}"
+  },
+  "menu.status.active": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "启用",
+    "ru": "Активно",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "menu.status.inactive": {
+    "ko": "비활성",
+    "en": "Inactive",
+    "ja": "無効",
+    "zh": "停用",
+    "ru": "Неактивно",
+    "fr": "Inactif",
+    "de": "Inaktiv"
+  },
+  "menu.status.activeHint": {
+    "ko": "활성 (사이드바에 표시)",
+    "en": "Active (shown in sidebar)",
+    "ja": "有効（サイドバーに表示）",
+    "zh": "启用（显示在侧边栏）",
+    "ru": "Активно (показывается в боковой панели)",
+    "fr": "Actif (affiché dans la barre latérale)",
+    "de": "Aktiv (in der Seitenleiste angezeigt)"
+  },
+  "menu.source.locked": {
+    "ko": "잠금",
+    "en": "Locked",
+    "ja": "ロック",
+    "zh": "锁定",
+    "ru": "Заблокировано",
+    "fr": "Verrouillé",
+    "de": "Gesperrt"
+  },
+  "menu.children.title": {
+    "ko": "하위 메뉴",
+    "en": "Sub-menus",
+    "ja": "下位メニュー",
+    "zh": "下级菜单",
+    "ru": "Подменю",
+    "fr": "Sous-menus",
+    "de": "Untermenüs"
+  },
+  "menu.children.add": {
+    "ko": "하위 추가",
+    "en": "Add sub-menu",
+    "ja": "下位を追加",
+    "zh": "添加下级",
+    "ru": "Добавить подменю",
+    "fr": "Ajouter un sous-menu",
+    "de": "Untermenü hinzufügen"
+  },
+  "menu.children.empty": {
+    "ko": "하위 메뉴가 없습니다.",
+    "en": "No sub-menus.",
+    "ja": "下位メニューがありません。",
+    "zh": "暂无下级菜单。",
+    "ru": "Подменю нет.",
+    "fr": "Aucun sous-menu.",
+    "de": "Keine Untermenüs."
+  },
+  "menu.col.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "menu.col.link": {
+    "ko": "링크",
+    "en": "Link",
+    "ja": "リンク",
+    "zh": "链接",
+    "ru": "Ссылка",
+    "fr": "Lien",
+    "de": "Link"
+  },
+  "menu.col.visibility": {
+    "ko": "노출",
+    "en": "Visibility",
+    "ja": "表示",
+    "zh": "可见性",
+    "ru": "Видимость",
+    "fr": "Visibilité",
+    "de": "Sichtbarkeit"
+  },
+  "menu.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "menu.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "menu.reorder.up": {
+    "ko": "위로",
+    "en": "Move up",
+    "ja": "上へ",
+    "zh": "上移",
+    "ru": "Вверх",
+    "fr": "Monter",
+    "de": "Nach oben"
+  },
+  "menu.reorder.down": {
+    "ko": "아래로",
+    "en": "Move down",
+    "ja": "下へ",
+    "zh": "下移",
+    "ru": "Вниз",
+    "fr": "Descendre",
+    "de": "Nach unten"
+  },
+  "menu.form.newRoot": {
+    "ko": "새 상위 메뉴",
+    "en": "New top-level menu",
+    "ja": "新しい上位メニュー",
+    "zh": "新建上级菜单",
+    "ru": "Новое меню верхнего уровня",
+    "fr": "Nouveau menu de niveau supérieur",
+    "de": "Neues Menü der obersten Ebene"
+  },
+  "menu.form.newChild": {
+    "ko": "새 하위 메뉴",
+    "en": "New sub-menu",
+    "ja": "新しい下位メニュー",
+    "zh": "新建下级菜单",
+    "ru": "Новое подменю",
+    "fr": "Nouveau sous-menu",
+    "de": "Neues Untermenü"
+  },
+  "menu.form.edit": {
+    "ko": "메뉴 수정",
+    "en": "Edit menu",
+    "ja": "メニューを編集",
+    "zh": "编辑菜单",
+    "ru": "Редактировать меню",
+    "fr": "Modifier le menu",
+    "de": "Menü bearbeiten"
+  },
+  "menu.field.name": {
+    "ko": "이름",
+    "en": "Name",
+    "ja": "名前",
+    "zh": "名称",
+    "ru": "Название",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "menu.field.namePlaceholder": {
+    "ko": "메뉴 이름",
+    "en": "Menu name",
+    "ja": "メニュー名",
+    "zh": "菜单名称",
+    "ru": "Название меню",
+    "fr": "Nom du menu",
+    "de": "Menüname"
+  },
+  "menu.field.link": {
+    "ko": "링크",
+    "en": "Link",
+    "ja": "リンク",
+    "zh": "链接",
+    "ru": "Ссылка",
+    "fr": "Lien",
+    "de": "Link"
+  },
+  "menu.field.linkPlaceholder": {
+    "ko": "/path 또는 https://...",
+    "en": "/path or https://...",
+    "ja": "/path または https://...",
+    "zh": "/path 或 https://...",
+    "ru": "/path или https://...",
+    "fr": "/path ou https://...",
+    "de": "/path oder https://..."
+  },
+  "menu.field.linkAction": {
+    "ko": "링크 동작",
+    "en": "Link behavior",
+    "ja": "リンク動作",
+    "zh": "链接行为",
+    "ru": "Поведение ссылки",
+    "fr": "Comportement du lien",
+    "de": "Link-Verhalten"
+  },
+  "menu.field.group": {
+    "ko": "그룹",
+    "en": "Group",
+    "ja": "グループ",
+    "zh": "分组",
+    "ru": "Группа",
+    "fr": "Groupe",
+    "de": "Gruppe"
+  },
+  "menu.field.groupPlaceholder": {
+    "ko": "그룹 이름",
+    "en": "Group name",
+    "ja": "グループ名",
+    "zh": "分组名称",
+    "ru": "Название группы",
+    "fr": "Nom du groupe",
+    "de": "Gruppenname"
+  },
+  "menu.field.icon": {
+    "ko": "아이콘",
+    "en": "Icon",
+    "ja": "アイコン",
+    "zh": "图标",
+    "ru": "Значок",
+    "fr": "Icône",
+    "de": "Symbol"
+  },
+  "menu.field.visibility": {
+    "ko": "노출",
+    "en": "Visibility",
+    "ja": "表示",
+    "zh": "可见性",
+    "ru": "Видимость",
+    "fr": "Visibilité",
+    "de": "Sichtbarkeit"
+  },
+  "menu.field.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "ステータス",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "menu.roleMode.public": {
+    "ko": "공개",
+    "en": "Public",
+    "ja": "公開",
+    "zh": "公开",
+    "ru": "Публичный",
+    "fr": "Public",
+    "de": "Öffentlich"
+  },
+  "menu.roleMode.guest": {
+    "ko": "게스트 전용",
+    "en": "Guests only",
+    "ja": "ゲスト専用",
+    "zh": "仅访客",
+    "ru": "Только гости",
+    "fr": "Invités uniquement",
+    "de": "Nur Gäste"
+  },
+  "menu.roleMode.grade": {
+    "ko": "등급 지정",
+    "en": "By grade",
+    "ja": "等級指定",
+    "zh": "指定等级",
+    "ru": "По уровню",
+    "fr": "Par niveau",
+    "de": "Nach Stufe"
+  },
+  "menu.roleMode.noGrades": {
+    "ko": "활성 등급이 없습니다.",
+    "en": "No active grades.",
+    "ja": "有効な等級がありません。",
+    "zh": "暂无启用的等级。",
+    "ru": "Нет активных уровней.",
+    "fr": "Aucun niveau actif.",
+    "de": "Keine aktiven Stufen."
+  },
+  "menu.visibility.guestAlso": {
+    "ko": "게스트(비로그인)에게도 노출",
+    "en": "Also show to guests (not logged in)",
+    "ja": "ゲスト（未ログイン）にも表示",
+    "zh": "同时向访客（未登录）显示",
+    "ru": "Показывать также гостям (без входа)",
+    "fr": "Afficher aussi aux invités (non connectés)",
+    "de": "Auch für Gäste (nicht angemeldet) anzeigen"
+  },
+  "menu.confirm.discard": {
+    "ko": "저장하지 않은 변경사항이 있습니다. 버릴까요?",
+    "en": "You have unsaved changes. Discard them?",
+    "ja": "保存されていない変更があります。破棄しますか？",
+    "zh": "有未保存的更改。要放弃吗？",
+    "ru": "Есть несохранённые изменения. Отменить их?",
+    "fr": "Vous avez des modifications non enregistrées. Les abandonner ?",
+    "de": "Es gibt nicht gespeicherte Änderungen. Verwerfen?"
+  },
+  "menu.confirm.remove": {
+    "ko": "\"{label}\" 메뉴를 삭제할까요?",
+    "en": "Delete the \"{label}\" menu?",
+    "ja": "「{label}」メニューを削除しますか？",
+    "zh": "要删除菜单“{label}”吗？",
+    "ru": "Удалить меню «{label}»?",
+    "fr": "Supprimer le menu « {label} » ?",
+    "de": "Menü \"{label}\" löschen?"
+  },
+  "menu.confirm.removeWithChildren": {
+    "ko": "\"{label}\" 메뉴와 하위 {n}개를 함께 삭제할까요?",
+    "en": "Delete the \"{label}\" menu and its {n} sub-menus?",
+    "ja": "「{label}」メニューと下位{n}件を一緒に削除しますか？",
+    "zh": "要一并删除菜单“{label}”及其 {n} 个下级菜单吗？",
+    "ru": "Удалить меню «{label}» вместе с {n} подменю?",
+    "fr": "Supprimer le menu « {label} » et ses {n} sous-menus ?",
+    "de": "Menü \"{label}\" zusammen mit seinen {n} Untermenüs löschen?"
+  },
+  "menu.toast.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "menu.upload.tooLarge": {
+    "ko": "파일 크기는 2MB를 초과할 수 없습니다.",
+    "en": "File size cannot exceed 2MB.",
+    "ja": "ファイルサイズは2MBを超えることはできません。",
+    "zh": "文件大小不能超过 2MB。",
+    "ru": "Размер файла не может превышать 2 МБ.",
+    "fr": "La taille du fichier ne peut pas dépasser 2 Mo.",
+    "de": "Die Dateigröße darf 2 MB nicht überschreiten."
+  },
+  "menu.upload.failed": {
+    "ko": "이미지 업로드에 실패했습니다.",
+    "en": "Failed to upload the image.",
+    "ja": "画像のアップロードに失敗しました。",
+    "zh": "图片上传失败。",
+    "ru": "Не удалось загрузить изображение.",
+    "fr": "Échec du téléversement de l'image.",
+    "de": "Bild-Upload fehlgeschlagen."
+  },
+  "menu.error.hrefTaken": {
+    "ko": "이미 사용 중인 링크입니다.",
+    "en": "This link is already in use.",
+    "ja": "すでに使用中のリンクです。",
+    "zh": "该链接已被使用。",
+    "ru": "Эта ссылка уже используется.",
+    "fr": "Ce lien est déjà utilisé.",
+    "de": "Dieser Link wird bereits verwendet."
+  },
+  "menu.error.self": {
+    "ko": "자기 자신을 상위로 지정할 수 없습니다.",
+    "en": "A menu cannot be set as its own parent.",
+    "ja": "自分自身を上位に指定することはできません。",
+    "zh": "不能将自身设为上级。",
+    "ru": "Меню не может быть собственным родителем.",
+    "fr": "Un menu ne peut pas être son propre parent.",
+    "de": "Ein Menü kann nicht sein eigenes übergeordnetes Menü sein."
+  },
+  "menu.error.parentNotRoot": {
+    "ko": "상위로 지정할 수 없는 항목입니다(하위 메뉴는 불가).",
+    "en": "This item cannot be set as a parent (sub-menus are not allowed).",
+    "ja": "上位に指定できない項目です（下位メニューは不可）。",
+    "zh": "该项无法设为上级（下级菜单不可）。",
+    "ru": "Этот элемент нельзя назначить родительским (подменю недопустимо).",
+    "fr": "Cet élément ne peut pas être défini comme parent (les sous-menus sont interdits).",
+    "de": "Dieses Element kann nicht als übergeordnet festgelegt werden (Untermenüs sind nicht zulässig)."
+  },
+  "menu.error.hasChildren": {
+    "ko": "하위가 있는 메뉴는 다른 메뉴의 하위로 옮길 수 없습니다.",
+    "en": "A menu that has children cannot be moved under another menu.",
+    "ja": "下位を持つメニューは他のメニューの下位に移動できません。",
+    "zh": "有下级的菜单不能移动到其他菜单下。",
+    "ru": "Меню с подменю нельзя переместить под другое меню.",
+    "fr": "Un menu ayant des sous-menus ne peut pas être déplacé sous un autre menu.",
+    "de": "Ein Menü mit Untermenüs kann nicht unter ein anderes Menü verschoben werden."
+  },
+  "menu.error.locked": {
+    "ko": "잠금/플러그인 메뉴는 수정할 수 없습니다.",
+    "en": "Locked or plugin menus cannot be edited.",
+    "ja": "ロック／プラグインメニューは編集できません。",
+    "zh": "锁定/插件菜单无法编辑。",
+    "ru": "Заблокированные меню и меню плагинов нельзя редактировать.",
+    "fr": "Les menus verrouillés ou de plugin ne peuvent pas être modifiés.",
+    "de": "Gesperrte oder Plugin-Menüs können nicht bearbeitet werden."
+  },
+  "menu.error.aclInvalid": {
+    "ko": "노출 설정 값이 올바르지 않습니다.",
+    "en": "Invalid visibility settings.",
+    "ja": "表示設定が不正です。",
+    "zh": "可见性设置无效。",
+    "ru": "Некорректные настройки видимости.",
+    "fr": "Paramètres de visibilité invalides.",
+    "de": "Ungültige Sichtbarkeitseinstellungen."
+  },
+  "menu.error.aclFailed": {
+    "ko": "노출 설정 저장에 실패했습니다.",
+    "en": "Failed to save visibility.",
+    "ja": "表示設定の保存に失敗しました。",
+    "zh": "保存可见性失败。",
+    "ru": "Не удалось сохранить видимость.",
+    "fr": "Échec de l'enregistrement de la visibilité.",
+    "de": "Sichtbarkeit speichern fehlgeschlagen."
+  },
+  "menu.action.editAcl": {
+    "ko": "노출 설정",
+    "en": "Visibility",
+    "ja": "表示設定",
+    "zh": "可见性",
+    "ru": "Видимость",
+    "fr": "Visibilité",
+    "de": "Sichtbarkeit"
+  },
+  "menu.form.editAcl": {
+    "ko": "메뉴 노출 설정",
+    "en": "Menu visibility",
+    "ja": "メニュー表示設定",
+    "zh": "菜单可见性",
+    "ru": "Видимость меню",
+    "fr": "Visibilité du menu",
+    "de": "Menü-Sichtbarkeit"
+  },
+  "menu.source.codegen": {
+    "ko": "플러그인 자동",
+    "en": "Plugin (auto)",
+    "ja": "プラグイン自動",
+    "zh": "插件自动",
+    "ru": "Плагин (авто)",
+    "fr": "Plugin (auto)",
+    "de": "Plugin (auto)"
+  },
+  "menu.acl.codegenHint": {
+    "ko": "플러그인 메뉴는 이름·링크·링크 동작을 코드가 관리합니다. 여기서는 아이콘·이미지와 게스트·등급 노출을 변경합니다.",
+    "en": "Plugin menus own name/link/target in code. Edit icon/image and guest/role visibility here.",
+    "ja": "プラグインメニューの名・リンク・動作はコード管理。アイコン/画像とゲスト/等級の表示を変更。",
+    "zh": "插件菜单的名称/链接/打开方式由代码管理。此处可改图标/图片与访客/等级可见性。",
+    "ru": "Имя/ссылка/target plugin-меню в коде. Здесь: иконка/изображение и видимость.",
+    "fr": "Nom/lien/cible du menu plugin dans le code. Ici : icône/image et visibilité.",
+    "de": "Name/Link/Ziel von Plugin-Menüs im Code. Hier: Icon/Bild und Sichtbarkeit."
+  },
+  "menu.acl.reset": {
+    "ko": "기본값 복원",
+    "en": "Reset defaults",
+    "ja": "既定に戻す",
+    "zh": "恢复默认",
+    "ru": "Сброс",
+    "fr": "Réinitialiser",
+    "de": "Zurücksetzen"
+  },
+  "menu.acl.resetConfirm": {
+    "ko": "플러그인 코드 기본 노출·아이콘으로 되돌릴까요?",
+    "en": "Restore plugin default visibility and icon?",
+    "ja": "プラグイン既定の表示・アイコンに戻しますか？",
+    "zh": "恢复插件默认可见性与图标？",
+    "ru": "Вернуть видимость и иконку плагина по умолчанию?",
+    "fr": "Rétablir la visibilité et l’icône par défaut du plugin ?",
+    "de": "Plugin-Standard-Sichtbarkeit und Icon wiederherstellen?"
+  },
+  "menu.permission.manage": {
+    "ko": "메뉴 관리",
+    "en": "Manage menus",
+    "ja": "メニューの管理",
+    "zh": "管理菜单",
+    "ru": "Управление меню",
+    "fr": "Gérer les menus",
+    "de": "Menüs verwalten"
+  }
+}

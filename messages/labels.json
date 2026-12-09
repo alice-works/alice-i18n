@@ -1,0 +1,398 @@
+{
+  "label.adminAction.CREATE": {
+    "ko": "생성",
+    "en": "Create",
+    "ja": "作成",
+    "zh": "创建",
+    "ru": "Создание",
+    "fr": "Création",
+    "de": "Erstellen"
+  },
+  "label.adminAction.UPDATE": {
+    "ko": "수정",
+    "en": "Update",
+    "ja": "更新",
+    "zh": "更新",
+    "ru": "Изменение",
+    "fr": "Modification",
+    "de": "Aktualisieren"
+  },
+  "label.adminAction.DELETE": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удаление",
+    "fr": "Suppression",
+    "de": "Löschen"
+  },
+  "label.adminAction.VIEW": {
+    "ko": "조회",
+    "en": "View",
+    "ja": "閲覧",
+    "zh": "查看",
+    "ru": "Просмотр",
+    "fr": "Consultation",
+    "de": "Ansehen"
+  },
+  "label.adminAction.EXPORT": {
+    "ko": "내보내기",
+    "en": "Export",
+    "ja": "エクスポート",
+    "zh": "导出",
+    "ru": "Экспорт",
+    "fr": "Exporter",
+    "de": "Exportieren"
+  },
+  "label.adminAction.LOGIN": {
+    "ko": "로그인",
+    "en": "Login",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Вход",
+    "fr": "Connexion",
+    "de": "Anmeldung"
+  },
+  "label.adminAction.LOGOUT": {
+    "ko": "로그아웃",
+    "en": "Logout",
+    "ja": "ログアウト",
+    "zh": "登出",
+    "ru": "Выход",
+    "fr": "Déconnexion",
+    "de": "Abmeldung"
+  },
+  "label.adminAction.PERMISSION_CHANGE": {
+    "ko": "권한 변경",
+    "en": "Permission change",
+    "ja": "権限変更",
+    "zh": "权限变更",
+    "ru": "Изменение прав",
+    "fr": "Changement de droits",
+    "de": "Berechtigungsänderung"
+  },
+  "label.adminAction.STATUS_CHANGE": {
+    "ko": "상태 변경",
+    "en": "Status change",
+    "ja": "ステータス変更",
+    "zh": "状态变更",
+    "ru": "Изменение статуса",
+    "fr": "Changement de statut",
+    "de": "Statusänderung"
+  },
+  "label.adminAction.SESSION_REVOKE": {
+    "ko": "세션 종료",
+    "en": "Session revoke",
+    "ja": "セッション終了",
+    "zh": "结束会话",
+    "ru": "Отзыв сессии",
+    "fr": "Révocation de session",
+    "de": "Sitzung beenden"
+  },
+  "label.adminAction.PAYMENT_CANCEL": {
+    "ko": "결제 취소",
+    "en": "Payment cancel",
+    "ja": "決済キャンセル",
+    "zh": "取消支付",
+    "ru": "Отмена платежа",
+    "fr": "Annulation du paiement",
+    "de": "Zahlung stornieren"
+  },
+  "label.adminAction.PAYMENT_VERIFY": {
+    "ko": "결제 확인",
+    "en": "Payment verify",
+    "ja": "決済確認",
+    "zh": "确认支付",
+    "ru": "Проверка платежа",
+    "fr": "Vérification du paiement",
+    "de": "Zahlung prüfen"
+  },
+  "label.authHistoryType.LOGIN": {
+    "ko": "로그인",
+    "en": "Login",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Вход",
+    "fr": "Connexion",
+    "de": "Anmeldung"
+  },
+  "label.authHistoryType.LOGOUT": {
+    "ko": "로그아웃",
+    "en": "Logout",
+    "ja": "ログアウト",
+    "zh": "登出",
+    "ru": "Выход",
+    "fr": "Déconnexion",
+    "de": "Abmeldung"
+  },
+  "label.authHistoryType.REFRESH": {
+    "ko": "갱신",
+    "en": "Refresh",
+    "ja": "更新",
+    "zh": "刷新",
+    "ru": "Обновление",
+    "fr": "Rafraîchissement",
+    "de": "Aktualisierung"
+  },
+  "label.authHistoryType.PASSWORD_RESET": {
+    "ko": "비밀번호 재설정",
+    "en": "Password reset",
+    "ja": "パスワード再設定",
+    "zh": "密码重置",
+    "ru": "Сброс пароля",
+    "fr": "Réinitialisation du mot de passe",
+    "de": "Passwort zurücksetzen"
+  },
+  "label.pointReason.ADMIN_GRANT": {
+    "ko": "관리자 지급",
+    "en": "Admin grant",
+    "ja": "管理者付与",
+    "zh": "管理员发放",
+    "ru": "Начисление админом",
+    "fr": "Attribution admin",
+    "de": "Admin-Gutschrift"
+  },
+  "label.pointReason.ADMIN_DEDUCT": {
+    "ko": "관리자 차감",
+    "en": "Admin deduct",
+    "ja": "管理者差引",
+    "zh": "管理员扣除",
+    "ru": "Списание админом",
+    "fr": "Déduction admin",
+    "de": "Admin-Abzug"
+  },
+  "label.pointReason.SIGNUP": {
+    "ko": "가입",
+    "en": "Signup",
+    "ja": "登録",
+    "zh": "注册",
+    "ru": "Регистрация",
+    "fr": "Inscription",
+    "de": "Registrierung"
+  },
+  "label.pointReason.EVENT": {
+    "ko": "이벤트",
+    "en": "Event",
+    "ja": "イベント",
+    "zh": "活动",
+    "ru": "Событие",
+    "fr": "Événement",
+    "de": "Event"
+  },
+  "label.pointReason.ETC": {
+    "ko": "기타",
+    "en": "Other",
+    "ja": "その他",
+    "zh": "其他",
+    "ru": "Прочее",
+    "fr": "Autre",
+    "de": "Sonstiges"
+  },
+  "label.pointReason.BOARD_POST_CREATE": {
+    "ko": "글 작성",
+    "en": "Post created",
+    "ja": "投稿作成",
+    "zh": "发帖",
+    "ru": "Создание поста",
+    "fr": "Publication créée",
+    "de": "Beitrag erstellt"
+  },
+  "label.pointReason.BOARD_COMMENT_CREATE": {
+    "ko": "댓글 작성",
+    "en": "Comment created",
+    "ja": "コメント作成",
+    "zh": "发表评论",
+    "ru": "Создание комментария",
+    "fr": "Commentaire créé",
+    "de": "Kommentar erstellt"
+  },
+  "label.pointReason.BOARD_COMMENT_DELETE": {
+    "ko": "댓글 삭제",
+    "en": "Comment deleted",
+    "ja": "コメント削除",
+    "zh": "删除评论",
+    "ru": "Удаление комментария",
+    "fr": "Commentaire supprimé",
+    "de": "Kommentar gelöscht"
+  },
+  "label.pointReason.BOARD_POST_DELETE": {
+    "ko": "게시글 삭제",
+    "en": "Post deleted",
+    "ja": "投稿削除",
+    "zh": "删除帖子",
+    "ru": "Удаление записи",
+    "fr": "Publication supprimée",
+    "de": "Beitrag gelöscht"
+  },
+  "label.pointReason.BOARD_POST_READ": {
+    "ko": "게시글 열람",
+    "en": "Post viewed",
+    "ja": "投稿閲覧",
+    "zh": "查看帖子",
+    "ru": "Просмотр записи",
+    "fr": "Publication consultée",
+    "de": "Beitrag gelesen"
+  },
+  "label.pointReason.DM_SEND": {
+    "ko": "비맞팔 DM 전송",
+    "en": "Non-mutual DM sent",
+    "ja": "相互フォロー外DM送信",
+    "zh": "非互关私信发送",
+    "ru": "Отправка DM без взаимной подписки",
+    "fr": "DM hors abonnement mutuel",
+    "de": "DM ohne gegenseitiges Folgen"
+  },
+  "label.jobStatus.PENDING": {
+    "ko": "대기",
+    "en": "Pending",
+    "ja": "待機",
+    "zh": "等待",
+    "ru": "Ожидание",
+    "fr": "En attente",
+    "de": "Ausstehend"
+  },
+  "label.jobStatus.RUNNING": {
+    "ko": "실행 중",
+    "en": "Running",
+    "ja": "実行中",
+    "zh": "运行中",
+    "ru": "Выполняется",
+    "fr": "En cours",
+    "de": "Läuft"
+  },
+  "label.jobStatus.DONE": {
+    "ko": "완료",
+    "en": "Done",
+    "ja": "完了",
+    "zh": "完成",
+    "ru": "Готово",
+    "fr": "Terminé",
+    "de": "Fertig"
+  },
+  "label.jobStatus.FAILED": {
+    "ko": "실패",
+    "en": "Failed",
+    "ja": "失敗",
+    "zh": "失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "label.jobStatus.RETRYING": {
+    "ko": "재시도",
+    "en": "Retrying",
+    "ja": "再試行",
+    "zh": "重试",
+    "ru": "Повтор",
+    "fr": "Nouvelle tentative",
+    "de": "Wiederholung"
+  },
+  "label.jobStatus.CANCELLED": {
+    "ko": "취소",
+    "en": "Cancelled",
+    "ja": "キャンセル",
+    "zh": "已取消",
+    "ru": "Отменено",
+    "fr": "Annulé",
+    "de": "Abgebrochen"
+  },
+  "label.jobStatus.SKIPPED": {
+    "ko": "건너뜀",
+    "en": "Skipped",
+    "ja": "スキップ",
+    "zh": "已跳过",
+    "ru": "Пропущено",
+    "fr": "Ignoré",
+    "de": "Übersprungen"
+  },
+  "label.jobStatus.UNKNOWN": {
+    "ko": "결과 미확인",
+    "en": "Unknown",
+    "ja": "結果不明",
+    "zh": "结果未知",
+    "ru": "Неизвестно",
+    "fr": "Inconnu",
+    "de": "Unbekannt"
+  },
+  "label.memberStatus.ACTIVE": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "有効",
+    "zh": "已激活",
+    "ru": "Активен",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "label.memberStatus.INACTIVE": {
+    "ko": "비활성",
+    "en": "Inactive",
+    "ja": "無効",
+    "zh": "未激活",
+    "ru": "Неактивен",
+    "fr": "Inactif",
+    "de": "Inaktiv"
+  },
+  "label.memberStatus.BANNED": {
+    "ko": "정지",
+    "en": "Banned",
+    "ja": "停止",
+    "zh": "已封禁",
+    "ru": "Заблокирован",
+    "fr": "Banni",
+    "de": "Gesperrt"
+  },
+  "label.memberStatus.DELETED": {
+    "ko": "삭제",
+    "en": "Deleted",
+    "ja": "削除",
+    "zh": "已删除",
+    "ru": "Удалён",
+    "fr": "Supprimé",
+    "de": "Gelöscht"
+  },
+  "label.provider.GOOGLE": {
+    "ko": "구글",
+    "en": "Google",
+    "ja": "Google",
+    "zh": "谷歌",
+    "ru": "Google",
+    "fr": "Google",
+    "de": "Google"
+  },
+  "label.provider.KAKAO": {
+    "ko": "카카오",
+    "en": "Kakao",
+    "ja": "カカオ",
+    "zh": "Kakao",
+    "ru": "Kakao",
+    "fr": "Kakao",
+    "de": "Kakao"
+  },
+  "label.provider.NAVER": {
+    "ko": "네이버",
+    "en": "Naver",
+    "ja": "Naver",
+    "zh": "Naver",
+    "ru": "Naver",
+    "fr": "Naver",
+    "de": "Naver"
+  },
+  "label.provider.APPLE": {
+    "ko": "애플",
+    "en": "Apple",
+    "ja": "Apple",
+    "zh": "苹果",
+    "ru": "Apple",
+    "fr": "Apple",
+    "de": "Apple"
+  },
+  "common.processing": {
+    "ko": "처리 중",
+    "en": "Processing",
+    "ja": "処理中",
+    "zh": "处理中",
+    "ru": "Обработка",
+    "fr": "Traitement",
+    "de": "Verarbeitung"
+  }
+}

@@ -1,0 +1,2369 @@
+{
+  "plugin.chat.name": {
+    "ko": "상담",
+    "en": "Chat",
+    "ja": "チャット",
+    "zh": "咨询",
+    "ru": "Чат",
+    "fr": "Chat",
+    "de": "Chat"
+  },
+  "chat.admin.menu.group": {
+    "ko": "상담",
+    "en": "Support",
+    "ja": "相談",
+    "zh": "咨询",
+    "ru": "Поддержка",
+    "fr": "Support",
+    "de": "Support"
+  },
+  "chat.admin.menu.inbox": {
+    "ko": "상담 인박스",
+    "en": "Inbox",
+    "ja": "受信箱",
+    "zh": "收件箱",
+    "ru": "Входящие",
+    "fr": "Boîte de réception",
+    "de": "Posteingang"
+  },
+  "chat.admin.menu.operations": {
+    "ko": "실시간 운영",
+    "en": "Realtime operations",
+    "ja": "リアルタイム運用",
+    "zh": "实时运营",
+    "ru": "Операции реального времени",
+    "fr": "Opérations temps réel",
+    "de": "Echtzeitbetrieb"
+  },
+  "chat.admin.operations.title": {
+    "ko": "기능 스위치",
+    "en": "Feature switches",
+    "ja": "機能スイッチ",
+    "zh": "功能开关",
+    "ru": "Переключатели функций",
+    "fr": "Commutateurs de fonctions",
+    "de": "Funktionsschalter"
+  },
+  "chat.admin.operations.description": {
+    "ko": "API·구독·발행에 함께 적용됩니다.",
+    "en": "Applied to API, subscriptions, and publishing.",
+    "ja": "API・購読・配信に同時に適用されます。",
+    "zh": "同时应用于 API、订阅和发布。",
+    "ru": "Применяется к API, подпискам и публикации.",
+    "fr": "Appliqué à l’API, aux abonnements et à la publication.",
+    "de": "Gilt für API, Abonnements und Veröffentlichung."
+  },
+  "chat.admin.operations.save": {
+    "ko": "설정 저장",
+    "en": "Save settings",
+    "ja": "設定を保存",
+    "zh": "保存设置",
+    "ru": "Сохранить настройки",
+    "fr": "Enregistrer les paramètres",
+    "de": "Einstellungen speichern"
+  },
+  "chat.admin.operations.saved": {
+    "ko": "채팅 운영 설정을 저장했습니다.",
+    "en": "Chat operations settings saved.",
+    "ja": "チャット運用設定を保存しました。",
+    "zh": "聊天运营设置已保存。",
+    "ru": "Настройки чата сохранены.",
+    "fr": "Paramètres d’exploitation du chat enregistrés.",
+    "de": "Chat-Betriebseinstellungen gespeichert."
+  },
+  "chat.admin.operations.saveFailed": {
+    "ko": "채팅 운영 설정을 저장하지 못했습니다.",
+    "en": "Could not save chat operations settings.",
+    "ja": "チャット運用設定を保存できませんでした。",
+    "zh": "无法保存聊天运营设置。",
+    "ru": "Не удалось сохранить настройки чата.",
+    "fr": "Impossible d’enregistrer les paramètres du chat.",
+    "de": "Chat-Betriebseinstellungen konnten nicht gespeichert werden."
+  },
+  "chat.admin.operations.ops.support": {
+    "ko": "상담(Support)",
+    "en": "Support chat",
+    "ja": "サポート相談",
+    "zh": "客服咨询",
+    "ru": "Поддержка",
+    "fr": "Support",
+    "de": "Support-Chat"
+  },
+  "chat.admin.operations.ops.dm": {
+    "ko": "1:1 DM",
+    "en": "Direct messages",
+    "ja": "ダイレクトメッセージ",
+    "zh": "私信 DM",
+    "ru": "Личные сообщения",
+    "fr": "Messages privés",
+    "de": "Direktnachrichten"
+  },
+  "chat.admin.operations.ops.group": {
+    "ko": "그룹 채팅",
+    "en": "Group chat",
+    "ja": "グループチャット",
+    "zh": "群聊",
+    "ru": "Групповой чат",
+    "fr": "Chat de groupe",
+    "de": "Gruppenchat"
+  },
+  "chat.admin.operations.ops.global": {
+    "ko": "전체 채팅",
+    "en": "Global chat",
+    "ja": "全体チャット",
+    "zh": "全局聊天",
+    "ru": "Глобальный чат",
+    "fr": "Chat global",
+    "de": "Globaler Chat"
+  },
+  "chat.admin.operations.ops.club": {
+    "ko": "클럽 채팅",
+    "en": "Club chat",
+    "ja": "クラブチャット",
+    "zh": "俱乐部聊天",
+    "ru": "Чат клуба",
+    "fr": "Chat de club",
+    "de": "Club-Chat"
+  },
+  "chat.admin.operations.ops.adminNotify": {
+    "ko": "관리자 알림",
+    "en": "Admin notifications",
+    "ja": "管理者通知",
+    "zh": "管理员通知",
+    "ru": "Уведомления админа",
+    "fr": "Notifications admin",
+    "de": "Admin-Benachrichtigungen"
+  },
+  "chat.admin.operations.ops.push": {
+    "ko": "Web Push",
+    "en": "Web Push",
+    "ja": "Web Push",
+    "zh": "Web Push",
+    "ru": "Web Push",
+    "fr": "Web Push",
+    "de": "Web Push"
+  },
+  "chat.admin.operations.ops.contentPublish": {
+    "ko": "실시간 발행",
+    "en": "Realtime publish",
+    "ja": "リアルタイム配信",
+    "zh": "实时发布",
+    "ru": "Публикация в реальном времени",
+    "fr": "Publication temps réel",
+    "de": "Echtzeit-Publish"
+  },
+  "chat.admin.metrics.refresh": {
+    "ko": "{n}초마다 갱신",
+    "en": "Refresh every {n}s",
+    "ja": "{n}秒ごとに更新",
+    "zh": "每 {n} 秒刷新",
+    "ru": "Обновление каждые {n} с",
+    "fr": "Actualisation toutes les {n} s",
+    "de": "Alle {n}s aktualisieren"
+  },
+  "chat.admin.metrics.title": {
+    "ko": "전송 큐 상태",
+    "en": "Delivery queue status",
+    "ja": "配信キュー状態",
+    "zh": "投递队列状态",
+    "ru": "Состояние очереди",
+    "fr": "État de la file",
+    "de": "Zustellwarteschlangen-Status"
+  },
+  "chat.admin.metrics.pending": {
+    "ko": "대기",
+    "en": "Pending",
+    "ja": "待機中",
+    "zh": "待处理",
+    "ru": "В ожидании",
+    "fr": "En attente",
+    "de": "Ausstehend"
+  },
+  "chat.admin.metrics.suppressed": {
+    "ko": "억제",
+    "en": "Suppressed",
+    "ja": "抑制",
+    "zh": "已抑制",
+    "ru": "Подавлено",
+    "fr": "Supprimé",
+    "de": "Unterdrückt"
+  },
+  "chat.admin.metrics.deadLetter": {
+    "ko": "Dead letter",
+    "en": "Dead letter",
+    "ja": "Dead letter",
+    "zh": "死信",
+    "ru": "Dead letter",
+    "fr": "Dead letter",
+    "de": "Dead Letter"
+  },
+  "chat.admin.metrics.oldest": {
+    "ko": "가장 오래된 대기 시간",
+    "en": "Oldest pending age",
+    "ja": "最古の待機時間",
+    "zh": "最早待处理时长",
+    "ru": "Возраст самого старого ожидания",
+    "fr": "Âge de la plus ancienne attente",
+    "de": "Alter des ältesten Eintrags"
+  },
+  "chat.admin.metrics.publishP95": {
+    "ko": "발행 p95 (프로세스)",
+    "en": "Publish p95 (process)",
+    "ja": "配信 p95（プロセス）",
+    "zh": "发布 p95（进程）",
+    "ru": "p95 публикации (процесс)",
+    "fr": "Publication p95 (processus)",
+    "de": "Publish-p95 (Prozess)"
+  },
+  "chat.admin.metrics.publishFailed": {
+    "ko": "발행 실패",
+    "en": "Publish failures",
+    "ja": "配信失敗",
+    "zh": "发布失败",
+    "ru": "Ошибки публикации",
+    "fr": "Échecs de publication",
+    "de": "Publish-Fehler"
+  },
+  "chat.admin.metrics.subscribeDenied": {
+    "ko": "구독 거절",
+    "en": "Subscription denied",
+    "ja": "購読拒否",
+    "zh": "订阅拒绝",
+    "ru": "Отказы подписки",
+    "fr": "Abonnements refusés",
+    "de": "Abgelehnte Abonnements"
+  },
+  "chat.admin.metrics.subscribeErrors": {
+    "ko": "구독 검사 오류",
+    "en": "Subscription check errors",
+    "ja": "購読検査エラー",
+    "zh": "订阅检查错误",
+    "ru": "Ошибки проверки подписки",
+    "fr": "Erreurs de contrôle d’abonnement",
+    "de": "Abonnement-Prüffehler"
+  },
+  "chat.admin.metrics.pushSent": {
+    "ko": "Push 성공",
+    "en": "Push sent",
+    "ja": "Push 成功",
+    "zh": "Push 成功",
+    "ru": "Push отправлено",
+    "fr": "Push envoyés",
+    "de": "Push gesendet"
+  },
+  "chat.admin.metrics.pushFailed": {
+    "ko": "Push 실패",
+    "en": "Push failures",
+    "ja": "Push 失敗",
+    "zh": "Push 失败",
+    "ru": "Ошибки Push",
+    "fr": "Échecs Push",
+    "de": "Push-Fehler"
+  },
+  "chat.status.waiting": {
+    "ko": "대기",
+    "en": "Waiting",
+    "ja": "待機",
+    "zh": "等待",
+    "ru": "Ожидание",
+    "fr": "En attente",
+    "de": "Wartend"
+  },
+  "chat.status.active": {
+    "ko": "상담중",
+    "en": "Active",
+    "ja": "対応中",
+    "zh": "进行中",
+    "ru": "Активно",
+    "fr": "En cours",
+    "de": "Aktiv"
+  },
+  "chat.status.closed": {
+    "ko": "종료",
+    "en": "Closed",
+    "ja": "終了",
+    "zh": "已结束",
+    "ru": "Закрыто",
+    "fr": "Terminé",
+    "de": "Geschlossen"
+  },
+  "chat.admin.inbox.title": {
+    "ko": "상담 목록",
+    "en": "Conversations",
+    "ja": "相談一覧",
+    "zh": "会话列表",
+    "ru": "Диалоги",
+    "fr": "Conversations",
+    "de": "Unterhaltungen"
+  },
+  "chat.admin.inbox.empty": {
+    "ko": "상담이 없습니다",
+    "en": "No conversations",
+    "ja": "相談はありません",
+    "zh": "暂无会话",
+    "ru": "Нет диалогов",
+    "fr": "Aucune conversation",
+    "de": "Keine Unterhaltungen"
+  },
+  "chat.admin.inbox.guest": {
+    "ko": "게스트",
+    "en": "Guest",
+    "ja": "ゲスト",
+    "zh": "访客",
+    "ru": "Гость",
+    "fr": "Invité",
+    "de": "Gast"
+  },
+  "chat.admin.inbox.pick": {
+    "ko": "상담을 선택하세요",
+    "en": "Select a conversation",
+    "ja": "相談を選択してください",
+    "zh": "请选择一个会话",
+    "ru": "Выберите диалог",
+    "fr": "Sélectionnez une conversation",
+    "de": "Wählen Sie eine Unterhaltung"
+  },
+  "chat.admin.inbox.close": {
+    "ko": "종료",
+    "en": "Close",
+    "ja": "終了",
+    "zh": "结束",
+    "ru": "Закрыть",
+    "fr": "Fermer",
+    "de": "Schließen"
+  },
+  "chat.admin.inbox.reopen": {
+    "ko": "재개",
+    "en": "Reopen",
+    "ja": "再開",
+    "zh": "重新打开",
+    "ru": "Возобновить",
+    "fr": "Rouvrir",
+    "de": "Wieder öffnen"
+  },
+  "chat.admin.inbox.send": {
+    "ko": "전송",
+    "en": "Send",
+    "ja": "送信",
+    "zh": "发送",
+    "ru": "Отправить",
+    "fr": "Envoyer",
+    "de": "Senden"
+  },
+  "chat.admin.inbox.sendError": {
+    "ko": "전송에 실패했습니다",
+    "en": "Failed to send",
+    "ja": "送信に失敗しました",
+    "zh": "发送失败",
+    "ru": "Не удалось отправить",
+    "fr": "Échec de l'envoi",
+    "de": "Senden fehlgeschlagen"
+  },
+  "chat.admin.inbox.statusError": {
+    "ko": "상태 변경에 실패했습니다",
+    "en": "Failed to change status",
+    "ja": "ステータスの変更に失敗しました",
+    "zh": "状态更改失败",
+    "ru": "Не удалось изменить статус",
+    "fr": "Échec du changement de statut",
+    "de": "Statusänderung fehlgeschlagen"
+  },
+  "chat.admin.inbox.placeholder": {
+    "ko": "메시지를 입력하세요",
+    "en": "Type a message",
+    "ja": "メッセージを入力",
+    "zh": "输入消息",
+    "ru": "Введите сообщение",
+    "fr": "Écrire un message",
+    "de": "Nachricht eingeben"
+  },
+  "chat.admin.inbox.searchPh": {
+    "ko": "고객·메시지 검색",
+    "en": "Search name or message",
+    "ja": "顧客・メッセージ検索",
+    "zh": "搜索客户或消息",
+    "ru": "Поиск по имени или сообщению",
+    "fr": "Rechercher nom ou message",
+    "de": "Name oder Nachricht suchen"
+  },
+  "chat.admin.inbox.filterAll": {
+    "ko": "전체",
+    "en": "All",
+    "ja": "すべて",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tous",
+    "de": "Alle"
+  },
+  "chat.admin.inbox.filterUnread": {
+    "ko": "미읽음",
+    "en": "Unread",
+    "ja": "未読",
+    "zh": "未读",
+    "ru": "Непрочитанные",
+    "fr": "Non lus",
+    "de": "Ungelesen"
+  },
+  "chat.admin.inbox.noMatch": {
+    "ko": "검색 결과가 없습니다",
+    "en": "No matching conversations",
+    "ja": "一致する相談がありません",
+    "zh": "没有匹配的会话",
+    "ru": "Нет подходящих диалогов",
+    "fr": "Aucune conversation trouvée",
+    "de": "Keine passenden Unterhaltungen"
+  },
+  "chat.admin.inbox.pickHint": {
+    "ko": "왼쪽 목록에서 상담을 선택하면 대화가 여기에 표시됩니다",
+    "en": "Select a conversation from the list to view the thread",
+    "ja": "左の一覧から相談を選ぶとここに表示されます",
+    "zh": "从左侧列表选择会话后在此显示",
+    "ru": "Выберите диалог слева, чтобы открыть переписку",
+    "fr": "Sélectionnez une conversation à gauche pour afficher le fil",
+    "de": "Wählen Sie links eine Unterhaltung, um den Thread zu sehen"
+  },
+  "chat.admin.inbox.closedHint": {
+    "ko": "종료된 상담입니다. 재개 후 메시지를 보낼 수 있습니다",
+    "en": "This conversation is closed. Reopen to send messages",
+    "ja": "終了した相談です。再開すると送信できます",
+    "zh": "会话已结束。重新打开后可发送消息",
+    "ru": "Диалог закрыт. Возобновите, чтобы писать",
+    "fr": "Conversation terminée. Rouvrez pour envoyer des messages",
+    "de": "Unterhaltung beendet. Zum Senden wieder öffnen"
+  },
+  "chat.admin.inbox.back": {
+    "ko": "목록",
+    "en": "Back",
+    "ja": "一覧",
+    "zh": "返回列表",
+    "ru": "К списку",
+    "fr": "Liste",
+    "de": "Zurück"
+  },
+  "chat.admin.inbox.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Laden…"
+  },
+  "chat.admin.inbox.count": {
+    "ko": "{n}건",
+    "en": "{n}",
+    "ja": "{n}件",
+    "zh": "{n}条",
+    "ru": "{n}",
+    "fr": "{n}",
+    "de": "{n}"
+  },
+  "chat.admin.inbox.prev": {
+    "ko": "이전",
+    "en": "Previous",
+    "ja": "前へ",
+    "zh": "上一页",
+    "ru": "Назад",
+    "fr": "Précédent",
+    "de": "Zurück"
+  },
+  "chat.admin.inbox.next": {
+    "ko": "다음",
+    "en": "Next",
+    "ja": "次へ",
+    "zh": "下一页",
+    "ru": "Далее",
+    "fr": "Suivant",
+    "de": "Weiter"
+  },
+  "chat.admin.inbox.guestBadge": {
+    "ko": "게스트",
+    "en": "Guest",
+    "ja": "ゲスト",
+    "zh": "访客",
+    "ru": "Гость",
+    "fr": "Invité",
+    "de": "Gast"
+  },
+  "chat.admin.inbox.noMessages": {
+    "ko": "아직 메시지가 없습니다",
+    "en": "No messages yet",
+    "ja": "まだメッセージがありません",
+    "zh": "暂无消息",
+    "ru": "Пока нет сообщений",
+    "fr": "Pas encore de messages",
+    "de": "Noch keine Nachrichten"
+  },
+  "chat.admin.inbox.enterHint": {
+    "ko": "Enter 전송 · Shift+Enter 줄바꿈",
+    "en": "Enter to send · Shift+Enter for new line",
+    "ja": "Enterで送信 · Shift+Enterで改行",
+    "zh": "Enter 发送 · Shift+Enter 换行",
+    "ru": "Enter — отправить · Shift+Enter — новая строка",
+    "fr": "Entrée envoyer · Maj+Entrée nouvelle ligne",
+    "de": "Enter senden · Umschalt+Enter neue Zeile"
+  },
+  "chat.launcher.open": {
+    "ko": "채팅 열기",
+    "en": "Open chat",
+    "ja": "チャットを開く",
+    "zh": "打开聊天",
+    "ru": "Открыть чат",
+    "fr": "Ouvrir le chat",
+    "de": "Chat öffnen"
+  },
+  "chat.dock.popup": {
+    "ko": "팝업으로 보기",
+    "en": "Popup layout",
+    "ja": "ポップアップ表示",
+    "zh": "弹出窗口",
+    "ru": "Всплывающее окно",
+    "fr": "Fenêtre flottante",
+    "de": "Popup-Ansicht"
+  },
+  "chat.dock.sidebar": {
+    "ko": "사이드바로 보기",
+    "en": "Sidebar layout",
+    "ja": "サイドバー表示",
+    "zh": "侧边栏",
+    "ru": "Боковая панель",
+    "fr": "Panneau latéral",
+    "de": "Seitenleiste"
+  },
+  "chat.panel.title": {
+    "ko": "채팅",
+    "en": "Chat",
+    "ja": "チャット",
+    "zh": "聊天",
+    "ru": "Чат",
+    "fr": "Chat",
+    "de": "Chat"
+  },
+  "chat.dm.title": {
+    "ko": "메시지",
+    "en": "Messages",
+    "ja": "メッセージ",
+    "zh": "消息",
+    "ru": "Сообщения",
+    "fr": "Messages",
+    "de": "Nachrichten"
+  },
+  "chat.panel.back": {
+    "ko": "뒤로",
+    "en": "Back",
+    "ja": "戻る",
+    "zh": "返回",
+    "ru": "Назад",
+    "fr": "Retour",
+    "de": "Zurück"
+  },
+  "chat.panel.close": {
+    "ko": "닫기",
+    "en": "Close",
+    "ja": "閉じる",
+    "zh": "关闭",
+    "ru": "Закрыть",
+    "fr": "Fermer",
+    "de": "Schließen"
+  },
+  "chat.panel.welcomeFallback": {
+    "ko": "무엇을 도와드릴까요?",
+    "en": "How can we help you?",
+    "ja": "何かお手伝いできますか？",
+    "zh": "有什么可以帮您？",
+    "ru": "Чем можем помочь?",
+    "fr": "Comment pouvons-nous vous aider ?",
+    "de": "Wie können wir helfen?"
+  },
+  "chat.panel.awayFallback": {
+    "ko": "지금은 상담 가능 시간이 아닙니다. 메시지를 남겨주시면 확인 후 답변드리겠습니다.",
+    "en": "We're currently away. Leave a message and we'll get back to you.",
+    "ja": "ただいま営業時間外です。メッセージを残していただければ、確認後ご返信します。",
+    "zh": "当前不在服务时间。请留言，我们会尽快回复。",
+    "ru": "Сейчас мы не на связи. Оставьте сообщение, и мы ответим.",
+    "fr": "Nous sommes absents pour le moment. Laissez un message et nous vous répondrons.",
+    "de": "Wir sind gerade nicht erreichbar. Hinterlassen Sie eine Nachricht."
+  },
+  "chat.panel.open": {
+    "ko": "지금 상담 가능합니다.",
+    "en": "We're online now.",
+    "ja": "ただいま対応可能です。",
+    "zh": "我们现在在线。",
+    "ru": "Мы сейчас онлайн.",
+    "fr": "Nous sommes en ligne.",
+    "de": "Wir sind jetzt online."
+  },
+  "chat.panel.start": {
+    "ko": "상담 시작",
+    "en": "Start chat",
+    "ja": "相談を始める",
+    "zh": "开始咨询",
+    "ru": "Начать чат",
+    "fr": "Démarrer le chat",
+    "de": "Chat starten"
+  },
+  "chat.panel.history": {
+    "ko": "이전 상담 보기",
+    "en": "View past chats",
+    "ja": "過去の相談を見る",
+    "zh": "查看历史会话",
+    "ru": "Прошлые чаты",
+    "fr": "Voir l'historique",
+    "de": "Frühere Chats"
+  },
+  "chat.panel.newChat": {
+    "ko": "새 상담",
+    "en": "New chat",
+    "ja": "新しい相談",
+    "zh": "新会话",
+    "ru": "Новый чат",
+    "fr": "Nouveau chat",
+    "de": "Neuer Chat"
+  },
+  "chat.support.reuseOpen": {
+    "ko": "진행 중인 상담이 있어 이어서 엽니다",
+    "en": "Opening your ongoing support chat",
+    "ja": "進行中の相談を開きます",
+    "zh": "打开进行中的咨询",
+    "ru": "Открываем текущую консультацию",
+    "fr": "Ouverture de votre consultation en cours",
+    "de": "Laufende Beratung wird geöffnet"
+  },
+  "chat.support.agentName": {
+    "ko": "상담원",
+    "en": "Support",
+    "ja": "サポート",
+    "zh": "客服",
+    "ru": "Поддержка",
+    "fr": "Support",
+    "de": "Support"
+  },
+  "chat.support.customerName": {
+    "ko": "고객",
+    "en": "Customer",
+    "ja": "お客様",
+    "zh": "客户",
+    "ru": "Клиент",
+    "fr": "Client",
+    "de": "Kunde"
+  },
+  "chat.support.startHint": {
+    "ko": "진행 중 상담이 있으면 이어가고, 없으면 새로 시작합니다",
+    "en": "Continues an open chat, or starts a new one",
+    "ja": "進行中があれば続き、なければ新規開始",
+    "zh": "有进行中的会话则继续，否则新建",
+    "ru": "Продолжит открытый чат или создаст новый",
+    "fr": "Continue un chat ouvert, sinon en crée un",
+    "de": "Setzt offenen Chat fort oder startet neu"
+  },
+  "chat.panel.empty": {
+    "ko": "상담 내역이 없습니다",
+    "en": "No conversations yet",
+    "ja": "相談履歴はありません",
+    "zh": "暂无会话记录",
+    "ru": "Пока нет диалогов",
+    "fr": "Aucune conversation",
+    "de": "Noch keine Unterhaltungen"
+  },
+  "chat.panel.placeholder": {
+    "ko": "메시지를 입력하세요",
+    "en": "Type a message",
+    "ja": "メッセージを入力",
+    "zh": "输入消息",
+    "ru": "Введите сообщение",
+    "fr": "Écrire un message",
+    "de": "Nachricht eingeben"
+  },
+  "chat.panel.send": {
+    "ko": "전송",
+    "en": "Send",
+    "ja": "送信",
+    "zh": "发送",
+    "ru": "Отправить",
+    "fr": "Envoyer",
+    "de": "Senden"
+  },
+  "chat.dm.open": {
+    "ko": "새 DM",
+    "en": "New DM",
+    "ja": "新しいDM",
+    "zh": "新建私信",
+    "ru": "Новое ЛС",
+    "fr": "Nouveau MP",
+    "de": "Neue DM"
+  },
+  "chat.dm.userId": {
+    "ko": "상대 사용자 ID",
+    "en": "User ID",
+    "ja": "相手のユーザーID",
+    "zh": "对方用户 ID",
+    "ru": "ID пользователя",
+    "fr": "ID utilisateur",
+    "de": "Benutzer-ID"
+  },
+  "chat.dm.empty": {
+    "ko": "아직 메시지가 없습니다",
+    "en": "No messages yet",
+    "ja": "まだメッセージはありません",
+    "zh": "暂无消息",
+    "ru": "Сообщений пока нет",
+    "fr": "Aucun message",
+    "de": "Noch keine Nachrichten"
+  },
+  "chat.dm.menu": {
+    "ko": "다이렉트 메시지",
+    "en": "Direct messages",
+    "ja": "ダイレクトメッセージ",
+    "zh": "私信",
+    "ru": "Личные сообщения",
+    "fr": "Messages directs",
+    "de": "Direktnachrichten"
+  },
+  "chat.dm.sending": {
+    "ko": "전송 중…",
+    "en": "Sending…",
+    "ja": "送信中…",
+    "zh": "发送中…",
+    "ru": "Отправка…",
+    "fr": "Envoi…",
+    "de": "Wird gesendet…"
+  },
+  "chat.dm.retry": {
+    "ko": "재시도",
+    "en": "Retry",
+    "ja": "再試行",
+    "zh": "重试",
+    "ru": "Повторить",
+    "fr": "Réessayer",
+    "de": "Erneut versuchen"
+  },
+  "chat.dm.mute": {
+    "ko": "알림 끄기",
+    "en": "Mute",
+    "ja": "ミュート",
+    "zh": "静音",
+    "ru": "Отключить звук",
+    "fr": "Masquer les notifications",
+    "de": "Stummschalten"
+  },
+  "chat.dm.unmute": {
+    "ko": "알림 켜기",
+    "en": "Unmute",
+    "ja": "ミュート解除",
+    "zh": "取消静音",
+    "ru": "Включить звук",
+    "fr": "Réactiver les notifications",
+    "de": "Stummschaltung aufheben"
+  },
+  "chat.dm.leave": {
+    "ko": "대화 숨기기",
+    "en": "Hide conversation",
+    "ja": "会話を非表示",
+    "zh": "隐藏对话",
+    "ru": "Скрыть диалог",
+    "fr": "Masquer la conversation",
+    "de": "Unterhaltung ausblenden"
+  },
+  "chat.group.title": {
+    "ko": "그룹 채팅",
+    "en": "Group chat",
+    "ja": "グループチャット",
+    "zh": "群聊",
+    "ru": "Групповой чат",
+    "fr": "Discussion de groupe",
+    "de": "Gruppenchat"
+  },
+  "chat.group.menu": {
+    "ko": "그룹 채팅",
+    "en": "Group chats",
+    "ja": "グループチャット",
+    "zh": "群聊",
+    "ru": "Групповые чаты",
+    "fr": "Discussions de groupe",
+    "de": "Gruppenchats"
+  },
+  "chat.group.name": {
+    "ko": "그룹 이름",
+    "en": "Group name",
+    "ja": "グループ名",
+    "zh": "群组名称",
+    "ru": "Название группы",
+    "fr": "Nom du groupe",
+    "de": "Gruppenname"
+  },
+  "chat.group.memberIds": {
+    "ko": "초대할 사용자 ID (쉼표로 구분)",
+    "en": "User IDs to invite (comma separated)",
+    "ja": "招待するユーザーID（カンマ区切り）",
+    "zh": "要邀请的用户 ID（逗号分隔）",
+    "ru": "ID пользователей для приглашения",
+    "fr": "Identifiants à inviter (séparés par des virgules)",
+    "de": "Einzuladende Benutzer-IDs (kommagetrennt)"
+  },
+  "chat.group.create": {
+    "ko": "그룹 만들기",
+    "en": "Create group",
+    "ja": "グループを作成",
+    "zh": "创建群组",
+    "ru": "Создать группу",
+    "fr": "Créer le groupe",
+    "de": "Gruppe erstellen"
+  },
+  "chat.group.add": {
+    "ko": "추가",
+    "en": "Add",
+    "ja": "追加",
+    "zh": "添加",
+    "ru": "Добавить",
+    "fr": "Ajouter",
+    "de": "Hinzufügen"
+  },
+  "chat.group.leave": {
+    "ko": "나가기",
+    "en": "Leave",
+    "ja": "退出",
+    "zh": "退出",
+    "ru": "Выйти",
+    "fr": "Quitter",
+    "de": "Verlassen"
+  },
+  "chat.group.empty": {
+    "ko": "아직 메시지가 없습니다.",
+    "en": "No messages yet.",
+    "ja": "まだメッセージはありません。",
+    "zh": "暂无消息。",
+    "ru": "Сообщений пока нет.",
+    "fr": "Aucun message pour le moment.",
+    "de": "Noch keine Nachrichten."
+  },
+  "chat.system.members_joined": {
+    "ko": "{count}명이 그룹에 참여했습니다.",
+    "en": "{count} member(s) joined the group.",
+    "ja": "{count}人がグループに参加しました。",
+    "zh": "{count} 人加入了群组。",
+    "ru": "К группе присоединились: {count}.",
+    "fr": "{count} membre(s) ont rejoint le groupe.",
+    "de": "{count} Mitglied(er) sind der Gruppe beigetreten."
+  },
+  "chat.system.member_left": {
+    "ko": "멤버가 그룹을 나갔습니다.",
+    "en": "A member left the group.",
+    "ja": "メンバーがグループを退出しました。",
+    "zh": "一名成员退出了群组。",
+    "ru": "Участник покинул группу.",
+    "fr": "Un membre a quitté le groupe.",
+    "de": "Ein Mitglied hat die Gruppe verlassen."
+  },
+  "chat.group.roles": {
+    "ko": "역할 관리",
+    "en": "Manage roles",
+    "ja": "ロール管理",
+    "zh": "角色管理",
+    "ru": "Управление ролями",
+    "fr": "Gérer les rôles",
+    "de": "Rollen verwalten"
+  },
+  "chat.group.roleCreate": {
+    "ko": "역할 만들기",
+    "en": "Create role",
+    "ja": "ロールを作成",
+    "zh": "创建角色",
+    "ru": "Создать роль",
+    "fr": "Créer un rôle",
+    "de": "Rolle erstellen"
+  },
+  "chat.group.roleSave": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "chat.group.roleDelete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "chat.group.inviteAccept": {
+    "ko": "수락",
+    "en": "Accept",
+    "ja": "承認",
+    "zh": "接受",
+    "ru": "Принять",
+    "fr": "Accepter",
+    "de": "Annehmen"
+  },
+  "chat.group.inviteReject": {
+    "ko": "거절",
+    "en": "Reject",
+    "ja": "拒否",
+    "zh": "拒绝",
+    "ru": "Отклонить",
+    "fr": "Refuser",
+    "de": "Ablehnen"
+  },
+  "chat.group.moderation": {
+    "ko": "멤버 관리",
+    "en": "Member moderation",
+    "ja": "メンバー管理",
+    "zh": "成员管理",
+    "ru": "Управление участниками",
+    "fr": "Modération des membres",
+    "de": "Mitglieder verwalten"
+  },
+  "chat.group.kick": {
+    "ko": "내보내기",
+    "en": "Kick",
+    "ja": "退出させる",
+    "zh": "移出",
+    "ru": "Исключить",
+    "fr": "Exclure",
+    "de": "Entfernen"
+  },
+  "chat.group.ban": {
+    "ko": "차단",
+    "en": "Ban",
+    "ja": "禁止",
+    "zh": "封禁",
+    "ru": "Заблокировать",
+    "fr": "Bannir",
+    "de": "Sperren"
+  },
+  "chat.group.unban": {
+    "ko": "차단 해제",
+    "en": "Unban",
+    "ja": "禁止解除",
+    "zh": "解除封禁",
+    "ru": "Разблокировать",
+    "fr": "Débannir",
+    "de": "Entsperren"
+  },
+  "chat.system.member_kicked": {
+    "ko": "멤버가 그룹에서 내보내졌습니다.",
+    "en": "A member was removed from the group.",
+    "ja": "メンバーがグループから退出させられました。",
+    "zh": "一名成员已被移出群组。",
+    "ru": "Участник был исключён из группы.",
+    "fr": "Un membre a été exclu du groupe.",
+    "de": "Ein Mitglied wurde aus der Gruppe entfernt."
+  },
+  "chat.system.member_banned": {
+    "ko": "멤버가 그룹에서 차단되었습니다.",
+    "en": "A member was banned from the group.",
+    "ja": "メンバーがグループから禁止されました。",
+    "zh": "一名成员已被群组封禁。",
+    "ru": "Участник был заблокирован в группе.",
+    "fr": "Un membre a été banni du groupe.",
+    "de": "Ein Mitglied wurde in der Gruppe gesperrt."
+  },
+  "chat.global.title": {
+    "ko": "전역 채팅",
+    "en": "Global chat",
+    "ja": "グローバルチャット",
+    "zh": "全局聊天",
+    "ru": "Общий чат",
+    "fr": "Discussion globale",
+    "de": "Globaler Chat"
+  },
+  "chat.global.menu": {
+    "ko": "전체 사용자 채팅",
+    "en": "Global chat",
+    "ja": "全体チャット",
+    "zh": "全站聊天",
+    "ru": "Общий чат",
+    "fr": "Discussion globale",
+    "de": "Globaler Chat"
+  },
+  "chat.image.upload": {
+    "ko": "이미지 보내기",
+    "en": "Send image",
+    "ja": "画像を送信",
+    "zh": "发送图片",
+    "ru": "Отправить изображение",
+    "fr": "Envoyer une image",
+    "de": "Bild senden"
+  },
+  "chat.image.failed": {
+    "ko": "이미지 전송에 실패했습니다",
+    "en": "Failed to send image",
+    "ja": "画像の送信に失敗しました",
+    "zh": "图片发送失败",
+    "ru": "Не удалось отправить изображение",
+    "fr": "Échec de l'envoi de l'image",
+    "de": "Bild senden fehlgeschlagen"
+  },
+  "chat.send.failed": {
+    "ko": "메시지 전송에 실패했습니다",
+    "en": "Failed to send message",
+    "ja": "メッセージの送信に失敗しました",
+    "zh": "消息发送失败",
+    "ru": "Не удалось отправить сообщение",
+    "fr": "Échec de l'envoi du message",
+    "de": "Nachricht senden fehlgeschlagen"
+  },
+  "chat.support.closed": {
+    "ko": "종료된 상담입니다",
+    "en": "This conversation is closed",
+    "ja": "終了した相談です",
+    "zh": "该会话已关闭",
+    "ru": "Диалог закрыт",
+    "fr": "Conversation fermée",
+    "de": "Unterhaltung geschlossen"
+  },
+  "chat.sync.gapHint": {
+    "ko": "연결이 끊긴 동안 일부 메시지를 받지 못했을 수 있습니다.",
+    "en": "Some messages may be missing after a disconnect.",
+    "ja": "切断中に一部のメッセージを受け取れていない可能性があります。",
+    "zh": "断线期间可能有部分消息未收到。",
+    "ru": "Часть сообщений могла не дойти во время отключения.",
+    "fr": "Certains messages ont pu manquer pendant la déconnexion.",
+    "de": "Während der Trennung könnten Nachrichten fehlen."
+  },
+  "chat.sync.retry": {
+    "ko": "다시 동기화",
+    "en": "Sync again",
+    "ja": "再同期",
+    "zh": "重新同步",
+    "ru": "Синхронизировать",
+    "fr": "Resynchroniser",
+    "de": "Erneut synchronisieren"
+  },
+  "chat.inbox.title": {
+    "ko": "최근 대화",
+    "en": "Recent chats",
+    "ja": "最近の会話",
+    "zh": "最近会话",
+    "ru": "Недавние чаты",
+    "fr": "Conversations récentes",
+    "de": "Letzte Chats"
+  },
+  "chat.inbox.empty": {
+    "ko": "아직 대화가 없습니다",
+    "en": "No conversations yet",
+    "ja": "まだ会話がありません",
+    "zh": "暂无会话",
+    "ru": "Пока нет чатов",
+    "fr": "Aucune conversation",
+    "de": "Noch keine Chats"
+  },
+  "chat.shell.title": {
+    "ko": "채팅",
+    "en": "Chat",
+    "ja": "チャット",
+    "zh": "聊天",
+    "ru": "Чат",
+    "fr": "Chat",
+    "de": "Chat"
+  },
+  "chat.shell.search": {
+    "ko": "검색",
+    "en": "Search",
+    "ja": "検索",
+    "zh": "搜索",
+    "ru": "Поиск",
+    "fr": "Rechercher",
+    "de": "Suchen"
+  },
+  "chat.shell.pickThread": {
+    "ko": "대화를 선택하세요",
+    "en": "Select a conversation",
+    "ja": "会話を選択",
+    "zh": "选择会话",
+    "ru": "Выберите чат",
+    "fr": "Choisissez une conversation",
+    "de": "Unterhaltung wählen"
+  },
+  "chat.shell.pickThreadHint": {
+    "ko": "목록에서 상담·DM·클럽·그룹을 고르면 여기에 열립니다.",
+    "en": "Pick support, DM, club, or group from the list to open it here.",
+    "ja": "一覧から相談・DM・クラブ・グループを選ぶとここに開きます。",
+    "zh": "从列表选择咨询、私信、俱乐部或群组后在此打开。",
+    "ru": "Выберите поддержку, ЛС, клуб или группу в списке.",
+    "fr": "Choisissez support, DM, club ou groupe dans la liste.",
+    "de": "Wählen Sie Support, DM, Club oder Gruppe aus der Liste."
+  },
+  "chat.shell.thread": {
+    "ko": "대화",
+    "en": "Conversation",
+    "ja": "会話",
+    "zh": "会话",
+    "ru": "Переписка",
+    "fr": "Conversation",
+    "de": "Unterhaltung"
+  },
+  "chat.shell.manage": {
+    "ko": "관리",
+    "en": "Manage",
+    "ja": "管理",
+    "zh": "管理",
+    "ru": "Управл.",
+    "fr": "Gérer",
+    "de": "Verwalten"
+  },
+  "chat.shell.globalHint": {
+    "ko": "전체 채팅은 왼쪽 레일에서 바로 열립니다.",
+    "en": "Global chat opens from the left rail.",
+    "ja": "全体チャットは左レールから開きます。",
+    "zh": "全站聊天从左侧栏打开。",
+    "ru": "Общий чат открывается из левой панели.",
+    "fr": "Le chat global s'ouvre depuis le rail gauche.",
+    "de": "Globaler Chat öffnet sich über die linke Leiste."
+  },
+  "chat.rail.label": {
+    "ko": "채널",
+    "en": "Channels",
+    "ja": "チャネル",
+    "zh": "频道",
+    "ru": "Каналы",
+    "fr": "Canaux",
+    "de": "Kanäle"
+  },
+  "chat.rail.all": {
+    "ko": "전체",
+    "en": "All",
+    "ja": "全て",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tous",
+    "de": "Alle"
+  },
+  "chat.rail.support": {
+    "ko": "상담",
+    "en": "Support",
+    "ja": "相談",
+    "zh": "咨询",
+    "ru": "Поддержка",
+    "fr": "Support",
+    "de": "Support"
+  },
+  "chat.rail.dm": {
+    "ko": "DM",
+    "en": "DM",
+    "ja": "DM",
+    "zh": "私信",
+    "ru": "ЛС",
+    "fr": "DM",
+    "de": "DM"
+  },
+  "chat.rail.club": {
+    "ko": "클럽",
+    "en": "Club",
+    "ja": "クラブ",
+    "zh": "俱乐部",
+    "ru": "Клуб",
+    "fr": "Club",
+    "de": "Club"
+  },
+  "chat.rail.group": {
+    "ko": "그룹",
+    "en": "Group",
+    "ja": "グループ",
+    "zh": "群组",
+    "ru": "Группа",
+    "fr": "Groupe",
+    "de": "Gruppe"
+  },
+  "chat.rail.global": {
+    "ko": "광장",
+    "en": "Lobby",
+    "ja": "広場",
+    "zh": "广场",
+    "ru": "Холл",
+    "fr": "Lobby",
+    "de": "Lobby"
+  },
+  "chat.kind.support": {
+    "ko": "상담",
+    "en": "Support",
+    "ja": "相談",
+    "zh": "咨询",
+    "ru": "Саппорт",
+    "fr": "Support",
+    "de": "Support"
+  },
+  "chat.kind.dm": {
+    "ko": "DM",
+    "en": "DM",
+    "ja": "DM",
+    "zh": "私信",
+    "ru": "ЛС",
+    "fr": "DM",
+    "de": "DM"
+  },
+  "chat.kind.group": {
+    "ko": "그룹",
+    "en": "Group",
+    "ja": "グループ",
+    "zh": "群组",
+    "ru": "Группа",
+    "fr": "Groupe",
+    "de": "Gruppe"
+  },
+  "chat.kind.club": {
+    "ko": "클럽",
+    "en": "Club",
+    "ja": "クラブ",
+    "zh": "俱乐部",
+    "ru": "Клуб",
+    "fr": "Club",
+    "de": "Club"
+  },
+  "chat.kind.global": {
+    "ko": "전체",
+    "en": "Global",
+    "ja": "全体",
+    "zh": "全站",
+    "ru": "Общий",
+    "fr": "Global",
+    "de": "Global"
+  },
+  "chat.unread.count": {
+    "ko": "읽지 않음 {count}건",
+    "en": "{count} unread",
+    "ja": "未読 {count} 件",
+    "zh": "{count} 条未读",
+    "ru": "Непрочитано: {count}",
+    "fr": "{count} non lus",
+    "de": "{count} ungelesen"
+  },
+  "chat.message.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "chat.message.hide": {
+    "ko": "숨기기",
+    "en": "Hide",
+    "ja": "非表示",
+    "zh": "隐藏",
+    "ru": "Скрыть",
+    "fr": "Masquer",
+    "de": "Ausblenden"
+  },
+  "chat.message.deleted": {
+    "ko": "삭제된 메시지입니다.",
+    "en": "This message was deleted.",
+    "ja": "削除されたメッセージです。",
+    "zh": "此消息已删除。",
+    "ru": "Сообщение удалено.",
+    "fr": "Ce message a été supprimé.",
+    "de": "Diese Nachricht wurde gelöscht."
+  },
+  "chat.message.restore": {
+    "ko": "복원",
+    "en": "Restore",
+    "ja": "復元",
+    "zh": "恢复",
+    "ru": "Восстановить",
+    "fr": "Restaurer",
+    "de": "Wiederherstellen"
+  },
+  "chat.message.image": {
+    "ko": "이미지",
+    "en": "Image",
+    "ja": "画像",
+    "zh": "图片",
+    "ru": "Изображение",
+    "fr": "Image",
+    "de": "Bild"
+  },
+  "chat.admin.dmPolicy.title": {
+    "ko": "DM 포인트 정책",
+    "en": "DM points policy",
+    "ja": "DMポイントポリシー",
+    "zh": "私信积分策略",
+    "ru": "Политика баллов DM",
+    "fr": "Politique de points DM",
+    "de": "DM-Punkterichtlinie"
+  },
+  "chat.admin.dmPolicy.description": {
+    "ko": "서로 팔로우하지 않은 사용자에게 메시지를 보낼 때 건별로 차감합니다. 0이면 무료입니다.",
+    "en": "Charge per message sent to a non-mutual connection. Set 0 for free.",
+    "ja": "相互フォローでない相手へのメッセージごとに差し引きます。0は無料です。",
+    "zh": "向非互关用户发送每条消息时扣除，设为 0 则免费。",
+    "ru": "Списание за каждое сообщение без взаимной подписки. 0 — бесплатно.",
+    "fr": "Débit par message hors relation mutuelle. 0 signifie gratuit.",
+    "de": "Abzug pro Nachricht ohne gegenseitiges Folgen. 0 bedeutet kostenlos."
+  },
+  "chat.admin.dmPolicy.cost": {
+    "ko": "메시지당 포인트",
+    "en": "Points per message",
+    "ja": "1メッセージあたりのポイント",
+    "zh": "每条消息积分",
+    "ru": "Баллов за сообщение",
+    "fr": "Points par message",
+    "de": "Punkte pro Nachricht"
+  },
+  "chat.club.title": {
+    "ko": "클럽 채팅",
+    "en": "Club chat",
+    "ja": "クラブチャット",
+    "zh": "俱乐部聊天",
+    "ru": "Чат клуба",
+    "fr": "Discussion du club",
+    "de": "Club-Chat"
+  },
+  "chat.club.menu": {
+    "ko": "클럽",
+    "en": "Clubs",
+    "ja": "クラブ",
+    "zh": "俱乐部",
+    "ru": "Клубы",
+    "fr": "Clubs",
+    "de": "Clubs"
+  },
+  "chat.club.name": {
+    "ko": "클럽 이름",
+    "en": "Club name",
+    "ja": "クラブ名",
+    "zh": "俱乐部名称",
+    "ru": "Название клуба",
+    "fr": "Nom du club",
+    "de": "Clubname"
+  },
+  "chat.club.slug": {
+    "ko": "주소용 영문 이름",
+    "en": "URL slug",
+    "ja": "URLスラッグ",
+    "zh": "网址标识",
+    "ru": "URL-идентификатор",
+    "fr": "Identifiant URL",
+    "de": "URL-Kürzel"
+  },
+  "chat.club.create": {
+    "ko": "클럽 만들기",
+    "en": "Create club",
+    "ja": "クラブを作成",
+    "zh": "创建俱乐部",
+    "ru": "Создать клуб",
+    "fr": "Créer un club",
+    "de": "Club erstellen"
+  },
+  "chat.club.join": {
+    "ko": "가입",
+    "en": "Join",
+    "ja": "参加",
+    "zh": "加入",
+    "ru": "Вступить",
+    "fr": "Rejoindre",
+    "de": "Beitreten"
+  },
+  "chat.club.pending": {
+    "ko": "승인 대기",
+    "en": "Pending",
+    "ja": "承認待ち",
+    "zh": "等待批准",
+    "ru": "На рассмотрении",
+    "fr": "En attente",
+    "de": "Ausstehend"
+  },
+  "chat.club.leave": {
+    "ko": "탈퇴",
+    "en": "Leave",
+    "ja": "退会",
+    "zh": "退出",
+    "ru": "Выйти",
+    "fr": "Quitter",
+    "de": "Verlassen"
+  },
+  "chat.club.members": {
+    "ko": "멤버 {count}명",
+    "en": "{count} members",
+    "ja": "メンバー {count}人",
+    "zh": "{count} 名成员",
+    "ru": "Участников: {count}",
+    "fr": "{count} membres",
+    "de": "{count} Mitglieder"
+  },
+  "chat.club.manage": {
+    "ko": "멤버 관리",
+    "en": "Manage members",
+    "ja": "メンバー管理",
+    "zh": "成员管理",
+    "ru": "Управление участниками",
+    "fr": "Gérer les membres",
+    "de": "Mitglieder verwalten"
+  },
+  "chat.club.approve": {
+    "ko": "승인",
+    "en": "Approve",
+    "ja": "承認",
+    "zh": "批准",
+    "ru": "Одобрить",
+    "fr": "Approuver",
+    "de": "Genehmigen"
+  },
+  "chat.club.reject": {
+    "ko": "거절",
+    "en": "Reject",
+    "ja": "拒否",
+    "zh": "拒绝",
+    "ru": "Отклонить",
+    "fr": "Refuser",
+    "de": "Ablehnen"
+  },
+  "chat.club.role": {
+    "ko": "역할",
+    "en": "Role",
+    "ja": "ロール",
+    "zh": "角色",
+    "ru": "Роль",
+    "fr": "Rôle",
+    "de": "Rolle"
+  },
+  "chat.club.role.owner": {
+    "ko": "소유자",
+    "en": "Owner",
+    "ja": "オーナー",
+    "zh": "所有者",
+    "ru": "Владелец",
+    "fr": "Propriétaire",
+    "de": "Eigentümer"
+  },
+  "chat.club.role.admin": {
+    "ko": "관리자",
+    "en": "Admin",
+    "ja": "管理者",
+    "zh": "管理员",
+    "ru": "Администратор",
+    "fr": "Administrateur",
+    "de": "Administrator"
+  },
+  "chat.club.role.moderator": {
+    "ko": "모더레이터",
+    "en": "Moderator",
+    "ja": "モデレーター",
+    "zh": "版主",
+    "ru": "Модератор",
+    "fr": "Modérateur",
+    "de": "Moderator"
+  },
+  "chat.club.role.member": {
+    "ko": "멤버",
+    "en": "Member",
+    "ja": "メンバー",
+    "zh": "成员",
+    "ru": "Участник",
+    "fr": "Membre",
+    "de": "Mitglied"
+  },
+  "chat.admin.metrics.clubSyncPending": {
+    "ko": "클럽 동기화 대기",
+    "en": "Club sync pending",
+    "ja": "クラブ同期待ち",
+    "zh": "俱乐部同步待处理",
+    "ru": "Ожидает синхронизации клуба",
+    "fr": "Synchronisations club en attente",
+    "de": "Ausstehende Club-Syncs"
+  },
+  "chat.admin.metrics.clubSyncDeadLetter": {
+    "ko": "클럽 동기화 실패",
+    "en": "Club sync dead letters",
+    "ja": "クラブ同期失敗",
+    "zh": "俱乐部同步死信",
+    "ru": "Ошибки синхронизации клуба",
+    "fr": "Échecs de synchronisation club",
+    "de": "Fehlgeschlagene Club-Syncs"
+  },
+  "chat.club.inviteeId": {
+    "ko": "초대할 사용자 ID",
+    "en": "User ID to invite",
+    "ja": "招待するユーザーID",
+    "zh": "要邀请的用户 ID",
+    "ru": "ID пользователя",
+    "fr": "ID utilisateur à inviter",
+    "de": "Einzuladende Benutzer-ID"
+  },
+  "chat.club.invite": {
+    "ko": "초대",
+    "en": "Invite",
+    "ja": "招待",
+    "zh": "邀请",
+    "ru": "Пригласить",
+    "fr": "Inviter",
+    "de": "Einladen"
+  },
+  "chat.club.invited": {
+    "ko": "초대 대기",
+    "en": "Invited",
+    "ja": "招待済み",
+    "zh": "已邀请",
+    "ru": "Приглашён",
+    "fr": "Invité",
+    "de": "Eingeladen"
+  },
+  "chat.club.acceptInvite": {
+    "ko": "초대 수락",
+    "en": "Accept invite",
+    "ja": "招待を承認",
+    "zh": "接受邀请",
+    "ru": "Принять",
+    "fr": "Accepter",
+    "de": "Einladung annehmen"
+  },
+  "chat.club.settings": {
+    "ko": "클럽 설정",
+    "en": "Club settings",
+    "ja": "クラブ設定",
+    "zh": "俱乐部设置",
+    "ru": "Настройки клуба",
+    "fr": "Paramètres du club",
+    "de": "Club-Einstellungen"
+  },
+  "chat.club.description": {
+    "ko": "설명",
+    "en": "Description",
+    "ja": "説明",
+    "zh": "描述",
+    "ru": "Описание",
+    "fr": "Description",
+    "de": "Beschreibung"
+  },
+  "chat.club.visibility.public": {
+    "ko": "공개",
+    "en": "Public",
+    "ja": "公開",
+    "zh": "公开",
+    "ru": "Публичный",
+    "fr": "Public",
+    "de": "Öffentlich"
+  },
+  "chat.club.visibility.private": {
+    "ko": "비공개",
+    "en": "Private",
+    "ja": "非公開",
+    "zh": "私密",
+    "ru": "Закрытый",
+    "fr": "Privé",
+    "de": "Privat"
+  },
+  "chat.club.joinPolicy.open": {
+    "ko": "자유 가입",
+    "en": "Open membership",
+    "ja": "自由参加",
+    "zh": "开放加入",
+    "ru": "Открытый вход",
+    "fr": "Adhésion ouverte",
+    "de": "Offener Beitritt"
+  },
+  "chat.club.joinPolicy.approval": {
+    "ko": "승인 필요",
+    "en": "Approval required",
+    "ja": "承認制",
+    "zh": "需要批准",
+    "ru": "По одобрению",
+    "fr": "Approbation requise",
+    "de": "Genehmigung erforderlich"
+  },
+  "chat.club.joinPolicy.invite": {
+    "ko": "초대 전용",
+    "en": "Invite only",
+    "ja": "招待のみ",
+    "zh": "仅限邀请",
+    "ru": "Только по приглашению",
+    "fr": "Sur invitation",
+    "de": "Nur auf Einladung"
+  },
+  "chat.club.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "chat.club.maxMembersInvalid": {
+    "ko": "최대 인원은 2~10000 사이여야 합니다.",
+    "en": "Max members must be between 2 and 10000.",
+    "ja": "最大人数は2〜10000の範囲で入力してください。",
+    "zh": "成员上限须在 2 到 10000 之间。",
+    "ru": "Максимум участников должен быть от 2 до 10000.",
+    "fr": "Le nombre maximal de membres doit être compris entre 2 et 10000.",
+    "de": "Die maximale Mitgliederzahl muss zwischen 2 und 10000 liegen."
+  },
+  "chat.club.saveFailed": {
+    "ko": "저장에 실패했습니다.",
+    "en": "Failed to save.",
+    "ja": "保存に失敗しました。",
+    "zh": "保存失败。",
+    "ru": "Не удалось сохранить.",
+    "fr": "Échec de l'enregistrement.",
+    "de": "Speichern fehlgeschlagen."
+  },
+  "chat.club.transferUserId": {
+    "ko": "새 소유자 사용자 ID",
+    "en": "New owner user ID",
+    "ja": "新しい所有者ID",
+    "zh": "新所有者用户 ID",
+    "ru": "ID нового владельца",
+    "fr": "ID du nouveau propriétaire",
+    "de": "Benutzer-ID des neuen Eigentümers"
+  },
+  "chat.club.transfer": {
+    "ko": "소유권 이전",
+    "en": "Transfer",
+    "ja": "所有権を移転",
+    "zh": "转移所有权",
+    "ru": "Передать",
+    "fr": "Transférer",
+    "de": "Übertragen"
+  },
+  "chat.club.transferConfirm": {
+    "ko": "{name} 님에게 소유권을 이전할까요? 이전 후 당신은 관리자가 됩니다.",
+    "en": "Transfer ownership to {name}? You will become an admin.",
+    "ja": "{name} に所有権を移転しますか？あなたは管理者になります。",
+    "zh": "将所有权转移给 {name}？之后你将成为管理员。",
+    "ru": "Передать владение {name}? Вы станете администратором.",
+    "fr": "Transférer la propriété à {name} ? Vous deviendrez administrateur.",
+    "de": "Eigentum an {name} übertragen? Sie werden Admin."
+  },
+  "chat.club.transferSuccess": {
+    "ko": "소유권을 이전했습니다.",
+    "en": "Ownership transferred.",
+    "ja": "所有権を移転しました。",
+    "zh": "已转移所有权。",
+    "ru": "Владение передано.",
+    "fr": "Propriété transférée.",
+    "de": "Eigentum übertragen."
+  },
+  "chat.club.transferFailed": {
+    "ko": "소유권 이전에 실패했습니다. 활성 멤버에게만 가능합니다.",
+    "en": "Transfer failed. Only active members can become owner.",
+    "ja": "移転に失敗しました。アクティブなメンバーのみ可能です。",
+    "zh": "转移失败。仅可转给活跃成员。",
+    "ru": "Не удалось передать. Только активные участники.",
+    "fr": "Échec du transfert. Membres actifs uniquement.",
+    "de": "Übertragung fehlgeschlagen. Nur aktive Mitglieder."
+  },
+  "chat.club.transferHint": {
+    "ko": "활성 멤버 행의 키 버튼으로 소유권을 이전할 수 있습니다.",
+    "en": "Use the key button on an active member row to transfer ownership.",
+    "ja": "アクティブメンバー行のキーで所有権を移転できます。",
+    "zh": "在活跃成员行点击钥匙图标可转移所有权。",
+    "ru": "Кнопка-ключ у активного участника передаёт владение.",
+    "fr": "Utilisez la clé sur un membre actif pour transférer.",
+    "de": "Mit der Schlüssel-Taste bei aktiven Mitgliedern übertragen."
+  },
+  "chat.message.pin": {
+    "ko": "고정",
+    "en": "Pin",
+    "ja": "固定",
+    "zh": "置顶",
+    "ru": "Закрепить",
+    "fr": "Épingler",
+    "de": "Anheften"
+  },
+  "chat.message.pinned": {
+    "ko": "고정된 메시지",
+    "en": "Pinned",
+    "ja": "固定中",
+    "zh": "置顶消息",
+    "ru": "Закреплено",
+    "fr": "Épinglés",
+    "de": "Angeheftet"
+  },
+  "chat.message.unpin": {
+    "ko": "고정 해제",
+    "en": "Unpin",
+    "ja": "固定解除",
+    "zh": "取消置顶",
+    "ru": "Открепить",
+    "fr": "Désépingler",
+    "de": "Lösen"
+  },
+  "chat.social.lookup": {
+    "ko": "조회",
+    "en": "Look up",
+    "ja": "検索",
+    "zh": "查找",
+    "ru": "Найти",
+    "fr": "Rechercher",
+    "de": "Suchen"
+  },
+  "chat.social.follow": {
+    "ko": "팔로우",
+    "en": "Follow",
+    "ja": "フォロー",
+    "zh": "关注",
+    "ru": "Подписаться",
+    "fr": "Suivre",
+    "de": "Folgen"
+  },
+  "chat.social.unfollow": {
+    "ko": "팔로우 해제",
+    "en": "Unfollow",
+    "ja": "フォロー解除",
+    "zh": "取消关注",
+    "ru": "Отписаться",
+    "fr": "Ne plus suivre",
+    "de": "Entfolgen"
+  },
+  "chat.social.block": {
+    "ko": "차단",
+    "en": "Block",
+    "ja": "ブロック",
+    "zh": "拉黑",
+    "ru": "Заблокировать",
+    "fr": "Bloquer",
+    "de": "Blockieren"
+  },
+  "chat.social.unblock": {
+    "ko": "차단 해제",
+    "en": "Unblock",
+    "ja": "ブロック解除",
+    "zh": "取消拉黑",
+    "ru": "Разблокировать",
+    "fr": "Débloquer",
+    "de": "Entsperren"
+  },
+  "chat.social.mutual": {
+    "ko": "맞팔",
+    "en": "Mutual",
+    "ja": "相互フォロー",
+    "zh": "互相关注",
+    "ru": "Взаимно",
+    "fr": "Réciproque",
+    "de": "Gegenseitig"
+  },
+  "chat.social.following": {
+    "ko": "팔로우 목록",
+    "en": "Following",
+    "ja": "フォロー中",
+    "zh": "正在关注",
+    "ru": "Подписки",
+    "fr": "Abonnements",
+    "de": "Gefolgt"
+  },
+  "chat.admin.operations.pageTitle": {
+    "ko": "실시간 운영",
+    "en": "Realtime operations",
+    "ja": "リアルタイム運用",
+    "zh": "实时运营",
+    "ru": "Операции реального времени",
+    "fr": "Opérations temps réel",
+    "de": "Echtzeitbetrieb"
+  },
+  "chat.admin.operations.pageDescription": {
+    "ko": "채널·발행·알림을 켜고 끄고, 전송 큐와 실시간 지표를 한 화면에서 확인합니다.",
+    "en": "Toggle channels, publishing, and notifications. Inspect delivery queues and realtime health.",
+    "ja": "チャネル・配信・通知のON/OFFと、キュー/リアルタイム状態を確認します。",
+    "zh": "开关频道、发布与通知，并查看投递队列与实时健康状态。",
+    "ru": "Включайте каналы, публикацию и уведомления. Смотрите очереди и состояние realtime.",
+    "fr": "Activez canaux, publication et notifications. Surveillez files et santé temps réel.",
+    "de": "Kanäle, Publish und Benachrichtigungen steuern. Queues und Echtzeit-Status prüfen."
+  },
+  "chat.admin.operations.masterTitle": {
+    "ko": "마스터 스위치",
+    "en": "Master switch",
+    "ja": "マスタースイッチ",
+    "zh": "主开关",
+    "ru": "Главный переключатель",
+    "fr": "Interrupteur principal",
+    "de": "Hauptschalter"
+  },
+  "chat.admin.operations.masterMeta": {
+    "ko": "가장 먼저 확인하세요",
+    "en": "Check this first",
+    "ja": "最初に確認",
+    "zh": "请先确认",
+    "ru": "Проверьте в первую очередь",
+    "fr": "À vérifier en premier",
+    "de": "Zuerst prüfen"
+  },
+  "chat.admin.operations.channelsTitle": {
+    "ko": "채팅 채널",
+    "en": "Chat channels",
+    "ja": "チャットチャネル",
+    "zh": "聊天频道",
+    "ru": "Каналы чата",
+    "fr": "Canaux de chat",
+    "de": "Chat-Kanäle"
+  },
+  "chat.admin.operations.channelsMeta": {
+    "ko": "종류별 공개 여부",
+    "en": "Per channel availability",
+    "ja": "種類ごとの公開",
+    "zh": "按类型开放",
+    "ru": "Доступность по типам",
+    "fr": "Disponibilité par type",
+    "de": "Verfügbarkeit pro Typ"
+  },
+  "chat.admin.operations.deliveryTitle": {
+    "ko": "알림 전달",
+    "en": "Notification delivery",
+    "ja": "通知配信",
+    "zh": "通知投递",
+    "ru": "Доставка уведомлений",
+    "fr": "Livraison des notifications",
+    "de": "Benachrichtigungszustellung"
+  },
+  "chat.admin.operations.publishOn": {
+    "ko": "실시간 발행 ON",
+    "en": "Publish ON",
+    "ja": "配信 ON",
+    "zh": "发布已开",
+    "ru": "Публикация ВКЛ",
+    "fr": "Publication ON",
+    "de": "Publish AN"
+  },
+  "chat.admin.operations.publishOff": {
+    "ko": "실시간 발행 OFF",
+    "en": "Publish OFF",
+    "ja": "配信 OFF",
+    "zh": "发布已关",
+    "ru": "Публикация ВЫКЛ",
+    "fr": "Publication OFF",
+    "de": "Publish AUS"
+  },
+  "chat.admin.operations.publishOffHint": {
+    "ko": "발행이 꺼져 있으면 새 메시지 실시간 전송·구독이 막힙니다. 채널을 켜도 체감이 안 됩니다.",
+    "en": "With publish off, realtime send/subscribe stays closed even if channels are on.",
+    "ja": "配信OFFだとチャネルONでもリアルタイム送受信が閉じます。",
+    "zh": "关闭发布后，即使频道开启也无法实时收发。",
+    "ru": "При выключенной публикации realtime недоступен даже при включённых каналах.",
+    "fr": "Si la publication est OFF, le temps réel reste fermé même si les canaux sont ON.",
+    "de": "Bei Publish OFF bleibt Realtime zu, auch wenn Kanäle an sind."
+  },
+  "chat.admin.operations.needsPublish": {
+    "ko": "이 채널은 실시간 발행 ON이 필요합니다",
+    "en": "This channel needs realtime publish ON",
+    "ja": "このチャネルは配信ONが必要です",
+    "zh": "该频道需要开启实时发布",
+    "ru": "Этому каналу нужна включённая публикация",
+    "fr": "Ce canal nécessite la publication temps réel",
+    "de": "Dieser Kanal braucht Publish ON"
+  },
+  "chat.admin.operations.channelsOn": {
+    "ko": "채널 {n}/5 켜짐",
+    "en": "{n}/5 channels on",
+    "ja": "チャネル {n}/5 ON",
+    "zh": "已开频道 {n}/5",
+    "ru": "Каналов включено: {n}/5",
+    "fr": "{n}/5 canaux actifs",
+    "de": "{n}/5 Kanäle an"
+  },
+  "chat.admin.operations.unsaved": {
+    "ko": "저장되지 않은 변경이 있습니다",
+    "en": "You have unsaved changes",
+    "ja": "未保存の変更があります",
+    "zh": "有未保存的更改",
+    "ru": "Есть несохранённые изменения",
+    "fr": "Modifications non enregistrées",
+    "de": "Ungespeicherte Änderungen"
+  },
+  "chat.admin.operations.discard": {
+    "ko": "취소",
+    "en": "Discard",
+    "ja": "破棄",
+    "zh": "放弃",
+    "ru": "Отменить",
+    "fr": "Annuler",
+    "de": "Verwerfen"
+  },
+  "chat.admin.operations.opsDesc.support": {
+    "ko": "고객 상담 인박스·게스트 상담",
+    "en": "Support inbox and guest consult",
+    "ja": "サポート受信箱・ゲスト相談",
+    "zh": "客服收件箱与访客咨询",
+    "ru": "Инбокс поддержки и гости",
+    "fr": "Boîte support et invités",
+    "de": "Support-Inbox und Gäste"
+  },
+  "chat.admin.operations.opsDesc.dm": {
+    "ko": "회원 간 1:1 메시지 (팔로우·차단 정책 적용)",
+    "en": "1:1 messages between members (follow/block rules)",
+    "ja": "会員同士の1:1（フォロー/ブロック適用）",
+    "zh": "会员私信（关注/屏蔽规则）",
+    "ru": "Личные сообщения (follow/block)",
+    "fr": "Messages privés (follow/block)",
+    "de": "1:1-Nachrichten (Follow/Block)"
+  },
+  "chat.admin.operations.opsDesc.group": {
+    "ko": "소규모 그룹 방·초대·역할",
+    "en": "Small groups, invites, and roles",
+    "ja": "少人数グループ・招待・役割",
+    "zh": "小群、邀请与角色",
+    "ru": "Группы, приглашения, роли",
+    "fr": "Groupes, invitations, rôles",
+    "de": "Gruppen, Einladungen, Rollen"
+  },
+  "chat.admin.operations.opsDesc.global": {
+    "ko": "전체 회원 공용 채팅 (버스트 제한 적용)",
+    "en": "Site-wide room (burst limits apply)",
+    "ja": "全体チャット（バースト制限あり）",
+    "zh": "全站聊天（有突发限流）",
+    "ru": "Общий чат (burst-лимиты)",
+    "fr": "Salon global (limites de burst)",
+    "de": "Globaler Chat (Burst-Limits)"
+  },
+  "chat.admin.operations.opsDesc.club": {
+    "ko": "클럽 멤버십과 연동된 방",
+    "en": "Rooms linked to club membership",
+    "ja": "クラブ会員制ルーム",
+    "zh": "与俱乐部成员绑定的房间",
+    "ru": "Комнаты клубов",
+    "fr": "Salons liés aux clubs",
+    "de": "Club-gebundene Räume"
+  },
+  "chat.admin.operations.opsDesc.adminNotify": {
+    "ko": "신규 상담 등 관리자 쪽지/알림",
+    "en": "Staff alerts for new support threads",
+    "ja": "新規相談などの管理者通知",
+    "zh": "新咨询等管理员通知",
+    "ru": "Оповещения админам о поддержке",
+    "fr": "Alertes staff (nouveau support)",
+    "de": "Admin-Hinweise zu Support"
+  },
+  "chat.admin.operations.opsDesc.push": {
+    "ko": "브라우저 Web Push (VAPID 설정 필요)",
+    "en": "Browser Web Push (requires VAPID)",
+    "ja": "ブラウザ Web Push（VAPID必要）",
+    "zh": "浏览器 Web Push（需 VAPID）",
+    "ru": "Web Push браузера (нужен VAPID)",
+    "fr": "Web Push navigateur (VAPID requis)",
+    "de": "Browser-Web-Push (VAPID nötig)"
+  },
+  "chat.admin.operations.opsDesc.contentPublish": {
+    "ko": "메시지 실시간 발행·구독 토큰. OFF 시 신규 전송이 닫힙니다.",
+    "en": "Realtime publish & subscription tokens. OFF closes new delivery.",
+    "ja": "リアルタイム配信と購読。OFFで新規配信を閉じます。",
+    "zh": "实时发布与订阅。关闭后停止新投递。",
+    "ru": "Realtime-публикация и токены. OFF закрывает доставку.",
+    "fr": "Publication et jetons d’abonnement. OFF ferme la livraison.",
+    "de": "Publish & Abos. OFF stoppt neue Zustellung."
+  },
+  "chat.admin.dmPolicy.unit": {
+    "ko": "포인트",
+    "en": "points",
+    "ja": "ポイント",
+    "zh": "积分",
+    "ru": "баллов",
+    "fr": "points",
+    "de": "Punkte"
+  },
+  "chat.admin.dmPolicy.costHint": {
+    "ko": "0이면 비상호 팔로우 DM도 무료입니다.",
+    "en": "0 means free even without mutual follow.",
+    "ja": "0なら相互フォローでなくても無料です。",
+    "zh": "0 表示非互关也可免费发 DM。",
+    "ru": "0 — бесплатно без взаимного follow.",
+    "fr": "0 = gratuit sans follow mutuel.",
+    "de": "0 = kostenlos ohne gegenseitiges Follow."
+  },
+  "chat.admin.metrics.pageTitle": {
+    "ko": "실시간 진단",
+    "en": "Realtime diagnostics",
+    "ja": "リアルタイム診断",
+    "zh": "实时诊断",
+    "ru": "Диагностика realtime",
+    "fr": "Diagnostics temps réel",
+    "de": "Echtzeit-Diagnose"
+  },
+  "chat.admin.metrics.refreshNow": {
+    "ko": "새로고침",
+    "en": "Refresh",
+    "ja": "更新",
+    "zh": "刷新",
+    "ru": "Обновить",
+    "fr": "Actualiser",
+    "de": "Aktualisieren"
+  },
+  "chat.admin.metrics.loadFailed": {
+    "ko": "지표를 불러오지 못했습니다",
+    "en": "Could not load metrics",
+    "ja": "指標を取得できませんでした",
+    "zh": "无法加载指标",
+    "ru": "Не удалось загрузить метрики",
+    "fr": "Impossible de charger les métriques",
+    "de": "Metriken konnten nicht geladen werden"
+  },
+  "chat.admin.metrics.groupOutbox": {
+    "ko": "전송 큐 (Outbox)",
+    "en": "Delivery queue (Outbox)",
+    "ja": "配信キュー (Outbox)",
+    "zh": "投递队列 (Outbox)",
+    "ru": "Очередь (Outbox)",
+    "fr": "File de livraison (Outbox)",
+    "de": "Zustellwarteschlange (Outbox)"
+  },
+  "chat.admin.metrics.groupRealtime": {
+    "ko": "실시간 엔진",
+    "en": "Realtime engine",
+    "ja": "リアルタイムエンジン",
+    "zh": "实时引擎",
+    "ru": "Realtime-движок",
+    "fr": "Moteur temps réel",
+    "de": "Echtzeit-Engine"
+  },
+  "chat.admin.metrics.groupClub": {
+    "ko": "클럽 동기화",
+    "en": "Club sync",
+    "ja": "クラブ同期",
+    "zh": "俱乐部同步",
+    "ru": "Синхронизация клуба",
+    "fr": "Sync club",
+    "de": "Club-Sync"
+  },
+  "chat.admin.metrics.groupPush": {
+    "ko": "Web Push",
+    "en": "Web Push",
+    "ja": "Web Push",
+    "zh": "Web Push",
+    "ru": "Web Push",
+    "fr": "Web Push",
+    "de": "Web Push"
+  },
+  "chat.admin.metrics.statusOk": {
+    "ko": "정상",
+    "en": "Healthy",
+    "ja": "正常",
+    "zh": "正常",
+    "ru": "OK",
+    "fr": "OK",
+    "de": "OK"
+  },
+  "chat.admin.metrics.statusWarn": {
+    "ko": "주의",
+    "en": "Attention",
+    "ja": "注意",
+    "zh": "注意",
+    "ru": "Внимание",
+    "fr": "Attention",
+    "de": "Achtung"
+  },
+  "chat.admin.metrics.hintPending": {
+    "ko": "아직 전송되지 않은 이벤트",
+    "en": "Events not yet delivered",
+    "ja": "未配信イベント",
+    "zh": "尚未投递的事件",
+    "ru": "Ещё не доставленные события",
+    "fr": "Événements non livrés",
+    "de": "Noch nicht zugestellte Events"
+  },
+  "chat.admin.metrics.hintDeadLetter": {
+    "ko": "0이 목표입니다",
+    "en": "Target is 0",
+    "ja": "目標は0",
+    "zh": "目标为 0",
+    "ru": "Цель — 0",
+    "fr": "Objectif : 0",
+    "de": "Ziel ist 0"
+  },
+  "chat.admin.metrics.hintOldest": {
+    "ko": "30초 미만 권장",
+    "en": "Prefer under 30s",
+    "ja": "30秒未満が目安",
+    "zh": "建议 30 秒内",
+    "ru": "Желательно < 30 с",
+    "fr": "Idéalement < 30 s",
+    "de": "Idealerweise < 30 s"
+  },
+  "chat.thread.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Laden…"
+  },
+  "chat.thread.reconnecting": {
+    "ko": "연결 다시 시도 중…",
+    "en": "Reconnecting…",
+    "ja": "再接続中…",
+    "zh": "重新连接中…",
+    "ru": "Переподключение…",
+    "fr": "Reconnexion…",
+    "de": "Verbindung wird wiederhergestellt…"
+  },
+  "chat.thread.more": {
+    "ko": "더보기",
+    "en": "More",
+    "ja": "その他",
+    "zh": "更多",
+    "ru": "Ещё",
+    "fr": "Plus",
+    "de": "Mehr"
+  },
+  "chat.thread.close": {
+    "ko": "대화 닫기",
+    "en": "Close conversation",
+    "ja": "会話を閉じる",
+    "zh": "关闭对话",
+    "ru": "Закрыть чат",
+    "fr": "Fermer la conversation",
+    "de": "Unterhaltung schließen"
+  },
+  "chat.room.muted": {
+    "ko": "알림 꺼짐",
+    "en": "Muted",
+    "ja": "通知オフ",
+    "zh": "已静音",
+    "ru": "Без звука",
+    "fr": "Sourdine",
+    "de": "Stumm"
+  },
+  "chat.group.invite": {
+    "ko": "멤버 초대",
+    "en": "Invite members",
+    "ja": "メンバーを招待",
+    "zh": "邀请成员",
+    "ru": "Пригласить участников",
+    "fr": "Inviter des membres",
+    "de": "Mitglieder einladen"
+  },
+  "chat.club.requestFailed": {
+    "ko": "요청을 처리하지 못했습니다",
+    "en": "Request failed",
+    "ja": "リクエストを処理できませんでした",
+    "zh": "请求处理失败",
+    "ru": "Не удалось выполнить запрос",
+    "fr": "Échec de la demande",
+    "de": "Anfrage fehlgeschlagen"
+  },
+  "chat.club.moderation.title": {
+    "ko": "강퇴·차단 관리",
+    "en": "Kick & ban management",
+    "ja": "強制退会・ブロック管理",
+    "zh": "移出与封禁管理",
+    "ru": "Исключение и блокировка",
+    "fr": "Exclusions et bannissements",
+    "de": "Rauswurf- & Sperrverwaltung"
+  },
+  "chat.club.moderation.description": {
+    "ko": "강퇴는 다시 가입할 수 있고, 차단은 해제하기 전까지 가입과 초대를 모두 막습니다.",
+    "en": "Kicked members can rejoin. Banned members cannot join or be invited until unbanned.",
+    "ja": "強制退会は再加入できますが、ブロックは解除まで加入も招待もできません。",
+    "zh": "被移出的成员可重新加入；被封禁的成员在解封前无法加入或被邀请。",
+    "ru": "Исключённые могут вступить снова; заблокированные — только после разблокировки.",
+    "fr": "Un membre exclu peut revenir ; un membre banni ne peut ni rejoindre ni être invité avant le débannissement.",
+    "de": "Entfernte Mitglieder können wieder beitreten; gesperrte erst nach Aufhebung der Sperre."
+  },
+  "chat.club.moderation.kick": {
+    "ko": "강퇴",
+    "en": "Kick",
+    "ja": "強制退会",
+    "zh": "移出",
+    "ru": "Исключить",
+    "fr": "Exclure",
+    "de": "Entfernen"
+  },
+  "chat.club.moderation.ban": {
+    "ko": "차단",
+    "en": "Ban",
+    "ja": "ブロック",
+    "zh": "封禁",
+    "ru": "Заблокировать",
+    "fr": "Bannir",
+    "de": "Sperren"
+  },
+  "chat.club.moderation.unban": {
+    "ko": "차단 해제",
+    "en": "Unban",
+    "ja": "ブロック解除",
+    "zh": "解除封禁",
+    "ru": "Разблокировать",
+    "fr": "Débannir",
+    "de": "Entsperren"
+  },
+  "chat.club.moderation.banned": {
+    "ko": "차단된 회원",
+    "en": "Banned members",
+    "ja": "ブロック中のメンバー",
+    "zh": "已封禁成员",
+    "ru": "Заблокированные участники",
+    "fr": "Membres bannis",
+    "de": "Gesperrte Mitglieder"
+  },
+  "chat.club.moderation.audit": {
+    "ko": "최근 운영 기록",
+    "en": "Recent moderation log",
+    "ja": "最近の運営記録",
+    "zh": "最近管理记录",
+    "ru": "Журнал модерации",
+    "fr": "Journal de modération",
+    "de": "Moderationsprotokoll"
+  },
+  "chat.club.moderation.auditEmpty": {
+    "ko": "기록 없음",
+    "en": "No records",
+    "ja": "記録なし",
+    "zh": "暂无记录",
+    "ru": "Нет записей",
+    "fr": "Aucun enregistrement",
+    "de": "Keine Einträge"
+  },
+  "chat.club.moderation.banReasonPrompt": {
+    "ko": "차단 사유(선택, 최대 200자)",
+    "en": "Ban reason (optional, max 200 chars)",
+    "ja": "ブロック理由（任意・最大200字）",
+    "zh": "封禁原因（可选，最多 200 字）",
+    "ru": "Причина блокировки (необязательно, до 200 символов)",
+    "fr": "Motif du bannissement (facultatif, 200 car. max)",
+    "de": "Sperrgrund (optional, max. 200 Zeichen)"
+  },
+  "chat.club.moderation.confirmKick": {
+    "ko": "{name} 님을 강퇴할까요?",
+    "en": "Kick {name}?",
+    "ja": "{name} さんを強制退会させますか？",
+    "zh": "要移出 {name} 吗？",
+    "ru": "Исключить {name}?",
+    "fr": "Exclure {name} ?",
+    "de": "{name} entfernen?"
+  },
+  "chat.club.moderation.confirmBan": {
+    "ko": "{name} 님을 차단할까요?",
+    "en": "Ban {name}?",
+    "ja": "{name} さんをブロックしますか？",
+    "zh": "要封禁 {name} 吗？",
+    "ru": "Заблокировать {name}?",
+    "fr": "Bannir {name} ?",
+    "de": "{name} sperren?"
+  },
+  "chat.club.moderation.confirmUnban": {
+    "ko": "{name} 님의 차단을 해제할까요?",
+    "en": "Unban {name}?",
+    "ja": "{name} さんのブロックを解除しますか？",
+    "zh": "要解除对 {name} 的封禁吗？",
+    "ru": "Разблокировать {name}?",
+    "fr": "Débannir {name} ?",
+    "de": "{name} entsperren?"
+  },
+  "chat.club.moderation.actionFailed": {
+    "ko": "처리에 실패했습니다",
+    "en": "Could not complete the action",
+    "ja": "処理に失敗しました",
+    "zh": "操作失败",
+    "ru": "Не удалось выполнить действие",
+    "fr": "Échec de l'opération",
+    "de": "Aktion fehlgeschlagen"
+  },
+  "chat.club.moderation.unbanFailed": {
+    "ko": "차단을 해제하지 못했습니다",
+    "en": "Could not unban",
+    "ja": "ブロックを解除できませんでした",
+    "zh": "无法解除封禁",
+    "ru": "Не удалось разблокировать",
+    "fr": "Impossible de débannir",
+    "de": "Entsperren fehlgeschlagen"
+  },
+  "chat.ctx.open": {
+    "ko": "대화 열기",
+    "en": "Open chat",
+    "ja": "開く",
+    "zh": "打开",
+    "ru": "Открыть",
+    "fr": "Ouvrir",
+    "de": "Öffnen"
+  },
+  "chat.ctx.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "chat.club.gradesLink": {
+    "ko": "등급 관리",
+    "en": "Manage grades",
+    "ja": "等級管理",
+    "zh": "等级管理",
+    "ru": "Уровни",
+    "fr": "Grades",
+    "de": "Stufen"
+  },
+  "chat.club.openPage": {
+    "ko": "클럽 페이지",
+    "en": "Club page",
+    "ja": "クラブページ",
+    "zh": "俱乐部主页",
+    "ru": "Страница клуба",
+    "fr": "Page du club",
+    "de": "Club-Seite"
+  },
+  "chat.permission.manage": {
+    "ko": "상담 관리",
+    "en": "Manage chat",
+    "ja": "チャットの管理",
+    "zh": "管理聊天",
+    "ru": "Управление чатом",
+    "fr": "Gérer le chat",
+    "de": "Chat verwalten"
+  },
+  "chat.message.deleteConfirm": {
+    "ko": "이 메시지를 삭제할까요?",
+    "en": "Delete this message?",
+    "ja": "このメッセージを削除しますか？",
+    "zh": "要删除这条消息吗？",
+    "ru": "Удалить это сообщение?",
+    "fr": "Supprimer ce message ?",
+    "de": "Diese Nachricht löschen?"
+  },
+  "chat.message.imageAlt": {
+    "ko": "{name}님이 보낸 이미지",
+    "en": "Image from {name}",
+    "ja": "{name}さんが送った画像",
+    "zh": "{name} 发送的图片",
+    "ru": "Изображение от {name}",
+    "fr": "Image de {name}",
+    "de": "Bild von {name}"
+  },
+  "chat.thread.newMessages": {
+    "ko": "새 메시지",
+    "en": "New messages",
+    "ja": "新着メッセージ",
+    "zh": "新消息",
+    "ru": "Новые сообщения",
+    "fr": "Nouveaux messages",
+    "de": "Neue Nachrichten"
+  },
+  "chat.dm.leaveConfirm": {
+    "ko": "이 대화를 목록에서 숨길까요?",
+    "en": "Hide this conversation?",
+    "ja": "この会話を一覧から非表示にしますか？",
+    "zh": "要从列表中隐藏此对话吗？",
+    "ru": "Скрыть этот разговор?",
+    "fr": "Masquer cette conversation ?",
+    "de": "Diese Unterhaltung ausblenden?"
+  },
+  "chat.group.leaveConfirm": {
+    "ko": "이 그룹에서 나갈까요?",
+    "en": "Leave this group?",
+    "ja": "このグループから退出しますか？",
+    "zh": "要退出此群组吗？",
+    "ru": "Покинуть эту группу?",
+    "fr": "Quitter ce groupe ?",
+    "de": "Diese Gruppe verlassen?"
+  },
+  "chat.club.leaveConfirm": {
+    "ko": "이 클럽에서 탈퇴할까요?",
+    "en": "Leave this club?",
+    "ja": "このクラブを退会しますか？",
+    "zh": "要退出此俱乐部吗？",
+    "ru": "Покинуть этот клуб?",
+    "fr": "Quitter ce club ?",
+    "de": "Diesen Club verlassen?"
+  },
+  "chat.group.roleDeleteConfirm": {
+    "ko": "'{name}' 역할을 삭제할까요?",
+    "en": "Delete the role \"{name}\"?",
+    "ja": "ロール「{name}」を削除しますか？",
+    "zh": "要删除角色“{name}”吗？",
+    "ru": "Удалить роль «{name}»?",
+    "fr": "Supprimer le rôle « {name} » ?",
+    "de": "Rolle „{name}“ löschen?"
+  }
+}

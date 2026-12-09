@@ -1,0 +1,2288 @@
+{
+  "plugin.club.name": {
+    "ko": "클럽",
+    "en": "Club",
+    "ja": "クラブ",
+    "zh": "俱乐部",
+    "ru": "Клуб",
+    "fr": "Club",
+    "de": "Club"
+  },
+  "club.admin.menu.item": {
+    "ko": "클럽 관리",
+    "en": "Clubs",
+    "ja": "クラブ管理",
+    "zh": "俱乐部管理",
+    "ru": "Клубы",
+    "fr": "Clubs",
+    "de": "Clubs"
+  },
+  "club.admin.page.title": {
+    "ko": "클럽 관리",
+    "en": "Club management",
+    "ja": "クラブ管理",
+    "zh": "俱乐部管理",
+    "ru": "Управление клубами",
+    "fr": "Gestion des clubs",
+    "de": "Club-Verwaltung"
+  },
+  "club.admin.page.desc": {
+    "ko": "클럽 목록·상세(멤버십 불필요)·보관/차단. 게시판·신고는 후속.",
+    "en": "List/detail (no membership required), archive and bans. Boards/reports later.",
+    "ja": "一覧・詳細(所属不要)・保管/BAN。掲示板・通報は後日。",
+    "zh": "列表/详情(无需会员)、归档与封禁。看板/举报稍后。",
+    "ru": "Список/детали без членства, архив и баны. Доски/жалобы позже.",
+    "fr": "Liste/détail sans adhésion, archive et bans. Forums/signalements plus tard.",
+    "de": "Liste/Detail ohne Mitgliedschaft, Archiv und Bans. Boards/Reports später."
+  },
+  "club.admin.panel.listTitle": {
+    "ko": "클럽 목록",
+    "en": "Club list",
+    "ja": "クラブ一覧",
+    "zh": "俱乐部列表",
+    "ru": "Список клубов",
+    "fr": "Liste des clubs",
+    "de": "Club-Liste"
+  },
+  "club.admin.search.placeholder": {
+    "ko": "클럽 이름 또는 slug",
+    "en": "Club name or slug",
+    "ja": "クラブ名または slug",
+    "zh": "俱乐部名称或 slug",
+    "ru": "Имя или slug клуба",
+    "fr": "Nom ou slug du club",
+    "de": "Clubname oder Slug"
+  },
+  "club.admin.filter.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "club.admin.status.active": {
+    "ko": "운영 중",
+    "en": "Active",
+    "ja": "運営中",
+    "zh": "运营中",
+    "ru": "Активен",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "club.admin.status.archived": {
+    "ko": "보관됨",
+    "en": "Archived",
+    "ja": "保管中",
+    "zh": "已归档",
+    "ru": "В архиве",
+    "fr": "Archivé",
+    "de": "Archiviert"
+  },
+  "club.admin.col.name": {
+    "ko": "클럽",
+    "en": "Club",
+    "ja": "クラブ",
+    "zh": "俱乐部",
+    "ru": "Клуб",
+    "fr": "Club",
+    "de": "Club"
+  },
+  "club.admin.col.owner": {
+    "ko": "소유자",
+    "en": "Owner",
+    "ja": "オーナー",
+    "zh": "所有者",
+    "ru": "Владелец",
+    "fr": "Propriétaire",
+    "de": "Inhaber"
+  },
+  "club.admin.col.members": {
+    "ko": "멤버",
+    "en": "Members",
+    "ja": "メンバー",
+    "zh": "成员",
+    "ru": "Участники",
+    "fr": "Membres",
+    "de": "Mitglieder"
+  },
+  "club.admin.col.posts": {
+    "ko": "게시글",
+    "en": "Posts",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Посты",
+    "fr": "Publications",
+    "de": "Beiträge"
+  },
+  "club.admin.col.status": {
+    "ko": "상태",
+    "en": "Status",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Статус",
+    "fr": "Statut",
+    "de": "Status"
+  },
+  "club.admin.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "club.admin.action.open": {
+    "ko": "공개 페이지",
+    "en": "Open public page",
+    "ja": "公開ページ",
+    "zh": "打开公开页",
+    "ru": "Открыть страницу",
+    "fr": "Ouvrir la page",
+    "de": "Öffentliche Seite"
+  },
+  "club.admin.action.archive": {
+    "ko": "보관",
+    "en": "Archive",
+    "ja": "保管",
+    "zh": "归档",
+    "ru": "В архив",
+    "fr": "Archiver",
+    "de": "Archivieren"
+  },
+  "club.admin.action.restore": {
+    "ko": "복원",
+    "en": "Restore",
+    "ja": "復元",
+    "zh": "恢复",
+    "ru": "Восстановить",
+    "fr": "Restaurer",
+    "de": "Wiederherstellen"
+  },
+  "club.admin.empty": {
+    "ko": "클럽이 없습니다",
+    "en": "No clubs",
+    "ja": "クラブがありません",
+    "zh": "暂无俱乐部",
+    "ru": "Нет клубов",
+    "fr": "Aucun club",
+    "de": "Keine Clubs"
+  },
+  "club.public.menu.clubs": {
+    "ko": "클럽",
+    "en": "Clubs",
+    "ja": "クラブ",
+    "zh": "俱乐部",
+    "ru": "Клубы",
+    "fr": "Clubs",
+    "de": "Clubs"
+  },
+  "club.public.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Laden…"
+  },
+  "club.public.noDescription": {
+    "ko": "아직 소개가 없습니다.",
+    "en": "No description yet.",
+    "ja": "まだ紹介がありません。",
+    "zh": "暂无简介。",
+    "ru": "Описание пока нет.",
+    "fr": "Pas encore de description.",
+    "de": "Noch keine Beschreibung."
+  },
+  "club.public.memberCount": {
+    "ko": "멤버 {n}",
+    "en": "{n} members",
+    "ja": "メンバー {n}",
+    "zh": "成员 {n}",
+    "ru": "Участников: {n}",
+    "fr": "{n} membres",
+    "de": "{n} Mitglieder"
+  },
+  "club.public.memberCountMax": {
+    "ko": "멤버 {n} / {max}",
+    "en": "{n} / {max} members",
+    "ja": "メンバー {n}/{max}",
+    "zh": "成员 {n}/{max}",
+    "ru": "{n}/{max} участников",
+    "fr": "{n}/{max} membres",
+    "de": "{n}/{max} Mitglieder"
+  },
+  "club.public.visibility.public": {
+    "ko": "공개",
+    "en": "Public",
+    "ja": "公開",
+    "zh": "公开",
+    "ru": "Публичный",
+    "fr": "Public",
+    "de": "Öffentlich"
+  },
+  "club.public.visibility.private": {
+    "ko": "비공개",
+    "en": "Private",
+    "ja": "非公開",
+    "zh": "私密",
+    "ru": "Закрытый",
+    "fr": "Privé",
+    "de": "Privat"
+  },
+  "club.public.joinPolicy.open": {
+    "ko": "바로 가입",
+    "en": "Open join",
+    "ja": "すぐ参加",
+    "zh": "直接加入",
+    "ru": "Свободный вход",
+    "fr": "Adhésion libre",
+    "de": "Offener Beitritt"
+  },
+  "club.public.joinPolicy.approval": {
+    "ko": "승인 후 가입",
+    "en": "Approval required",
+    "ja": "承認後参加",
+    "zh": "需审批",
+    "ru": "Нужно одобрение",
+    "fr": "Sur approbation",
+    "de": "Genehmigung nötig"
+  },
+  "club.public.joinPolicy.invite": {
+    "ko": "초대만",
+    "en": "Invite only",
+    "ja": "招待のみ",
+    "zh": "仅邀请",
+    "ru": "Только по приглашению",
+    "fr": "Sur invitation",
+    "de": "Nur Einladung"
+  },
+  "club.public.role.owner": {
+    "ko": "소유자",
+    "en": "Owner",
+    "ja": "オーナー",
+    "zh": "所有者",
+    "ru": "Владелец",
+    "fr": "Propriétaire",
+    "de": "Inhaber"
+  },
+  "club.public.role.admin": {
+    "ko": "관리자",
+    "en": "Admin",
+    "ja": "管理者",
+    "zh": "管理员",
+    "ru": "Админ",
+    "fr": "Admin",
+    "de": "Admin"
+  },
+  "club.public.role.moderator": {
+    "ko": "모더레이터",
+    "en": "Moderator",
+    "ja": "モデレーター",
+    "zh": "版主",
+    "ru": "Модератор",
+    "fr": "Modérateur",
+    "de": "Moderator"
+  },
+  "club.public.role.member": {
+    "ko": "멤버",
+    "en": "Member",
+    "ja": "メンバー",
+    "zh": "成员",
+    "ru": "Участник",
+    "fr": "Membre",
+    "de": "Mitglied"
+  },
+  "club.public.membership.none": {
+    "ko": "미가입",
+    "en": "Not a member",
+    "ja": "未参加",
+    "zh": "未加入",
+    "ru": "Не участник",
+    "fr": "Non membre",
+    "de": "Kein Mitglied"
+  },
+  "club.public.membership.active": {
+    "ko": "멤버",
+    "en": "Member",
+    "ja": "メンバー",
+    "zh": "成员",
+    "ru": "Участник",
+    "fr": "Membre",
+    "de": "Mitglied"
+  },
+  "club.public.membership.pending": {
+    "ko": "승인 대기",
+    "en": "Pending",
+    "ja": "承認待ち",
+    "zh": "待审批",
+    "ru": "Ожидает",
+    "fr": "En attente",
+    "de": "Ausstehend"
+  },
+  "club.public.membership.invited": {
+    "ko": "초대됨",
+    "en": "Invited",
+    "ja": "招待済み",
+    "zh": "已邀请",
+    "ru": "Приглашён",
+    "fr": "Invité",
+    "de": "Eingeladen"
+  },
+  "club.public.membership.left": {
+    "ko": "탈퇴",
+    "en": "Left",
+    "ja": "退会",
+    "zh": "已退出",
+    "ru": "Вышел",
+    "fr": "Parti",
+    "de": "Verlassen"
+  },
+  "club.public.membership.rejected": {
+    "ko": "거절됨",
+    "en": "Rejected",
+    "ja": "拒否",
+    "zh": "已拒绝",
+    "ru": "Отклонён",
+    "fr": "Refusé",
+    "de": "Abgelehnt"
+  },
+  "club.public.discover.title": {
+    "ko": "클럽 찾기",
+    "en": "Discover clubs",
+    "ja": "クラブを探す",
+    "zh": "发现俱乐部",
+    "ru": "Клубы",
+    "fr": "Découvrir les clubs",
+    "de": "Clubs entdecken"
+  },
+  "club.public.discover.desc": {
+    "ko": "관심사가 같은 사람들의 클럽을 찾아 가입하고 소통하세요.",
+    "en": "Find clubs that match your interests, join, and chat.",
+    "ja": "同じ興味のクラブを見つけて参加・交流。",
+    "zh": "找到志同道合的俱乐部，加入并交流。",
+    "ru": "Находите клубы по интересам, вступайте и общайтесь.",
+    "fr": "Trouvez des clubs qui vous ressemblent, rejoignez et échangez.",
+    "de": "Finde Clubs nach Interessen, tritt bei und chatte."
+  },
+  "club.public.discover.create": {
+    "ko": "새 클럽",
+    "en": "New club",
+    "ja": "新しいクラブ",
+    "zh": "新建俱乐部",
+    "ru": "Новый клуб",
+    "fr": "Nouveau club",
+    "de": "Neuer Club"
+  },
+  "club.public.discover.searchPh": {
+    "ko": "클럽 이름 또는 주소 검색",
+    "en": "Search by name or slug",
+    "ja": "名前またはアドレスで検索",
+    "zh": "按名称或地址搜索",
+    "ru": "Поиск по имени или slug",
+    "fr": "Rechercher par nom ou slug",
+    "de": "Nach Name oder Slug suchen"
+  },
+  "club.public.discover.loadFailed": {
+    "ko": "클럽을 불러오지 못했습니다.",
+    "en": "Could not load clubs.",
+    "ja": "クラブを読み込めませんでした。",
+    "zh": "无法加载俱乐部。",
+    "ru": "Не удалось загрузить клубы.",
+    "fr": "Impossible de charger les clubs.",
+    "de": "Clubs konnten nicht geladen werden."
+  },
+  "club.public.discover.emptyTitle": {
+    "ko": "조건에 맞는 클럽이 없습니다",
+    "en": "No clubs match",
+    "ja": "条件に合うクラブがありません",
+    "zh": "没有匹配的俱乐部",
+    "ru": "Нет подходящих клубов",
+    "fr": "Aucun club ne correspond",
+    "de": "Keine passenden Clubs"
+  },
+  "club.public.discover.emptyDesc": {
+    "ko": "검색어를 바꾸거나 새 클럽을 만들어 보세요.",
+    "en": "Try another search or create a club.",
+    "ja": "検索を変えるか、新しいクラブを作ってみましょう。",
+    "zh": "换个关键词，或创建一个新俱乐部。",
+    "ru": "Измените запрос или создайте клуб.",
+    "fr": "Modifiez la recherche ou créez un club.",
+    "de": "Andere Suche oder neuen Club erstellen."
+  },
+  "club.public.create.title": {
+    "ko": "새 클럽 만들기",
+    "en": "Create a club",
+    "ja": "クラブを作成",
+    "zh": "创建俱乐部",
+    "ru": "Создать клуб",
+    "fr": "Créer un club",
+    "de": "Club erstellen"
+  },
+  "club.public.create.desc": {
+    "ko": "이름과 주소를 정하고, 가입 방식을 선택하세요.",
+    "en": "Pick a name and URL, then choose how people join.",
+    "ja": "名前とURLを決め、参加方法を選びます。",
+    "zh": "设置名称和地址，并选择加入方式。",
+    "ru": "Задайте имя и адрес, выберите способ вступления.",
+    "fr": "Choisissez un nom, une URL et le mode d’adhésion.",
+    "de": "Name und URL wählen, Beitrittsart festlegen."
+  },
+  "club.public.create.back": {
+    "ko": "클럽 목록",
+    "en": "Back to clubs",
+    "ja": "クラブ一覧",
+    "zh": "返回列表",
+    "ru": "К списку",
+    "fr": "Retour aux clubs",
+    "de": "Zur Club-Liste"
+  },
+  "club.public.create.loginTitle": {
+    "ko": "로그인이 필요합니다",
+    "en": "Sign in required",
+    "ja": "ログインが必要です",
+    "zh": "需要登录",
+    "ru": "Нужен вход",
+    "fr": "Connexion requise",
+    "de": "Anmeldung erforderlich"
+  },
+  "club.public.create.loginDesc": {
+    "ko": "로그인한 회원만 클럽을 만들 수 있습니다.",
+    "en": "Only signed-in members can create clubs.",
+    "ja": "ログイン会員のみクラブを作成できます。",
+    "zh": "仅登录会员可创建俱乐部。",
+    "ru": "Создавать клубы могут только вошедшие.",
+    "fr": "Seuls les membres connectés peuvent créer un club.",
+    "de": "Nur angemeldete Mitglieder können Clubs erstellen."
+  },
+  "club.public.create.submit": {
+    "ko": "클럽 만들기",
+    "en": "Create club",
+    "ja": "作成する",
+    "zh": "创建",
+    "ru": "Создать",
+    "fr": "Créer",
+    "de": "Erstellen"
+  },
+  "club.public.create.submitting": {
+    "ko": "만드는 중…",
+    "en": "Creating…",
+    "ja": "作成中…",
+    "zh": "创建中…",
+    "ru": "Создание…",
+    "fr": "Création…",
+    "de": "Wird erstellt…"
+  },
+  "club.public.create.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "club.public.create.visibilityPublicHint": {
+    "ko": "검색·목록에 노출됩니다. 누구나 찾을 수 있어요.",
+    "en": "Listed in search and discover for everyone.",
+    "ja": "検索・一覧に表示され、誰でも見つけられます。",
+    "zh": "会出现在搜索和发现列表中，任何人都能找到。",
+    "ru": "Виден в поиске и каталоге для всех.",
+    "fr": "Visible dans la recherche et le catalogue.",
+    "de": "Erscheint in Suche und Entdecken für alle."
+  },
+  "club.public.create.visibilityPrivateHint": {
+    "ko": "멤버·초대된 사람만 목록에서 볼 수 있어요.",
+    "en": "Only members and invitees can see it in lists.",
+    "ja": "メンバーと招待された人だけが一覧で見られます。",
+    "zh": "仅成员和受邀者可在列表中看到。",
+    "ru": "В списках виден только участникам и приглашённым.",
+    "fr": "Visible uniquement aux membres et invités.",
+    "de": "Nur Mitglieder und Eingeladene sehen ihn in Listen."
+  },
+  "club.public.create.joinOpenHint": {
+    "ko": "신청 즉시 가입됩니다.",
+    "en": "Anyone can join immediately.",
+    "ja": "申請するとすぐに参加できます。",
+    "zh": "申请后立即加入。",
+    "ru": "Вступление сразу после заявки.",
+    "fr": "Adhésion immédiate.",
+    "de": "Sofortiger Beitritt."
+  },
+  "club.public.create.joinApprovalHint": {
+    "ko": "운영자가 승인해야 가입됩니다.",
+    "en": "Owners must approve join requests.",
+    "ja": "運営者の承認が必要です。",
+    "zh": "需管理员批准后加入。",
+    "ru": "Нужно одобрение владельца.",
+    "fr": "Validation par un responsable requise.",
+    "de": "Freigabe durch Verantwortliche nötig."
+  },
+  "club.public.create.joinInviteHint": {
+    "ko": "초대받은 사람만 들어올 수 있어요.",
+    "en": "Only people you invite can join.",
+    "ja": "招待された人だけが参加できます。",
+    "zh": "仅受邀者可加入。",
+    "ru": "Только по приглашению.",
+    "fr": "Uniquement sur invitation.",
+    "de": "Nur mit Einladung."
+  },
+  "club.public.field.name": {
+    "ko": "클럽 이름",
+    "en": "Club name",
+    "ja": "クラブ名",
+    "zh": "俱乐部名称",
+    "ru": "Название",
+    "fr": "Nom du club",
+    "de": "Clubname"
+  },
+  "club.public.field.nameHint": {
+    "ko": "회원에게 보여지는 이름입니다.",
+    "en": "Shown to members.",
+    "ja": "メンバーに表示される名前。",
+    "zh": "向成员展示的名称。",
+    "ru": "Видно участникам.",
+    "fr": "Visible aux membres.",
+    "de": "Sichtbar für Mitglieder."
+  },
+  "club.public.field.namePh": {
+    "ko": "예: 주말 등산 모임",
+    "en": "e.g. Weekend hikers",
+    "ja": "例: 週末ハイク",
+    "zh": "例如：周末登山",
+    "ru": "напр. Походы",
+    "fr": "ex. Rando du week-end",
+    "de": "z. B. Wochenend-Wanderer"
+  },
+  "club.public.field.slug": {
+    "ko": "클럽 주소",
+    "en": "Club URL",
+    "ja": "クラブURL",
+    "zh": "俱乐部地址",
+    "ru": "Адрес клуба",
+    "fr": "URL du club",
+    "de": "Club-URL"
+  },
+  "club.public.field.slugHint": {
+    "ko": "공개 주소: {path}",
+    "en": "Public URL: {path}",
+    "ja": "公開URL: {path}",
+    "zh": "公开地址：{path}",
+    "ru": "Публичный URL: {path}",
+    "fr": "URL publique : {path}",
+    "de": "Öffentliche URL: {path}"
+  },
+  "club.public.field.description": {
+    "ko": "소개",
+    "en": "About",
+    "ja": "紹介",
+    "zh": "简介",
+    "ru": "Описание",
+    "fr": "À propos",
+    "de": "Beschreibung"
+  },
+  "club.public.field.descriptionPh": {
+    "ko": "클럽을 한두 문장으로 소개해 주세요.",
+    "en": "Describe the club in a sentence or two.",
+    "ja": "クラブを一文で紹介してください。",
+    "zh": "用一两句话介绍俱乐部。",
+    "ru": "Опишите клуб парой предложений.",
+    "fr": "Décrivez le club en une ou deux phrases.",
+    "de": "Beschreibe den Club in ein bis zwei Sätzen."
+  },
+  "club.public.field.visibility": {
+    "ko": "공개 범위",
+    "en": "Visibility",
+    "ja": "公開範囲",
+    "zh": "可见性",
+    "ru": "Видимость",
+    "fr": "Visibilité",
+    "de": "Sichtbarkeit"
+  },
+  "club.public.field.joinPolicy": {
+    "ko": "가입 방식",
+    "en": "Join policy",
+    "ja": "参加方法",
+    "zh": "加入方式",
+    "ru": "Вступление",
+    "fr": "Adhésion",
+    "de": "Beitritt"
+  },
+  "club.public.action.login": {
+    "ko": "로그인",
+    "en": "Sign in",
+    "ja": "ログイン",
+    "zh": "登录",
+    "ru": "Войти",
+    "fr": "Se connecter",
+    "de": "Anmelden"
+  },
+  "club.public.action.loginToJoin": {
+    "ko": "로그인하고 가입",
+    "en": "Sign in to join",
+    "ja": "ログインして参加",
+    "zh": "登录后加入",
+    "ru": "Войти и вступить",
+    "fr": "Se connecter pour rejoindre",
+    "de": "Anmelden zum Beitreten"
+  },
+  "club.public.action.join": {
+    "ko": "가입",
+    "en": "Join",
+    "ja": "参加",
+    "zh": "加入",
+    "ru": "Вступить",
+    "fr": "Rejoindre",
+    "de": "Beitreten"
+  },
+  "club.public.action.leave": {
+    "ko": "탈퇴",
+    "en": "Leave",
+    "ja": "退会",
+    "zh": "退出",
+    "ru": "Выйти",
+    "fr": "Quitter",
+    "de": "Verlassen"
+  },
+  "club.public.action.pending": {
+    "ko": "승인 대기 중",
+    "en": "Pending approval",
+    "ja": "承認待ち",
+    "zh": "待审批",
+    "ru": "Ожидает одобрения",
+    "fr": "En attente d’approbation",
+    "de": "Genehmigung ausstehend"
+  },
+  "club.public.action.acceptInvite": {
+    "ko": "초대 수락",
+    "en": "Accept invite",
+    "ja": "招待を受ける",
+    "zh": "接受邀请",
+    "ru": "Принять приглашение",
+    "fr": "Accepter l’invitation",
+    "de": "Einladung annehmen"
+  },
+  "club.public.action.working": {
+    "ko": "처리 중…",
+    "en": "Working…",
+    "ja": "処理中…",
+    "zh": "处理中…",
+    "ru": "Обработка…",
+    "fr": "Traitement…",
+    "de": "Wird verarbeitet…"
+  },
+  "club.public.toast.created": {
+    "ko": "클럽을 만들었습니다.",
+    "en": "Club created.",
+    "ja": "クラブを作成しました。",
+    "zh": "俱乐部已创建。",
+    "ru": "Клуб создан.",
+    "fr": "Club créé.",
+    "de": "Club erstellt."
+  },
+  "club.public.toast.joined": {
+    "ko": "클럽에 가입했습니다.",
+    "en": "You joined the club.",
+    "ja": "クラブに参加しました。",
+    "zh": "已加入俱乐部。",
+    "ru": "Вы вступили в клуб.",
+    "fr": "Vous avez rejoint le club.",
+    "de": "Du bist dem Club beigetreten."
+  },
+  "club.public.toast.joinPending": {
+    "ko": "가입 요청을 보냈습니다. 승인 대기 중입니다.",
+    "en": "Join request sent. Waiting for approval.",
+    "ja": "参加申請を送りました。承認待ちです。",
+    "zh": "已发送加入申请，等待审批。",
+    "ru": "Заявка отправлена, ждите одобрения.",
+    "fr": "Demande envoyée, en attente d’approbation.",
+    "de": "Beitrittsanfrage gesendet, warte auf Genehmigung."
+  },
+  "club.public.toast.joinFailed": {
+    "ko": "가입에 실패했습니다.",
+    "en": "Could not join.",
+    "ja": "参加に失敗しました。",
+    "zh": "加入失败。",
+    "ru": "Не удалось вступить.",
+    "fr": "Échec de l’adhésion.",
+    "de": "Beitritt fehlgeschlagen."
+  },
+  "club.public.toast.left": {
+    "ko": "클럽에서 나갔습니다.",
+    "en": "You left the club.",
+    "ja": "クラブを退会しました。",
+    "zh": "已退出俱乐部。",
+    "ru": "Вы вышли из клуба.",
+    "fr": "Vous avez quitté le club.",
+    "de": "Du hast den Club verlassen."
+  },
+  "club.public.toast.leaveFailed": {
+    "ko": "탈퇴에 실패했습니다.",
+    "en": "Could not leave.",
+    "ja": "退会に失敗しました。",
+    "zh": "退出失败。",
+    "ru": "Не удалось выйти.",
+    "fr": "Échec de la sortie.",
+    "de": "Verlassen fehlgeschlagen."
+  },
+  "club.public.toast.pollFailed": {
+    "ko": "투표를 처리하지 못했습니다.",
+    "en": "Could not update the poll.",
+    "ja": "投票を処理できませんでした。",
+    "zh": "无法处理投票。",
+    "ru": "Не удалось обработать опрос.",
+    "fr": "Impossible de traiter le sondage.",
+    "de": "Umfrage konnte nicht verarbeitet werden."
+  },
+  "club.public.confirm.leave": {
+    "ko": "정말 이 클럽에서 탈퇴할까요?",
+    "en": "Leave this club?",
+    "ja": "このクラブを退会しますか？",
+    "zh": "确定退出该俱乐部？",
+    "ru": "Выйти из клуба?",
+    "fr": "Quitter ce club ?",
+    "de": "Diesen Club verlassen?"
+  },
+  "club.public.error.slugTaken": {
+    "ko": "이미 사용 중인 클럽 주소입니다.",
+    "en": "That club URL is already taken.",
+    "ja": "そのクラブURLは既に使われています。",
+    "zh": "该俱乐部地址已被占用。",
+    "ru": "Этот адрес уже занят.",
+    "fr": "Cette URL de club est déjà prise.",
+    "de": "Diese Club-URL ist bereits vergeben."
+  },
+  "club.public.error.conflict": {
+    "ko": "요청이 이미 처리되었거나 동시에 처리되어 충돌했습니다. 새로고침 후 다시 확인해 주세요.",
+    "en": "The request was already processed or conflicted with another. Refresh and check again.",
+    "ja": "リクエストは既に処理されたか、他の操作と競合しました。更新して再確認してください。",
+    "zh": "请求已被处理或与其他操作冲突，请刷新后重试。",
+    "ru": "Запрос уже обработан или конфликтует с другим. Обновите страницу и проверьте.",
+    "fr": "La demande a déjà été traitée ou est en conflit. Actualisez et vérifiez.",
+    "de": "Die Anfrage wurde bereits verarbeitet oder kollidierte. Bitte aktualisieren und prüfen."
+  },
+  "club.public.error.createFailed": {
+    "ko": "클럽을 만들지 못했습니다. 입력 내용을 확인해 주세요.",
+    "en": "Could not create the club. Check your inputs.",
+    "ja": "クラブを作成できませんでした。入力を確認してください。",
+    "zh": "无法创建俱乐部，请检查输入。",
+    "ru": "Не удалось создать клуб. Проверьте данные.",
+    "fr": "Impossible de créer le club. Vérifiez les champs.",
+    "de": "Club konnte nicht erstellt werden. Eingaben prüfen."
+  },
+  "club.public.detail.backToList": {
+    "ko": "클럽 목록",
+    "en": "All clubs",
+    "ja": "クラブ一覧",
+    "zh": "全部俱乐部",
+    "ru": "Все клубы",
+    "fr": "Tous les clubs",
+    "de": "Alle Clubs"
+  },
+  "club.public.detail.notFound": {
+    "ko": "클럽을 찾을 수 없습니다",
+    "en": "Club not found",
+    "ja": "クラブが見つかりません",
+    "zh": "未找到俱乐部",
+    "ru": "Клуб не найден",
+    "fr": "Club introuvable",
+    "de": "Club nicht gefunden"
+  },
+  "club.public.detail.tabCommunity": {
+    "ko": "커뮤니티",
+    "en": "Community",
+    "ja": "コミュニティ",
+    "zh": "社区",
+    "ru": "Сообщество",
+    "fr": "Communauté",
+    "de": "Community"
+  },
+  "club.public.detail.tabManage": {
+    "ko": "멤버 관리",
+    "en": "Members",
+    "ja": "メンバー管理",
+    "zh": "成员管理",
+    "ru": "Участники",
+    "fr": "Membres",
+    "de": "Mitglieder"
+  },
+  "club.public.detail.tabSettings": {
+    "ko": "설정",
+    "en": "Settings",
+    "ja": "設定",
+    "zh": "设置",
+    "ru": "Настройки",
+    "fr": "Paramètres",
+    "de": "Einstellungen"
+  },
+  "club.public.detail.openChat": {
+    "ko": "클럽 채팅",
+    "en": "Club chat",
+    "ja": "クラブチャット",
+    "zh": "俱乐部聊天",
+    "ru": "Чат клуба",
+    "fr": "Chat du club",
+    "de": "Club-Chat"
+  },
+  "club.public.detail.membersOnlyTitle": {
+    "ko": "멤버 전용 공간입니다",
+    "en": "Members only",
+    "ja": "メンバー専用です",
+    "zh": "仅限成员",
+    "ru": "Только для участников",
+    "fr": "Réservé aux membres",
+    "de": "Nur für Mitglieder"
+  },
+  "club.public.detail.membersOnlyDesc": {
+    "ko": "가입하면 게시글·투표·채팅을 이용할 수 있습니다.",
+    "en": "Join to see posts, polls, and chat.",
+    "ja": "参加すると投稿・投票・チャットが使えます。",
+    "zh": "加入后可使用帖子、投票和聊天。",
+    "ru": "Вступите, чтобы видеть посты, опросы и чат.",
+    "fr": "Rejoignez pour voir posts, sondages et chat.",
+    "de": "Tritt bei, um Beiträge, Umfragen und Chat zu sehen."
+  },
+  "club.public.card.members": {
+    "ko": "멤버",
+    "en": "Members",
+    "ja": "メンバー",
+    "zh": "成员",
+    "ru": "Участники",
+    "fr": "Membres",
+    "de": "Mitglieder"
+  },
+  "club.public.filter.all": {
+    "ko": "전체",
+    "en": "All",
+    "ja": "全体",
+    "zh": "全部",
+    "ru": "Все",
+    "fr": "Tous",
+    "de": "Alle"
+  },
+  "club.public.filter.allJoin": {
+    "ko": "가입 전체",
+    "en": "Any join",
+    "ja": "参加すべて",
+    "zh": "全部方式",
+    "ru": "Любой вход",
+    "fr": "Toute adhésion",
+    "de": "Jeder Beitritt"
+  },
+  "club.public.filter.visibility": {
+    "ko": "공개 범위",
+    "en": "Visibility",
+    "ja": "公開範囲",
+    "zh": "可见性",
+    "ru": "Видимость",
+    "fr": "Visibilité",
+    "de": "Sichtbarkeit"
+  },
+  "club.public.filter.join": {
+    "ko": "가입 방식",
+    "en": "Join policy",
+    "ja": "参加方法",
+    "zh": "加入方式",
+    "ru": "Вступление",
+    "fr": "Adhésion",
+    "de": "Beitritt"
+  },
+  "club.public.discover.rankingTitle": {
+    "ko": "랭킹 TOP100",
+    "en": "Ranking TOP100",
+    "ja": "ランキング TOP100",
+    "zh": "排行 TOP100",
+    "ru": "Топ-100",
+    "fr": "Top 100",
+    "de": "Top 100"
+  },
+  "club.public.discover.resultCount": {
+    "ko": "{n}개",
+    "en": "{n} clubs",
+    "ja": "{n}件",
+    "zh": "{n} 个",
+    "ru": "{n} клубов",
+    "fr": "{n} clubs",
+    "de": "{n} Clubs"
+  },
+  "club.public.detail.tabHome": {
+    "ko": "홈",
+    "en": "Home",
+    "ja": "ホーム",
+    "zh": "首页",
+    "ru": "Главная",
+    "fr": "Accueil",
+    "de": "Start"
+  },
+  "club.public.detail.tabInfo": {
+    "ko": "정보",
+    "en": "Info",
+    "ja": "情報",
+    "zh": "信息",
+    "ru": "Инфо",
+    "fr": "Infos",
+    "de": "Info"
+  },
+  "club.public.detail.tabPosts": {
+    "ko": "게시판",
+    "en": "Board",
+    "ja": "掲示板",
+    "zh": "帖子",
+    "ru": "Доска",
+    "fr": "Tableau",
+    "de": "Pinnwand"
+  },
+  "club.public.detail.tabProfile": {
+    "ko": "내 프로필",
+    "en": "My profile",
+    "ja": "マイプロフィール",
+    "zh": "我的资料",
+    "ru": "Мой профиль",
+    "fr": "Mon profil",
+    "de": "Mein Profil"
+  },
+  "club.public.profile.title": {
+    "ko": "클럽 프로필",
+    "en": "Club profile",
+    "ja": "クラブプロフィール",
+    "zh": "俱乐部资料",
+    "ru": "Профиль клуба",
+    "fr": "Profil du club",
+    "de": "Club-Profil"
+  },
+  "club.public.profile.hint": {
+    "ko": "이 클럽에서만 쓰는 닉네임입니다. 전역 프로필과 별개이며, 비우면 전역 닉네임이 표시됩니다.",
+    "en": "Nickname for this club only. Separate from your global profile. Leave empty to use your global nickname.",
+    "ja": "このクラブ専用のニックネームです。全体プロフィールとは別で、空にすると全体のニックネームが表示されます。",
+    "zh": "仅在本俱乐部使用的昵称，与全站资料无关。留空则显示全站昵称。",
+    "ru": "Ник только для этого клуба. Отдельно от глобального профиля. Пусто — глобальный ник.",
+    "fr": "Pseudo propre à ce club. Indépendant du profil global. Vide = pseudo global.",
+    "de": "Spitzname nur für diesen Club. Getrennt vom globalen Profil. Leer = globaler Name."
+  },
+  "club.public.profile.nickname": {
+    "ko": "클럽 닉네임",
+    "en": "Club nickname",
+    "ja": "クラブニックネーム",
+    "zh": "俱乐部昵称",
+    "ru": "Ник в клубе",
+    "fr": "Pseudo du club",
+    "de": "Club-Spitzname"
+  },
+  "club.public.profile.nicknamePh": {
+    "ko": "비우면 전역 닉네임 사용",
+    "en": "Empty = use global nickname",
+    "ja": "空なら全体ニックネーム",
+    "zh": "留空使用全站昵称",
+    "ru": "Пусто = глобальный ник",
+    "fr": "Vide = pseudo global",
+    "de": "Leer = globaler Name"
+  },
+  "club.public.profile.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "club.public.profile.saved": {
+    "ko": "클럽 프로필을 저장했습니다",
+    "en": "Club profile saved",
+    "ja": "クラブプロフィールを保存しました",
+    "zh": "俱乐部资料已保存",
+    "ru": "Профиль клуба сохранён",
+    "fr": "Profil du club enregistré",
+    "de": "Club-Profil gespeichert"
+  },
+  "club.public.profile.saveFailed": {
+    "ko": "저장에 실패했습니다",
+    "en": "Could not save",
+    "ja": "保存に失敗しました",
+    "zh": "保存失败",
+    "ru": "Не удалось сохранить",
+    "fr": "Échec de l'enregistrement",
+    "de": "Speichern fehlgeschlagen"
+  },
+  "club.public.detail.about": {
+    "ko": "클럽 소개",
+    "en": "About this club",
+    "ja": "クラブ紹介",
+    "zh": "俱乐部介绍",
+    "ru": "О клубе",
+    "fr": "À propos",
+    "de": "Über den Club"
+  },
+  "club.public.home.notices": {
+    "ko": "공지 게시글",
+    "en": "Notices",
+    "ja": "お知らせ",
+    "zh": "公告",
+    "ru": "Объявления",
+    "fr": "Annonces",
+    "de": "Hinweise"
+  },
+  "club.public.home.recent": {
+    "ko": "최근 게시글",
+    "en": "Recent posts",
+    "ja": "最近の投稿",
+    "zh": "最近帖子",
+    "ru": "Недавние",
+    "fr": "Récents",
+    "de": "Neueste"
+  },
+  "club.public.home.noNotices": {
+    "ko": "등록된 공지가 없습니다.",
+    "en": "No notices yet.",
+    "ja": "お知らせはありません。",
+    "zh": "暂无公告。",
+    "ru": "Объявлений пока нет.",
+    "fr": "Aucune annonce.",
+    "de": "Noch keine Hinweise."
+  },
+  "club.public.home.noRecent": {
+    "ko": "최근 게시글이 없습니다.",
+    "en": "No recent posts.",
+    "ja": "最近の投稿はありません。",
+    "zh": "暂无最近帖子。",
+    "ru": "Нет недавних постов.",
+    "fr": "Aucun message récent.",
+    "de": "Keine neuen Beiträge."
+  },
+  "club.public.home.viewAll": {
+    "ko": "게시판 전체",
+    "en": "View board",
+    "ja": "掲示板へ",
+    "zh": "查看全部",
+    "ru": "Вся доска",
+    "fr": "Voir le tableau",
+    "de": "Zur Pinnwand"
+  },
+  "club.public.board.pin": {
+    "ko": "공지로 등록",
+    "en": "Pin as notice",
+    "ja": "お知らせにする",
+    "zh": "设为公告",
+    "ru": "Закрепить",
+    "fr": "Épingler",
+    "de": "Anheften"
+  },
+  "club.public.board.unpin": {
+    "ko": "공지 해제",
+    "en": "Unpin",
+    "ja": "お知らせ解除",
+    "zh": "取消公告",
+    "ru": "Открепить",
+    "fr": "Désépingler",
+    "de": "Lösen"
+  },
+  "club.public.board.filterNormal": {
+    "ko": "일반",
+    "en": "Posts",
+    "ja": "一般",
+    "zh": "普通",
+    "ru": "Обычные",
+    "fr": "Normales",
+    "de": "Beiträge"
+  },
+  "club.public.board.filterLabel": {
+    "ko": "글 필터",
+    "en": "Post filter",
+    "ja": "投稿フィルタ",
+    "zh": "帖子筛选",
+    "ru": "Фильтр записей",
+    "fr": "Filtre des messages",
+    "de": "Beitragsfilter"
+  },
+  "club.public.board.sortComments": {
+    "ko": "댓글순",
+    "en": "Most comments",
+    "ja": "コメント順",
+    "zh": "评论最多",
+    "ru": "По комментариям",
+    "fr": "Plus commentés",
+    "de": "Meiste Kommentare"
+  },
+  "club.public.board.searchPh": {
+    "ko": "제목·작성자 검색…",
+    "en": "Search title or author…",
+    "ja": "タイトル・投稿者を検索…",
+    "zh": "搜索标题或作者…",
+    "ru": "Поиск по заголовку…",
+    "fr": "Rechercher titre ou auteur…",
+    "de": "Titel oder Autor suchen…"
+  },
+  "club.public.board.emptyFiltered": {
+    "ko": "조건에 맞는 글이 없습니다.",
+    "en": "No posts match your filters.",
+    "ja": "条件に合う投稿がありません。",
+    "zh": "没有符合条件的帖子。",
+    "ru": "Нет записей по фильтру.",
+    "fr": "Aucun message ne correspond.",
+    "de": "Keine Beiträge zu diesen Filtern."
+  },
+  "club.public.board.noticeBadge": {
+    "ko": "필독",
+    "en": "Notice",
+    "ja": "必読",
+    "zh": "必读",
+    "ru": "Важно",
+    "fr": "À lire",
+    "de": "Wichtig"
+  },
+  "club.public.board.backToClub": {
+    "ko": "클럽으로",
+    "en": "Back to club",
+    "ja": "クラブへ戻る",
+    "zh": "返回俱乐部",
+    "ru": "К клубу",
+    "fr": "Retour au club",
+    "de": "Zurück zum Club"
+  },
+  "club.public.board.postNotFound": {
+    "ko": "글을 찾을 수 없습니다.",
+    "en": "Post not found.",
+    "ja": "投稿が見つかりません。",
+    "zh": "找不到帖子。",
+    "ru": "Пост не найден.",
+    "fr": "Message introuvable.",
+    "de": "Beitrag nicht gefunden."
+  },
+  "club.public.board.commentsUnavailable": {
+    "ko": "댓글을 불러올 수 없습니다.",
+    "en": "Comments are unavailable.",
+    "ja": "コメントを読み込めません。",
+    "zh": "无法加载评论。",
+    "ru": "Комментарии недоступны.",
+    "fr": "Commentaires indisponibles.",
+    "de": "Kommentare nicht verfügbar."
+  },
+  "club.public.detail.myStatus": {
+    "ko": "내 상태",
+    "en": "My status",
+    "ja": "自分の状態",
+    "zh": "我的状态",
+    "ru": "Мой статус",
+    "fr": "Mon statut",
+    "de": "Mein Status"
+  },
+  "club.public.settings.avatar": {
+    "ko": "프로필 이미지",
+    "en": "Profile image",
+    "ja": "プロフィール画像",
+    "zh": "头像",
+    "ru": "Аватар",
+    "fr": "Image de profil",
+    "de": "Profilbild"
+  },
+  "club.public.settings.changeAvatar": {
+    "ko": "프로필 변경",
+    "en": "Change profile",
+    "ja": "画像を変更",
+    "zh": "更换头像",
+    "ru": "Сменить аватар",
+    "fr": "Changer la photo",
+    "de": "Profil ändern"
+  },
+  "club.public.settings.cover": {
+    "ko": "배경 이미지",
+    "en": "Cover image",
+    "ja": "カバー画像",
+    "zh": "封面图",
+    "ru": "Обложка",
+    "fr": "Image de couverture",
+    "de": "Titelbild"
+  },
+  "club.public.settings.changeCover": {
+    "ko": "배경 변경",
+    "en": "Change cover",
+    "ja": "カバーを変更",
+    "zh": "更换封面",
+    "ru": "Сменить обложку",
+    "fr": "Changer la couverture",
+    "de": "Titelbild ändern"
+  },
+  "club.public.settings.removeCover": {
+    "ko": "배경 제거",
+    "en": "Remove cover",
+    "ja": "カバーを削除",
+    "zh": "移除封面",
+    "ru": "Убрать обложку",
+    "fr": "Retirer la couverture",
+    "de": "Titelbild entfernen"
+  },
+  "club.public.settings.uploadFailed": {
+    "ko": "이미지를 업로드하지 못했습니다.",
+    "en": "Failed to upload image.",
+    "ja": "画像のアップロードに失敗しました。",
+    "zh": "图片上传失败。",
+    "ru": "Не удалось загрузить изображение.",
+    "fr": "Échec du téléversement.",
+    "de": "Bild-Upload fehlgeschlagen."
+  },
+  "club.public.settings.imageTypeHint": {
+    "ko": "JPG, PNG, WebP · 최대 5MB (배경 8MB)",
+    "en": "JPG, PNG, WebP · max 5MB (cover 8MB)",
+    "ja": "JPG / PNG / WebP · 最大 5MB（カバー 8MB）",
+    "zh": "JPG、PNG、WebP · 最大 5MB（封面 8MB）",
+    "ru": "JPG, PNG, WebP · до 5 МБ (обложка 8 МБ)",
+    "fr": "JPG, PNG, WebP · 5 Mo max (couverture 8 Mo)",
+    "de": "JPG, PNG, WebP · max. 5 MB (Titel 8 MB)"
+  },
+  "club.public.board.posts": {
+    "ko": "글",
+    "en": "Posts",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Посты",
+    "fr": "Messages",
+    "de": "Beiträge"
+  },
+  "club.public.board.polls": {
+    "ko": "투표",
+    "en": "Polls",
+    "ja": "投票",
+    "zh": "投票",
+    "ru": "Опросы",
+    "fr": "Sondages",
+    "de": "Umfragen"
+  },
+  "club.public.board.writePost": {
+    "ko": "글쓰기",
+    "en": "Write",
+    "ja": "書く",
+    "zh": "写帖",
+    "ru": "Написать",
+    "fr": "Écrire",
+    "de": "Schreiben"
+  },
+  "club.public.board.editPost": {
+    "ko": "글 수정",
+    "en": "Edit post",
+    "ja": "投稿を編集",
+    "zh": "编辑帖子",
+    "ru": "Редактировать",
+    "fr": "Modifier",
+    "de": "Beitrag bearbeiten"
+  },
+  "club.public.board.titlePh": {
+    "ko": "제목",
+    "en": "Title",
+    "ja": "タイトル",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Titel"
+  },
+  "club.public.board.bodyPh": {
+    "ko": "내용을 입력하세요",
+    "en": "Write your post",
+    "ja": "内容を入力",
+    "zh": "输入内容",
+    "ru": "Текст поста",
+    "fr": "Écrivez votre message",
+    "de": "Beitrag schreiben"
+  },
+  "club.public.board.publish": {
+    "ko": "게시",
+    "en": "Publish",
+    "ja": "投稿",
+    "zh": "发布",
+    "ru": "Опубликовать",
+    "fr": "Publier",
+    "de": "Veröffentlichen"
+  },
+  "club.public.board.save": {
+    "ko": "저장",
+    "en": "Save",
+    "ja": "保存",
+    "zh": "保存",
+    "ru": "Сохранить",
+    "fr": "Enregistrer",
+    "de": "Speichern"
+  },
+  "club.public.board.cancel": {
+    "ko": "취소",
+    "en": "Cancel",
+    "ja": "キャンセル",
+    "zh": "取消",
+    "ru": "Отмена",
+    "fr": "Annuler",
+    "de": "Abbrechen"
+  },
+  "club.public.board.edit": {
+    "ko": "수정",
+    "en": "Edit",
+    "ja": "編集",
+    "zh": "编辑",
+    "ru": "Изменить",
+    "fr": "Modifier",
+    "de": "Bearbeiten"
+  },
+  "club.public.board.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "club.public.board.confirmDelete": {
+    "ko": "이 글을 삭제할까요?",
+    "en": "Delete this post?",
+    "ja": "この投稿を削除しますか？",
+    "zh": "删除此帖？",
+    "ru": "Удалить пост?",
+    "fr": "Supprimer ce message ?",
+    "de": "Beitrag löschen?"
+  },
+  "club.public.board.emptyPosts": {
+    "ko": "아직 글이 없습니다",
+    "en": "No posts yet",
+    "ja": "まだ投稿がありません",
+    "zh": "暂无帖子",
+    "ru": "Пока нет постов",
+    "fr": "Pas encore de messages",
+    "de": "Noch keine Beiträge"
+  },
+  "club.public.board.emptyPostsHint": {
+    "ko": "첫 글을 올려 멤버들과 소통해 보세요.",
+    "en": "Share the first post with members.",
+    "ja": "最初の投稿で交流を始めましょう。",
+    "zh": "发第一篇帖与成员交流。",
+    "ru": "Напишите первый пост.",
+    "fr": "Publiez le premier message.",
+    "de": "Schreib den ersten Beitrag."
+  },
+  "club.public.board.writeFirst": {
+    "ko": "첫 글 쓰기",
+    "en": "Write first post",
+    "ja": "最初の投稿",
+    "zh": "写第一帖",
+    "ru": "Первый пост",
+    "fr": "Premier message",
+    "de": "Erster Beitrag"
+  },
+  "club.public.board.createPoll": {
+    "ko": "투표 만들기",
+    "en": "Create poll",
+    "ja": "投票を作成",
+    "zh": "创建投票",
+    "ru": "Создать опрос",
+    "fr": "Créer un sondage",
+    "de": "Umfrage erstellen"
+  },
+  "club.public.board.pollQuestionPh": {
+    "ko": "질문",
+    "en": "Question",
+    "ja": "質問",
+    "zh": "问题",
+    "ru": "Вопрос",
+    "fr": "Question",
+    "de": "Frage"
+  },
+  "club.public.board.pollOptionsPh": {
+    "ko": "선택지를 줄마다 입력\n선택지 2",
+    "en": "One option per line\nOption 2",
+    "ja": "選択肢を行ごとに\n選択肢2",
+    "zh": "每行一个选项\n选项2",
+    "ru": "По одному варианту в строке\nВариант 2",
+    "fr": "Une option par ligne\nOption 2",
+    "de": "Eine Option pro Zeile\nOption 2"
+  },
+  "club.public.board.pollCloses": {
+    "ko": "마감 시간",
+    "en": "Closes at",
+    "ja": "締切",
+    "zh": "截止时间",
+    "ru": "До",
+    "fr": "Clôture",
+    "de": "Ende"
+  },
+  "club.public.board.emptyPolls": {
+    "ko": "진행 중인 투표가 없습니다",
+    "en": "No polls",
+    "ja": "投票はありません",
+    "zh": "暂无投票",
+    "ru": "Нет опросов",
+    "fr": "Aucun sondage",
+    "de": "Keine Umfragen"
+  },
+  "club.public.board.pollClosed": {
+    "ko": "마감된 투표입니다.",
+    "en": "This poll is closed.",
+    "ja": "終了した投票です。",
+    "zh": "投票已结束。",
+    "ru": "Опрос закрыт.",
+    "fr": "Sondage clôturé.",
+    "de": "Umfrage beendet."
+  },
+  "club.public.board.pollClose": {
+    "ko": "마감",
+    "en": "Close",
+    "ja": "締切",
+    "zh": "截止",
+    "ru": "Закрыть",
+    "fr": "Clôturer",
+    "de": "Schließen"
+  },
+  "club.public.card.fallbackDesc": {
+    "ko": "{name} 클럽입니다",
+    "en": "{name} club",
+    "ja": "{name} クラブです",
+    "zh": "{name} 俱乐部",
+    "ru": "Клуб {name}",
+    "fr": "Club {name}",
+    "de": "Club {name}"
+  },
+  "club.public.board.comment": {
+    "ko": "댓글",
+    "en": "Reply",
+    "ja": "返信",
+    "zh": "评论",
+    "ru": "Отв.",
+    "fr": "Répl.",
+    "de": "Antw."
+  },
+  "club.public.board.views": {
+    "ko": "조회",
+    "en": "Views",
+    "ja": "閲覧",
+    "zh": "浏览",
+    "ru": "Просм.",
+    "fr": "Vues",
+    "de": "Aufrufe"
+  },
+  "club.public.board.likes": {
+    "ko": "좋아요",
+    "en": "Likes",
+    "ja": "いいね",
+    "zh": "赞",
+    "ru": "Лайки",
+    "fr": "J’aime",
+    "de": "Gefällt mir"
+  },
+  "club.public.manage.inviteSearch": {
+    "ko": "초대할 회원 검색 (닉네임·@아이디)",
+    "en": "Search member to invite (name or @handle)",
+    "ja": "招待する会員を検索（ニックネーム・@ID）",
+    "zh": "搜索要邀请的会员（昵称或@ID）",
+    "ru": "Поиск для приглашения (ник или @id)",
+    "fr": "Rechercher un membre à inviter",
+    "de": "Mitglied zum Einladen suchen"
+  },
+  "club.public.settings.accentColor": {
+    "ko": "프로필 바 색상",
+    "en": "Profile bar color",
+    "ja": "プロフィールバーの色",
+    "zh": "资料栏颜色",
+    "ru": "Цвет панели профиля",
+    "fr": "Couleur de la barre de profil",
+    "de": "Farbe der Profilleiste"
+  },
+  "club.public.settings.accentColorHint": {
+    "ko": "상세 페이지 프로필 띠 색입니다. 비우면 사이트 기본 색을 씁니다.",
+    "en": "Color of the profile strip on the club page. Empty uses the site theme.",
+    "ja": "クラブ詳細のプロフィール帯の色。空ならサイト既定色。",
+    "zh": "俱乐部详情页资料条颜色。留空则使用站点主题色。",
+    "ru": "Цвет полосы профиля. Пусто — цвет темы сайта.",
+    "fr": "Couleur de la bande de profil. Vide = thème du site.",
+    "de": "Farbe des Profilstreifens. Leer = Site-Theme."
+  },
+  "club.public.settings.accentColorReset": {
+    "ko": "기본 색으로",
+    "en": "Use default",
+    "ja": "既定に戻す",
+    "zh": "恢复默认",
+    "ru": "По умолчанию",
+    "fr": "Par défaut",
+    "de": "Standard"
+  },
+  "club.public.settings.accentColorPreview": {
+    "ko": "미리보기",
+    "en": "Preview",
+    "ja": "プレビュー",
+    "zh": "预览",
+    "ru": "Превью",
+    "fr": "Aperçu",
+    "de": "Vorschau"
+  },
+  "club.public.settings.accentColorInvalid": {
+    "ko": "색상은 #RRGGBB 형식이어야 합니다.",
+    "en": "Color must be #RRGGBB.",
+    "ja": "色は #RRGGBB 形式です。",
+    "zh": "颜色须为 #RRGGBB。",
+    "ru": "Цвет в формате #RRGGBB.",
+    "fr": "Couleur au format #RRGGBB.",
+    "de": "Farbe im Format #RRGGBB."
+  },
+  "club.admin.action.manage": {
+    "ko": "관리",
+    "en": "Manage",
+    "ja": "管理",
+    "zh": "管理",
+    "ru": "Упр.",
+    "fr": "Gérer",
+    "de": "Verwalten"
+  },
+  "club.admin.detail.back": {
+    "ko": "목록",
+    "en": "Back",
+    "ja": "一覧",
+    "zh": "返回",
+    "ru": "Назад",
+    "fr": "Retour",
+    "de": "Zurück"
+  },
+  "club.admin.detail.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Laden…"
+  },
+  "club.admin.detail.notFound": {
+    "ko": "클럽을 찾을 수 없습니다.",
+    "en": "Club not found.",
+    "ja": "クラブが見つかりません。",
+    "zh": "未找到俱乐部。",
+    "ru": "Клуб не найден.",
+    "fr": "Club introuvable.",
+    "de": "Club nicht gefunden."
+  },
+  "club.admin.detail.noDesc": {
+    "ko": "설명 없음",
+    "en": "No description",
+    "ja": "説明なし",
+    "zh": "无简介",
+    "ru": "Нет описания",
+    "fr": "Sans description",
+    "de": "Keine Beschreibung"
+  },
+  "club.admin.detail.counts": {
+    "ko": "멤버 {members} · 보드 {boards} · 글 {posts} · 밴 {bans}",
+    "en": "{members} members · {boards} boards · {posts} posts · {bans} bans",
+    "ja": "メンバー {members} · 板 {boards} · 投稿 {posts} · BAN {bans}",
+    "zh": "成员 {members} · 看板 {boards} · 帖子 {posts} · 封禁 {bans}",
+    "ru": "участники {members} · доски {boards} · посты {posts} · баны {bans}",
+    "fr": "{members} membres · {boards} forums · {posts} posts · {bans} bans",
+    "de": "{members} Mitglieder · {boards} Boards · {posts} Posts · {bans} Bans"
+  },
+  "club.admin.detail.tab.overview": {
+    "ko": "개요",
+    "en": "Overview",
+    "ja": "概要",
+    "zh": "概览",
+    "ru": "Обзор",
+    "fr": "Aperçu",
+    "de": "Übersicht"
+  },
+  "club.admin.detail.tab.members": {
+    "ko": "멤버",
+    "en": "Members",
+    "ja": "メンバー",
+    "zh": "成员",
+    "ru": "Участники",
+    "fr": "Membres",
+    "de": "Mitglieder"
+  },
+  "club.admin.detail.tab.bans": {
+    "ko": "차단",
+    "en": "Bans",
+    "ja": "BAN",
+    "zh": "封禁",
+    "ru": "Баны",
+    "fr": "Bans",
+    "de": "Bans"
+  },
+  "club.admin.detail.emptyMembers": {
+    "ko": "활성 멤버 없음",
+    "en": "No active members",
+    "ja": "アクティブなメンバーなし",
+    "zh": "无活跃成员",
+    "ru": "Нет активных",
+    "fr": "Aucun membre actif",
+    "de": "Keine aktiven Mitglieder"
+  },
+  "club.admin.detail.emptyBans": {
+    "ko": "차단 없음",
+    "en": "No bans",
+    "ja": "BANなし",
+    "zh": "无封禁",
+    "ru": "Банов нет",
+    "fr": "Aucun ban",
+    "de": "Keine Bans"
+  },
+  "club.admin.detail.ban": {
+    "ko": "차단",
+    "en": "Ban",
+    "ja": "BAN",
+    "zh": "封禁",
+    "ru": "Бан",
+    "fr": "Bannir",
+    "de": "Sperren"
+  },
+  "club.admin.detail.unban": {
+    "ko": "해제",
+    "en": "Unban",
+    "ja": "解除",
+    "zh": "解封",
+    "ru": "Разбан",
+    "fr": "Débannir",
+    "de": "Entsperren"
+  },
+  "club.admin.detail.banForm": {
+    "ko": "차단 추가",
+    "en": "Add ban",
+    "ja": "BAN追加",
+    "zh": "添加封禁",
+    "ru": "Добавить бан",
+    "fr": "Ajouter un ban",
+    "de": "Ban hinzufügen"
+  },
+  "club.admin.detail.reason": {
+    "ko": "사유",
+    "en": "Reason",
+    "ja": "理由",
+    "zh": "原因",
+    "ru": "Причина",
+    "fr": "Raison",
+    "de": "Grund"
+  },
+  "club.admin.detail.banOk": {
+    "ko": "차단했습니다.",
+    "en": "Banned.",
+    "ja": "BANしました。",
+    "zh": "已封禁。",
+    "ru": "Забанено.",
+    "fr": "Banni.",
+    "de": "Gesperrt."
+  },
+  "club.admin.detail.unbanOk": {
+    "ko": "차단 해제했습니다.",
+    "en": "Unbanned.",
+    "ja": "解除しました。",
+    "zh": "已解封。",
+    "ru": "Разбанено.",
+    "fr": "Débanni.",
+    "de": "Entsperrt."
+  },
+  "club.admin.detail.banFail": {
+    "ko": "차단 실패",
+    "en": "Ban failed",
+    "ja": "BAN失敗",
+    "zh": "封禁失败",
+    "ru": "Ошибка бана",
+    "fr": "Échec du ban",
+    "de": "Ban fehlgeschlagen"
+  },
+  "club.admin.detail.unbanFail": {
+    "ko": "해제 실패",
+    "en": "Unban failed",
+    "ja": "解除失敗",
+    "zh": "解封失败",
+    "ru": "Ошибка разбана",
+    "fr": "Échec du déban",
+    "de": "Entsperren fehlgeschlagen"
+  },
+  "club.admin.detail.tab.boards": {
+    "ko": "게시판",
+    "en": "Boards",
+    "ja": "掲示板",
+    "zh": "看板",
+    "ru": "Доски",
+    "fr": "Forums",
+    "de": "Boards"
+  },
+  "club.admin.detail.tab.posts": {
+    "ko": "게시글",
+    "en": "Posts",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Посты",
+    "fr": "Posts",
+    "de": "Beiträge"
+  },
+  "club.admin.detail.tab.comments": {
+    "ko": "댓글",
+    "en": "Comments",
+    "ja": "コメント",
+    "zh": "评论",
+    "ru": "Комменты",
+    "fr": "Commentaires",
+    "de": "Kommentare"
+  },
+  "club.admin.detail.emptyBoards": {
+    "ko": "게시판 없음",
+    "en": "No boards",
+    "ja": "掲示板なし",
+    "zh": "无看板",
+    "ru": "Нет досок",
+    "fr": "Aucun forum",
+    "de": "Keine Boards"
+  },
+  "club.admin.detail.emptyPosts": {
+    "ko": "게시글 없음",
+    "en": "No posts",
+    "ja": "投稿なし",
+    "zh": "无帖子",
+    "ru": "Нет постов",
+    "fr": "Aucun post",
+    "de": "Keine Beiträge"
+  },
+  "club.admin.detail.emptyComments": {
+    "ko": "댓글 없음",
+    "en": "No comments",
+    "ja": "コメントなし",
+    "zh": "无评论",
+    "ru": "Нет комментов",
+    "fr": "Aucun commentaire",
+    "de": "Keine Kommentare"
+  },
+  "club.admin.detail.boardDefault": {
+    "ko": "기본",
+    "en": "default",
+    "ja": "デフォルト",
+    "zh": "默认",
+    "ru": "по умолч.",
+    "fr": "défaut",
+    "de": "Standard"
+  },
+  "club.admin.detail.activeOn": {
+    "ko": "활성",
+    "en": "On",
+    "ja": "ON",
+    "zh": "开",
+    "ru": "Вкл",
+    "fr": "Actif",
+    "de": "An"
+  },
+  "club.admin.detail.activeOff": {
+    "ko": "비활성",
+    "en": "Off",
+    "ja": "OFF",
+    "zh": "关",
+    "ru": "Выкл",
+    "fr": "Inactif",
+    "de": "Aus"
+  },
+  "club.admin.detail.toggleFail": {
+    "ko": "상태 변경 실패",
+    "en": "Toggle failed",
+    "ja": "切替失敗",
+    "zh": "切换失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "club.admin.detail.removeOk": {
+    "ko": "삭제했습니다.",
+    "en": "Removed.",
+    "ja": "削除しました。",
+    "zh": "已删除。",
+    "ru": "Удалено.",
+    "fr": "Supprimé.",
+    "de": "Entfernt."
+  },
+  "club.admin.detail.removeFail": {
+    "ko": "삭제 실패",
+    "en": "Remove failed",
+    "ja": "削除失敗",
+    "zh": "删除失败",
+    "ru": "Ошибка удаления",
+    "fr": "Échec suppression",
+    "de": "Löschen fehlgeschlagen"
+  },
+  "club.admin.detail.deleted": {
+    "ko": "(삭제됨)",
+    "en": "(deleted)",
+    "ja": "(削除済)",
+    "zh": "(已删)",
+    "ru": "(удалено)",
+    "fr": "(supprimé)",
+    "de": "(gelöscht)"
+  },
+  "club.admin.detail.tab.reports": {
+    "ko": "신고",
+    "en": "Reports",
+    "ja": "通報",
+    "zh": "举报",
+    "ru": "Жалобы",
+    "fr": "Signalements",
+    "de": "Meldungen"
+  },
+  "club.admin.detail.emptyReports": {
+    "ko": "대기 중인 신고 없음",
+    "en": "No pending reports",
+    "ja": "未処理の通報なし",
+    "zh": "无待处理举报",
+    "ru": "Нет жалоб",
+    "fr": "Aucun signalement",
+    "de": "Keine Meldungen"
+  },
+  "club.admin.detail.resolve": {
+    "ko": "처리(삭제)",
+    "en": "Resolve (delete)",
+    "ja": "処理(削除)",
+    "zh": "处理(删除)",
+    "ru": "Решить (удалить)",
+    "fr": "Traiter (suppr.)",
+    "de": "Lösen (löschen)"
+  },
+  "club.admin.detail.reject": {
+    "ko": "기각",
+    "en": "Reject",
+    "ja": "却下",
+    "zh": "驳回",
+    "ru": "Отклонить",
+    "fr": "Rejeter",
+    "de": "Ablehnen"
+  },
+  "club.admin.detail.resolveOk": {
+    "ko": "신고 처리·대상 삭제했습니다.",
+    "en": "Report resolved; target removed.",
+    "ja": "通報を処理し対象を削除しました。",
+    "zh": "已处理并删除对象。",
+    "ru": "Жалоба решена, цель удалена.",
+    "fr": "Signalement traité, cible supprimée.",
+    "de": "Meldung gelöst, Ziel entfernt."
+  },
+  "club.admin.detail.rejectOk": {
+    "ko": "신고를 기각했습니다.",
+    "en": "Report rejected.",
+    "ja": "通報を却下しました。",
+    "zh": "已驳回举报。",
+    "ru": "Жалоба отклонена.",
+    "fr": "Signalement rejeté.",
+    "de": "Meldung abgelehnt."
+  },
+  "club.admin.detail.resolveFail": {
+    "ko": "처리 실패",
+    "en": "Resolve failed",
+    "ja": "処理失敗",
+    "zh": "处理失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "club.admin.detail.rejectFail": {
+    "ko": "기각 실패",
+    "en": "Reject failed",
+    "ja": "却下失敗",
+    "zh": "驳回失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "club.admin.detail.pin": {
+    "ko": "핀",
+    "en": "Pin",
+    "ja": "固定",
+    "zh": "置顶",
+    "ru": "Закрепить",
+    "fr": "Épingler",
+    "de": "Anheften"
+  },
+  "club.admin.detail.unpin": {
+    "ko": "핀 해제",
+    "en": "Unpin",
+    "ja": "固定解除",
+    "zh": "取消置顶",
+    "ru": "Открепить",
+    "fr": "Désépingler",
+    "de": "Lösen"
+  },
+  "club.admin.detail.pinFail": {
+    "ko": "핀 변경 실패",
+    "en": "Pin failed",
+    "ja": "固定失敗",
+    "zh": "置顶失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "club.report.button": {
+    "ko": "신고",
+    "en": "Report",
+    "ja": "通報",
+    "zh": "举报",
+    "ru": "Жалоба",
+    "fr": "Signaler",
+    "de": "Melden"
+  },
+  "club.report.ok": {
+    "ko": "신고가 접수되었습니다.",
+    "en": "Report submitted.",
+    "ja": "通報を受け付けました。",
+    "zh": "已提交举报。",
+    "ru": "Жалоба отправлена.",
+    "fr": "Signalement envoyé.",
+    "de": "Meldung gesendet."
+  },
+  "club.report.fail": {
+    "ko": "신고 실패",
+    "en": "Report failed",
+    "ja": "通報失敗",
+    "zh": "举报失败",
+    "ru": "Ошибка",
+    "fr": "Échec",
+    "de": "Fehlgeschlagen"
+  },
+  "club.report.reason": {
+    "ko": "사유",
+    "en": "Reason",
+    "ja": "理由",
+    "zh": "原因",
+    "ru": "Причина",
+    "fr": "Raison",
+    "de": "Grund"
+  },
+  "club.report.self": {
+    "ko": "자신의 글은 신고할 수 없습니다.",
+    "en": "You can't report your own post.",
+    "ja": "自分の投稿は通報できません。",
+    "zh": "不能举报自己的帖子。",
+    "ru": "Нельзя пожаловаться на свой пост.",
+    "fr": "Vous ne pouvez pas signaler votre publication.",
+    "de": "Eigene Beiträge können nicht gemeldet werden."
+  },
+  "club.report.already": {
+    "ko": "이미 신고한 대상입니다.",
+    "en": "Already reported.",
+    "ja": "すでに通報済みです。",
+    "zh": "已举报过。",
+    "ru": "Уже пожаловались.",
+    "fr": "Déjà signalé.",
+    "de": "Bereits gemeldet."
+  },
+  "club.report.member": {
+    "ko": "클럽 멤버만 신고할 수 있습니다.",
+    "en": "Members only can report.",
+    "ja": "メンバーのみ通報できます。",
+    "zh": "仅成员可举报。",
+    "ru": "Только участники могут жаловаться.",
+    "fr": "Réservé aux membres.",
+    "de": "Nur Mitglieder können melden."
+  },
+  "club.admin.detail.col.title": {
+    "ko": "제목",
+    "en": "Title",
+    "ja": "タイトル",
+    "zh": "标题",
+    "ru": "Заголовок",
+    "fr": "Titre",
+    "de": "Titel"
+  },
+  "club.admin.detail.col.author": {
+    "ko": "작성자",
+    "en": "Author",
+    "ja": "投稿者",
+    "zh": "作者",
+    "ru": "Автор",
+    "fr": "Auteur",
+    "de": "Autor"
+  },
+  "club.admin.detail.col.when": {
+    "ko": "시각",
+    "en": "When",
+    "ja": "日時",
+    "zh": "时间",
+    "ru": "Когда",
+    "fr": "Quand",
+    "de": "Wann"
+  },
+  "club.admin.detail.col.content": {
+    "ko": "내용",
+    "en": "Content",
+    "ja": "内容",
+    "zh": "内容",
+    "ru": "Текст",
+    "fr": "Contenu",
+    "de": "Inhalt"
+  },
+  "club.admin.detail.col.post": {
+    "ko": "글",
+    "en": "Post",
+    "ja": "投稿",
+    "zh": "帖子",
+    "ru": "Пост",
+    "fr": "Post",
+    "de": "Beitrag"
+  },
+  "club.admin.detail.col.role": {
+    "ko": "역할",
+    "en": "Role",
+    "ja": "役割",
+    "zh": "角色",
+    "ru": "Роль",
+    "fr": "Rôle",
+    "de": "Rolle"
+  },
+  "club.admin.detail.col.type": {
+    "ko": "유형",
+    "en": "Type",
+    "ja": "種類",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "club.admin.detail.col.target": {
+    "ko": "대상",
+    "en": "Target",
+    "ja": "対象",
+    "zh": "目标",
+    "ru": "Цель",
+    "fr": "Cible",
+    "de": "Ziel"
+  },
+  "club.admin.detail.col.reason": {
+    "ko": "사유",
+    "en": "Reason",
+    "ja": "理由",
+    "zh": "原因",
+    "ru": "Причина",
+    "fr": "Raison",
+    "de": "Grund"
+  },
+  "club.admin.detail.col.reporter": {
+    "ko": "신고자",
+    "en": "Reporter",
+    "ja": "通報者",
+    "zh": "举报人",
+    "ru": "Жалобщик",
+    "fr": "Signaleur",
+    "de": "Melder"
+  },
+  "club.admin.detail.col.user": {
+    "ko": "사용자",
+    "en": "User",
+    "ja": "ユーザー",
+    "zh": "用户",
+    "ru": "Пользователь",
+    "fr": "Utilisateur",
+    "de": "Benutzer"
+  },
+  "club.admin.detail.col.slug": {
+    "ko": "slug",
+    "en": "Slug",
+    "ja": "slug",
+    "zh": "slug",
+    "ru": "slug",
+    "fr": "slug",
+    "de": "slug"
+  },
+  "club.admin.detail.col.pos": {
+    "ko": "순서",
+    "en": "Pos",
+    "ja": "順",
+    "zh": "序",
+    "ru": "Поз",
+    "fr": "Pos",
+    "de": "Pos"
+  },
+  "club.admin.detail.col.active": {
+    "ko": "활성",
+    "en": "Active",
+    "ja": "状態",
+    "zh": "状态",
+    "ru": "Актив",
+    "fr": "Actif",
+    "de": "Aktiv"
+  },
+  "club.admin.detail.col.cmt": {
+    "ko": "댓글",
+    "en": "Cmt",
+    "ja": "コメ",
+    "zh": "评",
+    "ru": "Ком",
+    "fr": "Cmt",
+    "de": "Kom"
+  },
+  "club.admin.detail.col.actions": {
+    "ko": "작업",
+    "en": "Actions",
+    "ja": "操作",
+    "zh": "操作",
+    "ru": "Действия",
+    "fr": "Actions",
+    "de": "Aktionen"
+  },
+  "club.admin.detail.col.ai": {
+    "ko": "AI",
+    "en": "AI",
+    "ja": "AI",
+    "zh": "AI",
+    "ru": "AI",
+    "fr": "IA",
+    "de": "KI"
+  },
+  "club.admin.detail.col.joined": {
+    "ko": "가입",
+    "en": "Joined",
+    "ja": "参加",
+    "zh": "加入",
+    "ru": "Вступ",
+    "fr": "Rejoint",
+    "de": "Beigetreten"
+  },
+  "club.admin.detail.field.visibility": {
+    "ko": "공개",
+    "en": "Visibility",
+    "ja": "公開",
+    "zh": "公开",
+    "ru": "Видимость",
+    "fr": "Visibilité",
+    "de": "Sichtbarkeit"
+  },
+  "club.admin.detail.field.join": {
+    "ko": "가입",
+    "en": "Join",
+    "ja": "参加",
+    "zh": "加入",
+    "ru": "Вступ",
+    "fr": "Adhésion",
+    "de": "Beitritt"
+  },
+  "club.admin.detail.field.owner": {
+    "ko": "소유자",
+    "en": "Owner",
+    "ja": "オーナー",
+    "zh": "所有者",
+    "ru": "Владелец",
+    "fr": "Propriétaire",
+    "de": "Besitzer"
+  },
+  "club.admin.detail.field.max": {
+    "ko": "정원",
+    "en": "Max",
+    "ja": "定員",
+    "zh": "上限",
+    "ru": "Лимит",
+    "fr": "Max",
+    "de": "Max"
+  },
+  "club.admin.detail.field.created": {
+    "ko": "생성",
+    "en": "Created",
+    "ja": "作成",
+    "zh": "创建",
+    "ru": "Создан",
+    "fr": "Créé",
+    "de": "Erstellt"
+  },
+  "club.admin.detail.field.updated": {
+    "ko": "수정",
+    "en": "Updated",
+    "ja": "更新",
+    "zh": "更新",
+    "ru": "Обновлён",
+    "fr": "Modifié",
+    "de": "Aktualisiert"
+  },
+  "club.admin.detail.confirm.deletePost": {
+    "ko": "이 게시글을 삭제할까요?",
+    "en": "Delete this post?",
+    "ja": "この投稿を削除しますか？",
+    "zh": "删除此帖子？",
+    "ru": "Удалить пост?",
+    "fr": "Supprimer ce post ?",
+    "de": "Beitrag löschen?"
+  },
+  "club.admin.detail.confirm.deleteComment": {
+    "ko": "이 댓글을 삭제할까요?",
+    "en": "Delete this comment?",
+    "ja": "このコメントを削除しますか？",
+    "zh": "删除此评论？",
+    "ru": "Удалить комментарий?",
+    "fr": "Supprimer ce commentaire ?",
+    "de": "Kommentar löschen?"
+  },
+  "club.admin.detail.confirm.resolveReport": {
+    "ko": "신고를 처리하고 대상을 삭제할까요?",
+    "en": "Resolve report and remove the target?",
+    "ja": "通報を処理し対象を削除しますか？",
+    "zh": "处理举报并删除对象？",
+    "ru": "Решить жалобу и удалить цель?",
+    "fr": "Traiter et supprimer la cible ?",
+    "de": "Meldung lösen und Ziel entfernen?"
+  },
+  "club.admin.detail.action.delete": {
+    "ko": "삭제",
+    "en": "Delete",
+    "ja": "削除",
+    "zh": "删除",
+    "ru": "Удалить",
+    "fr": "Supprimer",
+    "de": "Löschen"
+  },
+  "club.permission.manage": {
+    "ko": "클럽 관리",
+    "en": "Manage clubs",
+    "ja": "クラブの管理",
+    "zh": "管理俱乐部",
+    "ru": "Управление клубами",
+    "fr": "Gérer les clubs",
+    "de": "Clubs verwalten"
+  },
+  "club.public.manage.removeBoardConfirm": {
+    "ko": "‘{name}’ 게시판을 삭제할까요? 기존 글은 ‘{target}’ 게시판으로 이동합니다.",
+    "en": "Delete the ‘{name}’ board? Its posts move to ‘{target}’.",
+    "ja": "「{name}」掲示板を削除しますか？既存の投稿は「{target}」掲示板に移動します。",
+    "zh": "要删除“{name}”版块吗？现有帖子将移至“{target}”版块。",
+    "ru": "Удалить раздел «{name}»? Его записи будут перенесены в «{target}».",
+    "fr": "Supprimer le forum « {name} » ? Ses messages seront déplacés vers « {target} ».",
+    "de": "Board „{name}“ löschen? Die Beiträge werden nach „{target}“ verschoben."
+  },
+  "club.public.manage.removeGradeConfirm": {
+    "ko": "이 등급을 삭제할까요?",
+    "en": "Delete this grade?",
+    "ja": "この等級を削除しますか？",
+    "zh": "要删除此等级吗？",
+    "ru": "Удалить этот уровень?",
+    "fr": "Supprimer ce grade ?",
+    "de": "Diese Stufe löschen?"
+  },
+  "club.public.board.confirmDeletePoll": {
+    "ko": "이 투표를 삭제할까요?",
+    "en": "Delete this poll?",
+    "ja": "この投票を削除しますか？",
+    "zh": "要删除此投票吗？",
+    "ru": "Удалить этот опрос?",
+    "fr": "Supprimer ce sondage ?",
+    "de": "Diese Umfrage löschen?"
+  },
+  "club.admin.detail.confirm.archive": {
+    "ko": "이 클럽을 보관할까요? 보관한 클럽은 목록에서 숨겨지며 나중에 복원할 수 있습니다.",
+    "en": "Archive this club? It is hidden from lists and can be restored later.",
+    "ja": "このクラブをアーカイブしますか？一覧から非表示になり、後で復元できます。",
+    "zh": "要归档此俱乐部吗？归档后将从列表中隐藏，之后可以恢复。",
+    "ru": "Архивировать этот клуб? Он будет скрыт из списков, позже его можно восстановить.",
+    "fr": "Archiver ce club ? Il sera masqué des listes et pourra être restauré plus tard.",
+    "de": "Diesen Club archivieren? Er wird aus Listen ausgeblendet und kann später wiederhergestellt werden."
+  },
+  "club.admin.detail.confirm.ban": {
+    "ko": "{user} 사용자를 이 클럽에서 차단할까요?",
+    "en": "Ban {user} from this club?",
+    "ja": "{user} さんをこのクラブからブロックしますか？",
+    "zh": "要将 {user} 从此俱乐部封禁吗？",
+    "ru": "Заблокировать {user} в этом клубе?",
+    "fr": "Bannir {user} de ce club ?",
+    "de": "{user} aus diesem Club sperren?"
+  },
+  "club.admin.detail.confirm.rejectReport": {
+    "ko": "이 신고를 기각할까요?",
+    "en": "Reject this report?",
+    "ja": "この通報を却下しますか？",
+    "zh": "要驳回此举报吗？",
+    "ru": "Отклонить эту жалобу?",
+    "fr": "Rejeter ce signalement ?",
+    "de": "Diese Meldung ablehnen?"
+  }
+}
