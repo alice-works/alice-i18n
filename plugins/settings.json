@@ -107,6 +107,24 @@
     "fr": "Exiger une vérification par code e-mail à chaque connexion.",
     "de": "Bei jeder Anmeldung eine E-Mail-Code-Verifizierung erfordern."
   },
+  "settings.authPolicy.signupWelcomeEmail.label": {
+    "ko": "소셜 가입 안내 메일",
+    "en": "Social sign-up welcome email",
+    "ja": "ソーシャル登録案内メール",
+    "zh": "社交注册欢迎邮件",
+    "ru": "Приветственное письмо при соцрегистрации",
+    "fr": "E-mail de bienvenue à l'inscription sociale",
+    "de": "Willkommens-E-Mail bei Social-Registrierung"
+  },
+  "settings.authPolicy.signupWelcomeEmail.desc": {
+    "ko": "SMTP가 설정된 경우 소셜 신규 가입 완료 시 검증된 이메일로 안내 메일을 보냅니다.",
+    "en": "When SMTP is configured, send a welcome email to verified addresses after a new social sign-up.",
+    "ja": "SMTPが設定されている場合、ソーシャル新規登録の完了後に認証済みメールへ案内メールを送信します。",
+    "zh": "配置 SMTP 后，在新的社交账号注册完成时向已验证邮箱发送欢迎邮件。",
+    "ru": "Если настроен SMTP, отправлять приветственное письмо на подтверждённый адрес после новой регистрации через соцсеть.",
+    "fr": "Lorsque SMTP est configuré, envoyer un e-mail de bienvenue aux adresses vérifiées après une nouvelle inscription sociale.",
+    "de": "Wenn SMTP eingerichtet ist, nach einer neuen Social-Registrierung eine Willkommens-E-Mail an bestätigte Adressen senden."
+  },
   "settings.authPolicy.allowedDomains.label": {
     "ko": "허용 이메일 도메인",
     "en": "Allowed email domains",
