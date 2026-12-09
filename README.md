@@ -7,12 +7,12 @@ Alice 생태계(Next.js · Dioxus · Expo 등) 공용 7개 언어(`ko`, `en`, `j
 - `locales.json`: 지원 로케일 순서 기준 (`["ko", "en", "ja", "zh", "ru", "fr", "de"]`)
 - `messages/*.json`: 공용 번역 사전 (11개 네임스페이스)
 - `plugins/*.json`: 플러그인별 번역 사전 (17개 플러그인)
-- `scripts/validate.py`: Python3 표준 라이브러리 검증 스크립트 (외부 의존성 없음)
+- `scripts/validate.js`: Node.js/Bun 표준 라이브러리 검증 스크립트 (외부 의존성 없음)
 
 ## 검증
 
 ```sh
-python3 scripts/validate.py
+node scripts/validate.js
 ```
 
 검사 항목:
