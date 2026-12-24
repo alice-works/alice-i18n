@@ -1781,6 +1781,708 @@
     "fr": "Affichage de {shown} / {total} seulement — accédez aux éléments hors écran via un motif/filtre",
     "de": "Nur {shown} / {total} angezeigt — Elemente außerhalb über Muster/Filter aufrufen"
   },
+  "admin.database.page.metadataTitle": {
+    "ko": "데이터베이스 - 어드민",
+    "en": "Database Admin",
+    "ja": "データベース - 管理者",
+    "zh": "数据库 - 后台",
+    "ru": "База данных — Админка",
+    "fr": "Administration base de données",
+    "de": "Datenbank – Admin"
+  },
+  "admin.database.data": {
+    "ko": "데이터",
+    "en": "Data",
+    "ja": "データ",
+    "zh": "数据",
+    "ru": "Данные",
+    "fr": "Données",
+    "de": "Daten"
+  },
+  "admin.database.structure": {
+    "ko": "구조",
+    "en": "Structure",
+    "ja": "構造",
+    "zh": "结构",
+    "ru": "Структура",
+    "fr": "Structure",
+    "de": "Struktur"
+  },
+  "admin.database.shortcuts": {
+    "ko": "바로가기",
+    "en": "Shortcuts",
+    "ja": "ショートカット",
+    "zh": "快捷入口",
+    "ru": "Быстрый доступ",
+    "fr": "Raccourcis",
+    "de": "Schnellzugriff"
+  },
+  "admin.database.hideBlank": {
+    "ko": "빈 열 숨기기",
+    "en": "Hide empty columns",
+    "ja": "空の列を隠す",
+    "zh": "隐藏空列",
+    "ru": "Скрыть пустые столбцы",
+    "fr": "Masquer les colonnes vides",
+    "de": "Leere Spalten ausblenden"
+  },
+  "admin.database.query": {
+    "ko": "요청 · 쿼리",
+    "en": "Request · query",
+    "ja": "リクエスト・クエリ",
+    "zh": "请求 · 查询",
+    "ru": "Запрос · SQL",
+    "fr": "Requête · SQL",
+    "de": "Anfrage · SQL"
+  },
+  "admin.database.list": {
+    "ko": "표 목록",
+    "en": "Table list",
+    "ja": "テーブル一覧",
+    "zh": "表列表",
+    "ru": "Список таблиц",
+    "fr": "Liste des tables",
+    "de": "Tabellenliste"
+  },
+  "admin.database.search": {
+    "ko": "표 · 열 검색",
+    "en": "Search tables or columns",
+    "ja": "テーブル・列を検索",
+    "zh": "搜索表或列",
+    "ru": "Поиск таблиц и столбцов",
+    "fr": "Chercher une table ou colonne",
+    "de": "Tabelle oder Spalte suchen"
+  },
+  "admin.database.noMatch": {
+    "ko": "찾는 항목이 없습니다.",
+    "en": "Nothing matches your search.",
+    "ja": "該当する項目がありません。",
+    "zh": "没有匹配的项目。",
+    "ru": "Ничего не найдено.",
+    "fr": "Aucun résultat.",
+    "de": "Keine Treffer."
+  },
+  "admin.database.status": {
+    "ko": "DB 상태",
+    "en": "DB status",
+    "ja": "DBの状態",
+    "zh": "数据库状态",
+    "ru": "Состояние БД",
+    "fr": "État de la base",
+    "de": "DB-Status"
+  },
+  "admin.database.tables": {
+    "ko": "표별 크기와 행 수",
+    "en": "Table sizes and rows",
+    "ja": "テーブルのサイズと行数",
+    "zh": "各表大小与行数",
+    "ru": "Размер и строки таблиц",
+    "fr": "Taille et lignes des tables",
+    "de": "Tabellengrößen und Zeilen"
+  },
+  "admin.database.indexes": {
+    "ko": "인덱스",
+    "en": "Indexes",
+    "ja": "インデックス",
+    "zh": "索引",
+    "ru": "Индексы",
+    "fr": "Index",
+    "de": "Indizes"
+  },
+  "admin.database.vacuumed": {
+    "ko": "마지막 정리 {when}",
+    "en": "Last vacuum: {when}",
+    "ja": "最終整理 {when}",
+    "zh": "上次清理 {when}",
+    "ru": "Последняя очистка: {when}",
+    "fr": "Dernier nettoyage : {when}",
+    "de": "Letzte Bereinigung: {when}"
+  },
+  "admin.database.badge.error": {
+    "ko": "오류",
+    "en": "Error",
+    "ja": "エラー",
+    "zh": "错误",
+    "ru": "Ошибка",
+    "fr": "Erreur",
+    "de": "Fehler"
+  },
+  "admin.database.badge.structure": {
+    "ko": "구조만",
+    "en": "Structure only",
+    "ja": "構造のみ",
+    "zh": "仅结构",
+    "ru": "Только структура",
+    "fr": "Structure seule",
+    "de": "Nur Struktur"
+  },
+  "admin.database.badge.rows": {
+    "ko": "{count}행",
+    "en": "{count} rows",
+    "ja": "{count}行",
+    "zh": "{count} 行",
+    "ru": "Строк: {count}",
+    "fr": "{count} lignes",
+    "de": "{count} Zeilen"
+  },
+  "admin.database.badge.exact": {
+    "ko": "{total}행 중 {count}행",
+    "en": "{count} of {total} rows",
+    "ja": "{total}行中{count}行",
+    "zh": "{total} 行中的 {count} 行",
+    "ru": "{count} из {total} строк",
+    "fr": "{count} lignes sur {total}",
+    "de": "{count} von {total} Zeilen"
+  },
+  "admin.database.badge.part": {
+    "ko": "약 {total}행 중 {count}행",
+    "en": "{count} of about {total} rows",
+    "ja": "約{total}行中{count}行",
+    "zh": "约 {total} 行中的 {count} 行",
+    "ru": "{count} из примерно {total} строк",
+    "fr": "{count} lignes sur environ {total}",
+    "de": "{count} von etwa {total} Zeilen"
+  },
+  "admin.database.find": {
+    "ko": "이 쪽에서 찾기",
+    "en": "Find on this page",
+    "ja": "このページ内を検索",
+    "zh": "在本页查找",
+    "ru": "Найти на странице",
+    "fr": "Chercher dans cette page",
+    "de": "Auf dieser Seite suchen"
+  },
+  "admin.database.within": {
+    "ko": "찾을 열",
+    "en": "Column to search",
+    "ja": "検索する列",
+    "zh": "查找的列",
+    "ru": "Столбец для поиска",
+    "fr": "Colonne à chercher",
+    "de": "Zu durchsuchende Spalte"
+  },
+  "admin.database.allColumns": {
+    "ko": "모든 열",
+    "en": "All columns",
+    "ja": "すべての列",
+    "zh": "所有列",
+    "ru": "Все столбцы",
+    "fr": "Toutes les colonnes",
+    "de": "Alle Spalten"
+  },
+  "admin.database.found": {
+    "ko": "{count}행 찾음",
+    "en": "{count} found",
+    "ja": "{count}行見つかりました",
+    "zh": "找到 {count} 行",
+    "ru": "Найдено: {count}",
+    "fr": "{count} trouvées",
+    "de": "{count} gefunden"
+  },
+  "admin.database.columns": {
+    "ko": "{count}열",
+    "en": "{count} columns",
+    "ja": "{count}列",
+    "zh": "{count} 列",
+    "ru": "Столбцов: {count}",
+    "fr": "{count} colonnes",
+    "de": "{count} Spalten"
+  },
+  "admin.database.loading": {
+    "ko": "불러오는 중…",
+    "en": "Loading…",
+    "ja": "読み込み中…",
+    "zh": "加载中…",
+    "ru": "Загрузка…",
+    "fr": "Chargement…",
+    "de": "Wird geladen…"
+  },
+  "admin.database.empty.find": {
+    "ko": "이 쪽에는 찾는 행이 없습니다.",
+    "en": "No matching rows on this page.",
+    "ja": "このページに該当する行はありません。",
+    "zh": "本页没有匹配的行。",
+    "ru": "На этой странице нет совпадений.",
+    "fr": "Aucune ligne correspondante sur cette page.",
+    "de": "Keine passenden Zeilen auf dieser Seite."
+  },
+  "admin.database.expand": {
+    "ko": "값 확대",
+    "en": "Expand values",
+    "ja": "値を拡大",
+    "zh": "展开值",
+    "ru": "Развернуть значения",
+    "fr": "Agrandir les valeurs",
+    "de": "Werte vergrößern"
+  },
+  "admin.database.prev": {
+    "ko": "이전",
+    "en": "Previous",
+    "ja": "前へ",
+    "zh": "上一页",
+    "ru": "Назад",
+    "fr": "Précédent",
+    "de": "Zurück"
+  },
+  "admin.database.next": {
+    "ko": "다음",
+    "en": "Next",
+    "ja": "次へ",
+    "zh": "下一页",
+    "ru": "Далее",
+    "fr": "Suivant",
+    "de": "Weiter"
+  },
+  "admin.database.page": {
+    "ko": "쪽 번호",
+    "en": "Page number",
+    "ja": "ページ番号",
+    "zh": "页码",
+    "ru": "Номер страницы",
+    "fr": "Numéro de page",
+    "de": "Seitenzahl"
+  },
+  "admin.database.pagesAbout": {
+    "ko": "/ 약 {count}",
+    "en": "/ about {count}",
+    "ja": "/ 約{count}",
+    "zh": "/ 约 {count}",
+    "ru": "/ около {count}",
+    "fr": "/ environ {count}",
+    "de": "/ etwa {count}"
+  },
+  "admin.database.note.unknown": {
+    "ko": "이 사이트 코드에 없는 표라 내용은 열지 않고 구조만 보여 줍니다.",
+    "en": "This table is not part of the site's code, so only its structure is shown.",
+    "ja": "このサイトのコードにないテーブルのため、構造のみ表示します。",
+    "zh": "该表不在本站代码中，因此只显示结构。",
+    "ru": "Этой таблицы нет в коде сайта, поэтому показана только структура.",
+    "fr": "Cette table ne fait pas partie du code du site ; seule sa structure est affichée.",
+    "de": "Diese Tabelle gehört nicht zum Code der Website, daher wird nur ihre Struktur gezeigt."
+  },
+  "admin.database.note.denied": {
+    "ko": "DB 계정에 이 표를 읽을 권한이 없어 구조만 보여 줍니다.",
+    "en": "The database account cannot read this table, so only its structure is shown.",
+    "ja": "DBアカウントにこのテーブルの読み取り権限がないため、構造のみ表示します。",
+    "zh": "数据库账号无权读取该表，因此只显示结构。",
+    "ru": "У учётной записи БД нет прав на чтение этой таблицы, поэтому показана только структура.",
+    "fr": "Le compte de la base ne peut pas lire cette table ; seule sa structure est affichée.",
+    "de": "Das Datenbankkonto darf diese Tabelle nicht lesen, daher wird nur ihre Struktur gezeigt."
+  },
+  "admin.database.note.timeout": {
+    "ko": "3초 안에 읽지 못해 멈추고 구조만 보여 줍니다.",
+    "en": "Reading took longer than 3 seconds and was stopped, so only the structure is shown.",
+    "ja": "3秒以内に読み取れなかったため中止し、構造のみ表示します。",
+    "zh": "3 秒内未能读完，已停止，只显示结构。",
+    "ru": "Чтение заняло больше 3 секунд и было остановлено, показана только структура.",
+    "fr": "La lecture a dépassé 3 secondes et a été arrêtée ; seule la structure est affichée.",
+    "de": "Das Lesen dauerte länger als 3 Sekunden und wurde abgebrochen, daher wird nur die Struktur gezeigt."
+  },
+  "admin.database.note.locked": {
+    "ko": "다른 작업이 이 표를 쓰는 중이라 구조만 보여 줍니다. 잠시 뒤 새로고침하세요.",
+    "en": "Another task is using this table, so only its structure is shown. Refresh in a moment.",
+    "ja": "別の処理がこのテーブルを使用中のため、構造のみ表示します。しばらくしてから更新してください。",
+    "zh": "其他任务正在使用该表，因此只显示结构。请稍后刷新。",
+    "ru": "Таблица занята другой задачей, поэтому показана только структура. Обновите чуть позже.",
+    "fr": "Une autre tâche utilise cette table ; seule sa structure est affichée. Actualisez dans un instant.",
+    "de": "Ein anderer Vorgang nutzt diese Tabelle, daher wird nur ihre Struktur gezeigt. Bitte gleich noch einmal aktualisieren."
+  },
+  "admin.database.note.dead": {
+    "ko": "지운 행이 {percent}% 남아 정리가 필요합니다.",
+    "en": "Deleted rows still take up {percent}%, so this table needs a vacuum.",
+    "ja": "削除済みの行が{percent}%残っており、整理が必要です。",
+    "zh": "已删除的行仍占 {percent}%，需要清理。",
+    "ru": "Удалённые строки занимают {percent}%, таблице нужна очистка.",
+    "fr": "Les lignes supprimées occupent encore {percent} % ; un nettoyage est nécessaire.",
+    "de": "Gelöschte Zeilen belegen noch {percent} %, eine Bereinigung ist nötig."
+  },
+  "admin.database.note.unsorted": {
+    "ko": "순서가 정해지지 않은 표라 새로고침하면 순서가 바뀔 수 있습니다.",
+    "en": "This table has no fixed order, so rows may move when you refresh.",
+    "ja": "並び順が決まっていないテーブルのため、更新すると順序が変わることがあります。",
+    "zh": "该表没有固定顺序，刷新后顺序可能变化。",
+    "ru": "У таблицы нет постоянного порядка, после обновления строки могут поменяться местами.",
+    "fr": "Cette table n'a pas d'ordre fixe ; l'ordre peut changer après actualisation.",
+    "de": "Diese Tabelle hat keine feste Reihenfolge, daher kann sie sich beim Aktualisieren ändern."
+  },
+  "admin.database.note.cleanup": {
+    "ko": "지운 행이 20% 넘게 남은 표 {count}개는 정리가 필요합니다: {names}",
+    "en": "{count} tables are more than 20% deleted rows and need a vacuum: {names}",
+    "ja": "削除済みの行が20%を超えるテーブル{count}個は整理が必要です: {names}",
+    "zh": "{count} 个表的已删除行超过 20%，需要清理：{names}",
+    "ru": "Таблиц, где удалённых строк больше 20% и нужна очистка: {count}. {names}",
+    "fr": "{count} tables comptent plus de 20 % de lignes supprimées et doivent être nettoyées : {names}",
+    "de": "{count} Tabellen bestehen zu über 20 % aus gelöschten Zeilen und brauchen eine Bereinigung: {names}"
+  },
+  "admin.database.note.unused": {
+    "ko": "한 번도 쓰이지 않은 인덱스가 {count}개 있습니다.",
+    "en": "{count} indexes have never been used.",
+    "ja": "一度も使われていないインデックスが{count}個あります。",
+    "zh": "有 {count} 个索引从未使用过。",
+    "ru": "Индексов, которые ни разу не использовались: {count}.",
+    "fr": "{count} index n'ont jamais été utilisés.",
+    "de": "{count} Indizes wurden noch nie verwendet."
+  },
+  "admin.database.value.raw": {
+    "ko": "원래 값",
+    "en": "Raw value",
+    "ja": "元の値",
+    "zh": "原始值",
+    "ru": "Исходное значение",
+    "fr": "Valeur brute",
+    "de": "Rohwert"
+  },
+  "admin.database.value.readable": {
+    "ko": "읽기 쉬운 값",
+    "en": "Readable value",
+    "ja": "読みやすい値",
+    "zh": "易读值",
+    "ru": "Понятное значение",
+    "fr": "Valeur lisible",
+    "de": "Lesbarer Wert"
+  },
+  "admin.database.value.full": {
+    "ko": "전체 값 보기",
+    "en": "Show full value",
+    "ja": "全体を表示",
+    "zh": "显示完整值",
+    "ru": "Показать целиком",
+    "fr": "Valeur complète",
+    "de": "Ganzen Wert zeigen"
+  },
+  "admin.database.value.limit": {
+    "ko": "앞 64,000자만",
+    "en": "First 64,000 characters",
+    "ja": "先頭64,000文字のみ",
+    "zh": "仅前 64,000 个字符",
+    "ru": "Первые 64 000 символов",
+    "fr": "64 000 premiers caractères",
+    "de": "Erste 64.000 Zeichen"
+  },
+  "admin.database.value.enlarge": {
+    "ko": "값 크게 보기",
+    "en": "Enlarge value",
+    "ja": "値を大きく表示",
+    "zh": "放大查看",
+    "ru": "Открыть крупно",
+    "fr": "Agrandir la valeur",
+    "de": "Wert groß anzeigen"
+  },
+  "admin.database.value.copy": {
+    "ko": "값 복사",
+    "en": "Copy value",
+    "ja": "値をコピー",
+    "zh": "复制值",
+    "ru": "Скопировать значение",
+    "fr": "Copier la valeur",
+    "de": "Wert kopieren"
+  },
+  "admin.database.value.copied": {
+    "ko": "복사했습니다.",
+    "en": "Copied.",
+    "ja": "コピーしました。",
+    "zh": "已复制。",
+    "ru": "Скопировано.",
+    "fr": "Copié.",
+    "de": "Kopiert."
+  },
+  "admin.database.value.changed": {
+    "ko": "그사이 바뀐 행입니다. 새로고침하세요.",
+    "en": "This row has changed. Please refresh.",
+    "ja": "この行は変更されました。更新してください。",
+    "zh": "该行已更改，请刷新。",
+    "ru": "Строка изменилась. Обновите страницу.",
+    "fr": "Cette ligne a changé. Veuillez actualiser.",
+    "de": "Diese Zeile wurde geändert. Bitte aktualisieren."
+  },
+  "admin.database.value.failed": {
+    "ko": "값을 가져오지 못했습니다.",
+    "en": "Could not get the value.",
+    "ja": "値を取得できませんでした。",
+    "zh": "无法获取该值。",
+    "ru": "Не удалось получить значение.",
+    "fr": "Impossible d'obtenir la valeur.",
+    "de": "Der Wert konnte nicht abgerufen werden."
+  },
+  "admin.database.value.closed": {
+    "ko": "조회 안 함",
+    "en": "Not read",
+    "ja": "読み取りなし",
+    "zh": "不读取",
+    "ru": "Не читается",
+    "fr": "Non lu",
+    "de": "Nicht gelesen"
+  },
+  "admin.database.value.empty": {
+    "ko": "빈 값",
+    "en": "Empty",
+    "ja": "空の値",
+    "zh": "空值",
+    "ru": "Пусто",
+    "fr": "Vide",
+    "de": "Leer"
+  },
+  "admin.database.value.none": {
+    "ko": "없음",
+    "en": "None",
+    "ja": "なし",
+    "zh": "无",
+    "ru": "Нет",
+    "fr": "Aucun",
+    "de": "Keine"
+  },
+  "admin.database.value.unknown": {
+    "ko": "모름",
+    "en": "Unknown",
+    "ja": "不明",
+    "zh": "未知",
+    "ru": "Неизвестно",
+    "fr": "Inconnu",
+    "de": "Unbekannt"
+  },
+  "admin.database.value.never": {
+    "ko": "기록 없음",
+    "en": "never",
+    "ja": "記録なし",
+    "zh": "无记录",
+    "ru": "нет данных",
+    "fr": "jamais",
+    "de": "nie"
+  },
+  "admin.database.value.yes": {
+    "ko": "예",
+    "en": "Yes",
+    "ja": "はい",
+    "zh": "是",
+    "ru": "Да",
+    "fr": "Oui",
+    "de": "Ja"
+  },
+  "admin.database.value.no": {
+    "ko": "아니요",
+    "en": "No",
+    "ja": "いいえ",
+    "zh": "否",
+    "ru": "Нет",
+    "fr": "Non",
+    "de": "Nein"
+  },
+  "admin.database.about.primary": {
+    "ko": "기본키",
+    "en": "Primary key",
+    "ja": "主キー",
+    "zh": "主键",
+    "ru": "Первичный ключ",
+    "fr": "Clé primaire",
+    "de": "Primärschlüssel"
+  },
+  "admin.database.about.unique": {
+    "ko": "중복 안 됨",
+    "en": "Unique",
+    "ja": "重複不可",
+    "zh": "不可重复",
+    "ru": "Уникально",
+    "fr": "Unique",
+    "de": "Eindeutig"
+  },
+  "admin.database.about.required": {
+    "ko": "꼭 있어야 함",
+    "en": "Required",
+    "ja": "必須",
+    "zh": "必填",
+    "ru": "Обязательно",
+    "fr": "Obligatoire",
+    "de": "Pflicht"
+  },
+  "admin.database.about.optional": {
+    "ko": "빈 값 허용",
+    "en": "Can be empty",
+    "ja": "空でも可",
+    "zh": "可为空",
+    "ru": "Может быть пустым",
+    "fr": "Peut être vide",
+    "de": "Darf leer sein"
+  },
+  "admin.database.about.target": {
+    "ko": "{table} 연결",
+    "en": "Links to {table}",
+    "ja": "{table}に接続",
+    "zh": "关联 {table}",
+    "ru": "Связь с {table}",
+    "fr": "Lié à {table}",
+    "de": "Verknüpft mit {table}"
+  },
+  "admin.database.about.options": {
+    "ko": "선택: {options}",
+    "en": "Choices: {options}",
+    "ja": "選択: {options}",
+    "zh": "可选：{options}",
+    "ru": "Варианты: {options}",
+    "fr": "Choix : {options}",
+    "de": "Auswahl: {options}"
+  },
+  "admin.database.about.expression": {
+    "ko": "식",
+    "en": "Expression",
+    "ja": "式",
+    "zh": "表达式",
+    "ru": "Выражение",
+    "fr": "Expression",
+    "de": "Ausdruck"
+  },
+  "admin.database.about.partial": {
+    "ko": "일부 행만",
+    "en": "Some rows only",
+    "ja": "一部の行のみ",
+    "zh": "仅部分行",
+    "ru": "Только часть строк",
+    "fr": "Certaines lignes seulement",
+    "de": "Nur einige Zeilen"
+  },
+  "admin.database.about.invalid": {
+    "ko": "사용할 수 없음",
+    "en": "Not usable",
+    "ja": "使用不可",
+    "zh": "不可用",
+    "ru": "Не используется",
+    "fr": "Inutilisable",
+    "de": "Nicht nutzbar"
+  },
+  "admin.database.col.column": {
+    "ko": "열 이름",
+    "en": "Column",
+    "ja": "列名",
+    "zh": "列名",
+    "ru": "Столбец",
+    "fr": "Colonne",
+    "de": "Spalte"
+  },
+  "admin.database.col.label": {
+    "ko": "한글 이름",
+    "en": "Korean name",
+    "ja": "韓国語名",
+    "zh": "韩文名称",
+    "ru": "Название на корейском",
+    "fr": "Nom coréen",
+    "de": "Koreanischer Name"
+  },
+  "admin.database.col.type": {
+    "ko": "형식",
+    "en": "Type",
+    "ja": "型",
+    "zh": "类型",
+    "ru": "Тип",
+    "fr": "Type",
+    "de": "Typ"
+  },
+  "admin.database.col.about": {
+    "ko": "설명",
+    "en": "Notes",
+    "ja": "説明",
+    "zh": "说明",
+    "ru": "Описание",
+    "fr": "Notes",
+    "de": "Hinweise"
+  },
+  "admin.database.col.filled": {
+    "ko": "값이 있는 행",
+    "en": "Rows with a value",
+    "ja": "値がある行",
+    "zh": "有值的行",
+    "ru": "Строк со значением",
+    "fr": "Lignes renseignées",
+    "de": "Zeilen mit Wert"
+  },
+  "admin.database.col.example": {
+    "ko": "예시 값",
+    "en": "Example",
+    "ja": "値の例",
+    "zh": "示例值",
+    "ru": "Пример",
+    "fr": "Exemple",
+    "de": "Beispiel"
+  },
+  "admin.database.col.table": {
+    "ko": "표",
+    "en": "Table",
+    "ja": "テーブル",
+    "zh": "表",
+    "ru": "Таблица",
+    "fr": "Table",
+    "de": "Tabelle"
+  },
+  "admin.database.col.size": {
+    "ko": "크기",
+    "en": "Size",
+    "ja": "サイズ",
+    "zh": "大小",
+    "ru": "Размер",
+    "fr": "Taille",
+    "de": "Größe"
+  },
+  "admin.database.col.rows": {
+    "ko": "행 수 (약)",
+    "en": "Rows (approx.)",
+    "ja": "行数（約）",
+    "zh": "行数（约）",
+    "ru": "Строк (прибл.)",
+    "fr": "Lignes (env.)",
+    "de": "Zeilen (ca.)"
+  },
+  "admin.database.col.dead": {
+    "ko": "지운 행",
+    "en": "Deleted rows",
+    "ja": "削除済みの行",
+    "zh": "已删除的行",
+    "ru": "Удалённые строки",
+    "fr": "Lignes supprimées",
+    "de": "Gelöschte Zeilen"
+  },
+  "admin.database.col.vacuumed": {
+    "ko": "마지막 정리",
+    "en": "Last vacuum",
+    "ja": "最終整理",
+    "zh": "上次清理",
+    "ru": "Последняя очистка",
+    "fr": "Dernier nettoyage",
+    "de": "Letzte Bereinigung"
+  },
+  "admin.database.col.indexSize": {
+    "ko": "인덱스 크기",
+    "en": "Index size",
+    "ja": "インデックスサイズ",
+    "zh": "索引大小",
+    "ru": "Размер индексов",
+    "fr": "Taille des index",
+    "de": "Indexgröße"
+  },
+  "admin.database.col.index": {
+    "ko": "인덱스 이름",
+    "en": "Index",
+    "ja": "インデックス名",
+    "zh": "索引名",
+    "ru": "Индекс",
+    "fr": "Index",
+    "de": "Index"
+  },
+  "admin.database.col.columns": {
+    "ko": "열",
+    "en": "Columns",
+    "ja": "列",
+    "zh": "列",
+    "ru": "Столбцы",
+    "fr": "Colonnes",
+    "de": "Spalten"
+  },
+  "admin.database.col.scans": {
+    "ko": "쓰인 횟수",
+    "en": "Times used",
+    "ja": "使用回数",
+    "zh": "使用次数",
+    "ru": "Использований",
+    "fr": "Utilisations",
+    "de": "Nutzungen"
+  },
   "admin.dashboard.title": {
     "ko": "대시보드",
     "en": "Dashboard",

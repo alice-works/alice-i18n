@@ -179,6 +179,15 @@
     "fr": "Redis",
     "de": "Redis"
   },
+  "nav.database": {
+    "ko": "데이터베이스",
+    "en": "Database",
+    "ja": "データベース",
+    "zh": "数据库",
+    "ru": "База данных",
+    "fr": "Base de données",
+    "de": "Datenbank"
+  },
   "nav.jobs": {
     "ko": "Job 모니터링",
     "en": "Job monitoring",
